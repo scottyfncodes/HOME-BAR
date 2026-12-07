@@ -2,12 +2,13 @@
   "id": "jagerita",
   "description": "Jägermeister standing in for tequila in a Margarita, with Cointreau and plenty of lime. Herbal and bittersweet, it shows the German liqueur in a much better light.",
   "steps": [
+    "Chill a coupe.",
     "Shake the Jägermeister, Cointreau, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
-    "Strain into a rocks glass over fresh ice.",
+    "Strain into the chilled coupe.",
     "Garnish with a pineapple wedge."
   ],
-  "glass": "rocks",
-  "ice": "cubes",
+  "glass": "coupe",
+  "ice": "none",
   "method": "shaken",
   "family": "daisy",
   "flavors": [

@@ -2,22 +2,35 @@
   "id": "monks-respite",
   "description": "Coconut water stretches gin, lemon and honey into a long, quiet drink, with yellow Chartreuse and orange bitters adding soft herbs. Low in sugar and made for hot weather.",
   "steps": [
-    "Fill a highball glass with ice.",
-    "Shake the coconut water, gin, lemon juice, honey syrup, yellow Chartreuse and orange bitters hard with ice for 10 to 12 seconds.",
-    "Strain into the glass over the fresh ice and top with the soda water.",
+    "Put the coconut water, gin, lemon juice, honey syrup, yellow Chartreuse, orange bitters and soda water in a blender with a large scoop of crushed ice.",
+    "Blend for about 10 seconds.",
+    "Pour into a double rocks glass, or a coconut shell if you have one.",
     "Garnish with a sprig of mint and, if you have one, an edible orchid."
   ],
-  "glass": "highball",
-  "ice": "cubes",
-  "method": "shaken",
+  "glass": "rocks",
+  "ice": "blended",
+  "method": "blended",
   "family": "collins",
-  "flavors": ["refreshing", "herbal", "tropical"],
+  "flavors": [
+    "refreshing",
+    "herbal",
+    "tropical"
+  ],
   "era": "contemporary",
   "difficulty": 2,
   "minutes": 4,
   "garnish": [
-    { "text": "Mint sprig", "ingredient": "mint" },
-    { "text": "Edible orchid" }
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    },
+    {
+      "text": "Edible orchid"
+    }
   ],
-  "look": { "color": "#ebe7cf", "body": "cloudy", "garnish": "mint" }
+  "look": {
+    "color": "#ebe7cf",
+    "body": "cloudy",
+    "garnish": "mint"
+  }
 }

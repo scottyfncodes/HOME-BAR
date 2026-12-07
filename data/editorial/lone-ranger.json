@@ -3,19 +3,35 @@
   "description": "A tequila sour lengthened with rosé: agave and lemon up front, then dry, berry-scented wine to soften the edges. A good brunch or patio drink that still tastes of tequila.",
   "steps": [
     "Shake the blanco tequila, lemon juice and simple syrup hard with ice for 10 to 12 seconds.",
-    "Strain into a wine glass over fresh ice.",
+    "Strain into a highball glass over fresh ice.",
     "Top with the rosé and stir once, gently.",
     "Garnish with a lemon twist."
   ],
-  "glass": "wine",
+  "glass": "highball",
   "ice": "cubes",
   "method": "shaken",
   "family": "sour",
-  "flavors": ["bright", "fruity", "refreshing"],
+  "flavors": [
+    "bright",
+    "fruity",
+    "refreshing"
+  ],
   "era": "contemporary",
-  "occasions": ["brunch"],
+  "occasions": [
+    "brunch"
+  ],
   "difficulty": 2,
   "minutes": 3,
-  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
-  "look": { "color": "#f2b9a4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#f2b9a4",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
 }

@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { cocktail } from '../data/library.ts';
+import { servesOf, servingScale } from '../domain/batching.ts';
 import type { Cocktail } from '../domain/schema.ts';
 import { GLASS_NAMES } from '../domain/search.ts';
 import { linesByStep } from '../domain/steps.ts';
@@ -50,7 +51,7 @@ function BartenderPage({ c }: { c: Cocktail }) {
   const state = useAppState();
   const navigate = useNavigate();
   const [params] = useSearchParams();
-  const servings = Math.min(24, Math.max(1, Number.parseInt(params.get('servings') ?? '1', 10) || 1));
+  const servings = Math.min(24, Math.max(1, Number.parseInt(params.get('servings') ?? '', 10) || servesOf(c)));
   const lines = useMemo(() => withAdjustments(c, state.adjustments[c.id]), [c, state.adjustments]);
   const perStep = useMemo(() => linesByStep(c.steps, lines), [c, lines]);
   const [step, setStep] = useState(0);
@@ -92,7 +93,7 @@ function BartenderPage({ c }: { c: Cocktail }) {
                   <li key={i}>
                     <label>
                       <input type="checkbox" checked={got.has(i)} onChange={() => toggle(i)} />
-                      <Measure className="gather__amt" text={formatMeasure(line, units, servings)} />
+                      <Measure className="gather__amt" text={formatMeasure(line, units, servingScale(c, servings))} />
                       <span className="gather__what">{line.as ?? nameOf(line.ingredient)}{line.optional && <i> optional</i>}</span>
                     </label>
                   </li>
@@ -110,7 +111,7 @@ function BartenderPage({ c }: { c: Cocktail }) {
               {perStep[step - 1]!.length > 0 && (
                 <ul className="pour">
                   {perStep[step - 1]!.map((i) => (
-                    <li key={i}><Measure className="pour__amt" text={formatMeasure(lines[i]!, units, servings)} /><span>{lines[i]!.as ?? nameOf(lines[i]!.ingredient)}</span></li>
+                    <li key={i}><Measure className="pour__amt" text={formatMeasure(lines[i]!, units, servingScale(c, servings))} /><span>{lines[i]!.as ?? nameOf(lines[i]!.ingredient)}</span></li>
                   ))}
                 </ul>
               )}

@@ -2,14 +2,14 @@
   "id": "gin-pahit",
   "description": "Gin, a spoonful of syrup and a good measure of Angostura, which turns it a pale rosy pink. Strong, spiced and quietly bitter: the Pink Gin by another name.",
   "steps": [
-    "Chill a coupe.",
-    "Stir the gin, simple syrup and Angostura bitters with ice for 20 to 30 seconds.",
-    "Strain into the chilled coupe.",
-    "Garnish with a lemon twist."
+    "Chill a Nick and Nora glass.",
+    "Shake the gin, simple syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass.",
+    "Garnish with a lemon twist on the rim."
   ],
-  "glass": "coupe",
+  "glass": "nick-and-nora",
   "ice": "none",
-  "method": "stirred",
+  "method": "shaken",
   "family": "old-fashioned",
   "flavors": [
     "boozy",

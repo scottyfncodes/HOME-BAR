@@ -511,6 +511,53 @@
    ]
   },
   {
+   "name": "a bowl opens at its own servings",
+   "requirement": "A recipe written for a group opens at that many servings and scales from there",
+   "steps": [
+    {
+     "click": "button:has-text('Skip for now')"
+    },
+    {
+     "expect": "[data-screen='make'] [data-empty]"
+    },
+    {
+     "click": "nav a[href='/explore']"
+    },
+    {
+     "fill": "input[type='search']",
+     "value": "scorpion bowl"
+    },
+    {
+     "click": "a[href='/drinks/scorpion-bowl']"
+    },
+    {
+     "expect": "[data-screen='recipe'] [data-measures]"
+    },
+    {
+     "click": ".seg button:has-text('ml')"
+    },
+    {
+     "expect": ".stepper output",
+     "text": "4 servings"
+    },
+    {
+     "expect": ".mline__amt",
+     "text": "180 ml"
+    },
+    {
+     "click": ".stepper button[aria-label='Fewer servings']"
+    },
+    {
+     "expect": ".stepper output",
+     "text": "3 servings"
+    },
+    {
+     "expect": ".mline__amt",
+     "text": "135 ml"
+    }
+   ]
+  },
+  {
    "name": "bartender mode",
    "requirement": "A distraction-free, step-by-step mode with a checklist and large measures",
    "steps": [

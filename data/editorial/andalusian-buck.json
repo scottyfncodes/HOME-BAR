@@ -3,13 +3,13 @@
   "description": "Gin and fino sherry in equal parts, with lime and ginger beer. The sherry makes it drier and saltier than a usual buck, which suits it to a plate of olives before dinner.",
   "steps": [
     "Fill a highball glass with ice.",
-    "Add the gin, fino sherry, lime juice and simple syrup and stir briefly.",
-    "Add the ginger beer and stir once, gently.",
+    "Shake the gin, fino sherry, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Add the ginger beer to the shaker, then pour slowly through the strainer into the glass.",
     "Garnish with a lime wheel."
   ],
   "glass": "highball",
   "ice": "cubes",
-  "method": "built",
+  "method": "shaken",
   "family": "mule",
   "flavors": [
     "dry",

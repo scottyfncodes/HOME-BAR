@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { batchPlan } from '../src/domain/batching.ts';
+import { batchPlan, perServing, servesOf, servingScale } from '../src/domain/batching.ts';
 import { estimateStrength } from '../src/domain/strength.ts';
 import { formatMeasure, formatVolume } from '../src/domain/units.ts';
 import type { Line } from '../src/domain/schema.ts';
-import { arnoldPalmer, boulevardier, drink, frenchSeventyFive, negroni, whiskeySour } from './fixtures.ts';
+import { arnoldPalmer, boulevardier, drink, frenchSeventyFive, ml, negroni, whiskeySour } from './fixtures.ts';
 
 describe('volumes', () => {
   it.each([
@@ -110,5 +110,21 @@ describe('batching', () => {
 
   it('ignores optional lines', () => {
     expect(batchPlan(whiskeySour, 4)!.perGlass).toEqual([]);
+  });
+
+  it('reads a bowl recipe as several servings, not one giant drink', () => {
+    // A stirred bowl for four: 120 ml gin + 120 ml Campari + 120 ml vermouth.
+    const bowl = drink('bowl', [ml('gin', 120), ml('campari', 120), ml('sweet-vermouth', 120)], { method: 'stirred', serves: 4 });
+    expect(servesOf(bowl)).toBe(4);
+    expect(servesOf(negroni)).toBe(1);
+    expect(servingScale(bowl, 4)).toBe(1);
+    expect(formatMeasure(bowl.lines[0]!, 'ml', servingScale(bowl, 2))).toBe('60 ml');
+    expect(perServing(bowl).map((l) => l.amount)).toEqual([30, 30, 30]);
+    // At its own size the recipe is the plan; batching advice starts beyond it.
+    expect(batchPlan(bowl, 4)).toBeNull();
+    // Eight servings of the bowl batch exactly like eight 90 ml drinks.
+    const plan = batchPlan(bowl, 8)!;
+    expect(plan.pourMl).toBe(110); // 90 ml + 20% melt, to the nearest 5
+    expect(plan.waterMl).toBe(145);
   });
 });

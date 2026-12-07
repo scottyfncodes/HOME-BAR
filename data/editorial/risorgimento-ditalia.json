@@ -3,22 +3,40 @@
   "description": "Gin, Campari and a lot of fresh orange juice, with grenadine and absinthe in the background. Fruity and bittersweet, like a Garibaldi given some backbone; good at brunch.",
   "steps": [
     "Fill a highball glass with ice.",
-    "Shake the gin, Campari, orange juice, grenadine and absinthe hard with ice for 10 to 12 seconds.",
-    "Strain into the glass.",
+    "Add the gin, Campari, orange juice and grenadine and stir.",
+    "Mist or dash the absinthe over the top.",
     "Garnish with an orange slice sprinkled with a little salt."
   ],
   "glass": "highball",
   "ice": "cubes",
-  "method": "shaken",
+  "method": "built",
   "family": "highball",
-  "flavors": ["fruity", "bitter", "bright"],
+  "flavors": [
+    "fruity",
+    "bitter",
+    "bright"
+  ],
   "era": "contemporary",
-  "occasions": ["brunch", "aperitivo"],
+  "occasions": [
+    "brunch",
+    "aperitivo"
+  ],
   "difficulty": 2,
   "minutes": 4,
   "garnish": [
-    { "text": "Orange slice", "ingredient": "orange" },
-    { "text": "A sprinkle of salt", "ingredient": "salt" }
+    {
+      "text": "Orange slice",
+      "ingredient": "orange"
+    },
+    {
+      "text": "A sprinkle of salt",
+      "ingredient": "salt"
+    }
   ],
-  "look": { "color": "#e5622c", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" }
+  "look": {
+    "color": "#e5622c",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
 }
