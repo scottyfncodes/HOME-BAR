@@ -5,11 +5,13 @@
  */
 import { describe, expect, it } from 'vitest';
 import { LIBRARY } from '../src/data/library.ts';
-import { COLLECTIONS, collection } from '../src/domain/collections.ts';
-import { ancestorsOf } from '../src/domain/ingredients.ts';
+import { COLLECTIONS, LIGHT_ALCOHOL_ML, collection, isLight } from '../src/domain/collections.ts';
+import { perServing } from '../src/domain/batching.ts';
+import { abvOf, ancestorsOf } from '../src/domain/ingredients.ts';
 import { createMatcher } from '../src/domain/matching.ts';
 import { ORIGINAL_SOURCE } from '../src/domain/schema.ts';
 import { search } from '../src/domain/search.ts';
+import { alcoholMl, lineVolume } from '../src/domain/strength.ts';
 import { drink, ml } from './fixtures.ts';
 
 describe('the library', () => {
@@ -110,6 +112,54 @@ describe('the shipped collections', () => {
     for (const word of ['mocktail', 'zero proof', 'non-alcoholic']) {
       const found = search(LIBRARY, { text: word }).map((c) => c.id);
       for (const id of free) expect(found, `${word} → ${id}`).toContain(id);
+    }
+  });
+});
+
+describe('Low & No, on the shipped recipes', () => {
+  const lowAndNo = collection('low-and-no')!;
+  const shipped = (id: string) => {
+    const c = LIBRARY.find((x) => x.id === id);
+    if (!c) throw new Error(`${id} is not in the library`);
+    return c;
+  };
+  const section = (id: string) => lowAndNo.sections!.filter((s) => s.has(shipped(id))).map((s) => s.title);
+  // The two quantities the rule limits, measured with the app's own helpers.
+  const required = (id: string) => perServing(shipped(id)).filter((l) => !l.optional);
+  const spiritMl = (id: string) => required(id).filter((l) => abvOf(l.ingredient) >= 30).reduce((sum, l) => sum + lineVolume(l), 0);
+  const pureMl = (id: string) => alcoholMl(required(id));
+
+  it('takes the Aperol Spritz', () => {
+    expect(lowAndNo.has(shipped('aperol-spritz'))).toBe(true);
+    expect(section('aperol-spritz')).toEqual(['Low alcohol']);
+  });
+
+  it('takes the Grasshopper', () => {
+    expect(lowAndNo.has(shipped('grasshopper'))).toBe(true);
+  });
+
+  it('turns away the Japanese Slipper', () => {
+    expect(lowAndNo.has(shipped('japanese-slipper'))).toBe(false);
+  });
+
+  it('files the Gunner under Low alcohol, because of its bitters', () => {
+    expect(shipped('gunner').strength).not.toBe('alcohol-free');
+    expect(section('gunner')).toEqual(['Low alcohol']);
+  });
+
+  it('turns away a drink over the spirit limit even when its alcohol is within one standard drink', () => {
+    for (const id of ['japanese-slipper', 'bronx']) {
+      expect(spiritMl(id), id).toBeGreaterThan(15);
+      expect(pureMl(id), id).toBeLessThanOrEqual(LIGHT_ALCOHOL_ML);
+      expect(isLight(shipped(id)), id).toBe(false);
+    }
+  });
+
+  it('turns away a drink over one standard drink even when its spirit is within the limit', () => {
+    for (const id of ['amaro-highball', 'campari-spritz']) {
+      expect(spiritMl(id), id).toBeLessThanOrEqual(15);
+      expect(pureMl(id), id).toBeGreaterThan(LIGHT_ALCOHOL_ML);
+      expect(isLight(shipped(id)), id).toBe(false);
     }
   });
 });
