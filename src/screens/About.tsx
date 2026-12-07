@@ -48,7 +48,7 @@ export function About() {
     <Screen name="about" title="About">
       <BackBar to="/" label="Back" />
       <header className="pagehead">
-        <h1>About Home Bar</h1>
+        <h1><span className="vh">About Home Bar</span><img className="about__logo" src="/assets/brand/logo.svg" alt="" width="565" height="132" /></h1>
         <p className="pagehead__sub">Your ingredients determine your possibilities.</p>
       </header>
 

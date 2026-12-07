@@ -170,3 +170,4 @@
   .welcome__foot .btn--wide { width: auto; }
 }
 .batch p { margin-bottom: var(--s2); }
+.about__logo { width: 214px; height: auto; margin-bottom: var(--s2); }
