@@ -169,3 +169,4 @@
   .welcome__foot { grid-template-columns: 1fr auto auto; justify-items: start; align-items: center; gap: var(--s5); }
   .welcome__foot .btn--wide { width: auto; }
 }
+.batch p { margin-bottom: var(--s2); }

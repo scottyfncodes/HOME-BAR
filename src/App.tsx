@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 import { About } from './screens/About.tsx';
 import { Bar } from './screens/Bar.tsx';
 import { Bartender } from './screens/Bartender.tsx';
@@ -21,6 +21,7 @@ export function App() {
       <Route path="/drinks/:id/make" element={<Bartender />} />
       <Route element={<Layout />}>
         <Route index element={onboarded ? <Make /> : <Welcome />} />
+        <Route path="/index.html" element={<Navigate to="/" replace />} />
         <Route path="/bar" element={<Bar />} />
         <Route path="/bar/expand" element={<Expand />} />
         <Route path="/bar/shopping" element={<Shopping />} />

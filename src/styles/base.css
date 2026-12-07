@@ -28,13 +28,13 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 .skip:focus { top: var(--s4); }
 
 /* The frame: a masthead and tab bar on a phone, a side rail on a desk. */
-.app { min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto; }
+.app { min-height: 100dvh; display: flex; flex-direction: column; }
 .rail { display: contents; }
 .masthead { order: 0; display: flex; align-items: center; justify-content: space-between; gap: var(--s4); padding: calc(var(--s2) + env(safe-area-inset-top)) max(var(--gutter), env(safe-area-inset-right)) 0 max(var(--gutter), env(safe-area-inset-left)); }
 .masthead__count { font-size: var(--t-s); font-weight: 500; color: var(--muted); min-height: var(--tap); display: flex; align-items: center; gap: 6px; }
 .masthead__count b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .app--sub .masthead { display: none; }
-.app > main { order: 1; padding: var(--s2) max(var(--gutter), env(safe-area-inset-right)) var(--s7) max(var(--gutter), env(safe-area-inset-left)); min-width: 0; }
+.app > main { order: 1; flex: 1; padding: var(--s2) max(var(--gutter), env(safe-area-inset-right)) var(--s7) max(var(--gutter), env(safe-area-inset-left)); min-width: 0; }
 .app--sub > main { padding-top: env(safe-area-inset-top); }
 .tabs { order: 2; position: sticky; bottom: 0; z-index: 5; display: grid; grid-template-columns: repeat(4, 1fr); background: var(--paper); border-top: 1px solid var(--rule); padding: 6px max(var(--s2), env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(var(--s2), env(safe-area-inset-left)); }
 .tabs a { display: grid; justify-items: center; align-content: center; gap: 2px; min-height: 50px; font-size: var(--t-xs); font-weight: 500; color: var(--muted); border-radius: var(--radius); }
@@ -55,7 +55,7 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 .solo { min-height: 100dvh; max-width: 680px; margin: 0 auto; padding: calc(var(--s5) + env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) 0 max(20px, env(safe-area-inset-left)); }
 
 @media (min-width: 1000px) {
-  .app { grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: 1fr; max-width: 1400px; margin: 0 auto; }
+  .app { display: grid; grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: 1fr; max-width: 1400px; margin: 0 auto; }
   .rail { display: flex; flex-direction: column; position: sticky; top: 0; height: 100dvh; border-right: 1px solid var(--rule); padding: var(--s8) var(--s4) var(--s6); }
   .masthead, .app--sub .masthead { display: flex; padding: 0 var(--s3); }
   .masthead__count { display: none; }
