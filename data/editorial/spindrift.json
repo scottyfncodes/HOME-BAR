@@ -1,0 +1,20 @@
+{
+  "id": "spindrift",
+  "description": "Three rums with orange, lemon, passion fruit and a touch of vanilla. A big, bright, fruity tiki drink; the recipe makes enough for two, or for one very long evening.",
+  "steps": [
+    "Fill two tiki mugs or one small bowl with crushed ice.",
+    "Shake the Jamaican rum, Demerara rum, white rum, orange juice, lemon juice, passion fruit syrup, simple syrup and vanilla extract hard with ice for 10 to 12 seconds. Use a large shaker, or shake it in two batches.",
+    "Strain over the crushed ice and serve with straws."
+  ],
+  "glass": "tiki",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "fruity", "bright"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [],
+  "look": {"color": "#f0a64a", "body": "cloudy", "garnish": "none"}
+}

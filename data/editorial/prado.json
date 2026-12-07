@@ -1,0 +1,24 @@
+{
+  "id": "prado",
+  "description": "Tequila, lime and maraschino softened with egg white into a silky, pale sour. The cherry liqueur gives a quiet floral sweetness that sits well against blanco agave.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the tequila blanco, lime juice, maraschino liqueur and egg white without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and let the foam settle.",
+    "Garnish with a lime wheel, a cherry on a pick and a small sprig of mint."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "floral", "creamy"],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    {"text": "Lime wheel", "ingredient": "lime"},
+    {"text": "Cocktail cherry", "ingredient": "cocktail-cherry"},
+    {"text": "Small mint sprig", "ingredient": "mint"}
+  ],
+  "look": {"color": "#eeeccf", "body": "cloudy", "head": true, "garnish": "citrus-wheel", "citrus": "lime"}
+}

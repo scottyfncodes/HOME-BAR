@@ -1,0 +1,22 @@
+{
+  "id": "mr-brown",
+  "description": "An Old Fashioned sweetened with coffee liqueur, so roast and bourbon share the glass. Two kinds of bitters keep it dry enough to sip slowly after dinner.",
+  "steps": [
+    "Put one large ice cube in a rocks glass.",
+    "Stir the bourbon, coffee liqueur, simple syrup, orange bitters and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain over the ice.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["coffee", "rich", "boozy"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Orange twist", "ingredient": "orange"}],
+  "look": {"color": "#4f2c18", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange"},
+  "riffOn": "old-fashioned"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "ken-burns-effect",
+  "description": "Rye stirred with dry sherry and maraschino. Salty, nutty fino takes the place of vermouth, so it drinks drier and leaner than a Manhattan, with cherry sweetness at the back.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye whiskey, dry sherry, maraschino liqueur and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "dry", "nutty"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Orange twist", "ingredient": "orange"}],
+  "look": {"color": "#c7883a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange"}
+}

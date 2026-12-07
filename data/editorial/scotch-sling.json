@@ -1,0 +1,20 @@
+{
+  "id": "scotch-sling",
+  "description": "Peated Islay Scotch with sweet vermouth, lemon and honey. Smoke and iodine on the nose, then a rounded, honeyed sweetness with a cherry hint from the maraschino.",
+  "steps": [
+    "Put one large ice cube in a rocks glass.",
+    "Shake the Islay Scotch, sweet vermouth, lemon juice, honey syrup, maraschino liqueur and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain over the ice.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "rich", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Lemon twist", "ingredient": "lemon"}],
+  "look": {"color": "#b6692e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon"}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hell-or-high-water",
+  "description": "An Irish whiskey sour with dry vermouth, a little peach liqueur and Bénédictine, sweetened with honey and smoothed with egg white. Soft, fruity and quietly herbal.",
+  "steps": [
+    "Chill a coupe.",
+    "In the shaker, stir the honey into the Irish whiskey until it dissolves.",
+    "Add the dry vermouth, lemon juice, egg white, peach liqueur and Bénédictine. Shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and let the foam settle.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "herbal", "bright"],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [{"text": "Orange twist", "ingredient": "orange"}],
+  "look": {"color": "#e6d096", "body": "cloudy", "head": true, "garnish": "citrus-twist", "citrus": "orange"}
+}

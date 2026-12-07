@@ -1,0 +1,23 @@
+{
+  "id": "whiskey-smash",
+  "description": "Whiskey shaken with fresh mint, sugar and orange bitters, then poured over crushed ice. Cool and grassy, a looser, quicker cousin of the julep for a warm evening.",
+  "steps": [
+    "Gently muddle the mint with the simple syrup in the base of a shaker, just to bruise the leaves.",
+    "Add the whiskey and orange bitters and shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into a rocks glass filled with crushed ice.",
+    "Garnish with a mint sprig and a lemon wheel."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": ["minty", "boozy", "refreshing"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {"text": "Mint sprig", "ingredient": "mint"},
+    {"text": "Lemon wheel", "ingredient": "lemon"}
+  ],
+  "look": {"color": "#c48838", "body": "translucent", "garnish": "mint"}
+}

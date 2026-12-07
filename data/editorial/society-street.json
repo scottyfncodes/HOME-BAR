@@ -1,0 +1,21 @@
+{
+  "id": "society-street",
+  "description": "Built like a Manhattan, with bourbon and a little cognac on sweet vermouth and a touch of peach liqueur. Round and gently fruity, a good drink for a warm night on a porch.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the bourbon, cognac, sweet vermouth, peach liqueur and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "fruity", "boozy"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Lemon twist", "ingredient": "lemon"}],
+  "look": {"color": "#8e4421", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon"},
+  "riffOn": "manhattan"
+}

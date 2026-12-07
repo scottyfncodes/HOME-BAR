@@ -1,0 +1,20 @@
+{
+  "id": "barbacoa",
+  "description": "Mezcal with muddled lime and chili, ginger and agave: hot, smoky and sharp, closer to a plate of barbecue than a sweet sour. Serve it with food and something salty on the side.",
+  "steps": [
+    "Muddle the lime wedges and the chili slice in the base of a shaker.",
+    "Add the mezcal, agave syrup, ginger syrup and lemon juice, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into a rocks glass over fresh ice.",
+    "Garnish with a strip of beef jerky."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "spiced", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{"text": "Beef jerky"}],
+  "look": {"color": "#e0cc86", "body": "cloudy", "garnish": "none"}
+}
