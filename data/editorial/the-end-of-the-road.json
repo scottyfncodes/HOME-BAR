@@ -2,11 +2,12 @@
   "id": "the-end-of-the-road",
   "description": "Equal parts Islay Scotch, Campari and green Chartreuse: peat, bitter orange and a hot rush of herbs. Loud, strong and not for the timid.",
   "steps": [
+    "Chill a Nick and Nora glass.",
     "Stir the Islay Scotch, Campari and green Chartreuse with ice for 20 to 30 seconds.",
-    "Strain into a rocks glass over one large ice cube and serve without a garnish."
+    "Strain into the chilled glass and serve without a garnish."
   ],
-  "glass": "rocks",
-  "ice": "large-cube",
+  "glass": "nick-and-nora",
+  "ice": "none",
   "method": "stirred",
   "family": "negroni",
   "flavors": [

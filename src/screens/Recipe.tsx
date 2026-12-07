@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { cocktail, LIBRARY } from '../data/library.ts';
-import { batchPlan } from '../domain/batching.ts';
+import { batchPlan, servesOf, servingScale } from '../domain/batching.ts';
 import type { LineMatch } from '../domain/matching.ts';
 import { relatedTo } from '../domain/related.ts';
 import type { Cocktail, Line } from '../domain/schema.ts';
@@ -36,7 +36,7 @@ export function Recipe() {
 function RecipePage({ c }: { c: Cocktail }) {
   const state = useAppState();
   const shelf = useShelf();
-  const [servings, setServings] = useState(1);
+  const [servings, setServings] = useState(servesOf(c));
   const [adjusting, setAdjusting] = useState(false);
   const [pressed, setPressed] = useState(false);
 
@@ -129,7 +129,7 @@ function RecipePage({ c }: { c: Cocktail }) {
               </div>
             </div>
             <ul className="measures" data-measures="">
-              {lines.map((line, i) => <IngredientLine key={i} line={line} match={match.lines[i]!} units={units} servings={servings} stocked={stocked} adjusted={mine?.[i] !== undefined} />)}
+              {lines.map((line, i) => <IngredientLine key={i} line={line} match={match.lines[i]!} units={units} scale={servingScale(c, servings)} stocked={stocked} adjusted={mine?.[i] !== undefined} />)}
             </ul>
             <p className="measures__foot">
               {mine ? <>These are your measures. <button type="button" className="textbtn" onClick={() => dispatch(actions.clearAdjustments(c.id))}>Back to the recipe</button> · </> : null}
@@ -150,7 +150,7 @@ function RecipePage({ c }: { c: Cocktail }) {
             <div className="sec"><h2 id="method">Method</h2><span>{c.minutes} min</span></div>
             <ol className="steps">{c.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
             <p className="actions">
-              <Link className="btn btn--primary" to={`/drinks/${c.id}/make${servings > 1 ? `?servings=${servings}` : ''}`}>Start Bartender Mode</Link>
+              <Link className="btn btn--primary" to={`/drinks/${c.id}/make${servings !== servesOf(c) ? `?servings=${servings}` : ''}`}>Start Bartender Mode</Link>
               {lastMade && dayOf(lastMade.at) === dayOf(new Date().toISOString())
                 ? <span className="made-today"><Icon name="check" size={20} />Made today <button type="button" className="textbtn" onClick={() => { dispatch(actions.removeMade(c.id, lastMade.at)); setPressed(false); }}>Undo</button></span>
                 : <button type="button" className="btn btn--quiet" data-action="made" onClick={logMade}>I made this</button>}
@@ -238,7 +238,7 @@ function RecipePage({ c }: { c: Cocktail }) {
   );
 }
 
-function IngredientLine({ line, match, units, servings, stocked, adjusted }: { line: Line; match: LineMatch; units: UnitSystem; servings: number; stocked: boolean; adjusted: boolean }) {
+function IngredientLine({ line, match, units, scale, stocked, adjusted }: { line: Line; match: LineMatch; units: UnitSystem; scale: number; stocked: boolean; adjusted: boolean }) {
   const state = useAppState();
   const buy = toBuy(line.ingredient);
   const listed = buy.length > 0 && buy.every((id) => state.shopping.includes(id));
@@ -268,7 +268,7 @@ function IngredientLine({ line, match, units, servings, stocked, adjusted }: { l
   }
   return (
     <li className={`mline mline--${match.status}`}>
-      <Measure className="mline__amt" text={formatMeasure(line, units, servings)} />
+      <Measure className="mline__amt" text={formatMeasure(line, units, scale)} />
       <span className="mline__what">
         <Link to={`/bar/ingredient/${line.ingredient}`}>{line.as ?? nameOf(line.ingredient)}</Link>
         {line.optional && <i> optional</i>}{adjusted && <i> your measure</i>}

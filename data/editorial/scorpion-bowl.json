@@ -2,15 +2,13 @@
   "id": "scorpion-bowl",
   "description": "Rum and a little brandy with orange, lemon and almond orgeat, mixed in one bowl for about four people to share through long straws. Fruity, nutty and stronger than it tastes.",
   "steps": [
-    "This makes over half a litre before ice, enough for about four. Fill a large serving bowl about two thirds with crushed ice.",
-    "Pour in the white rum, brandy, orange juice, lemon juice and orgeat.",
-    "Stir well until the outside of the bowl is cold.",
-    "Serve it from the bowl with a long straw for each person, or ladle it into tiki mugs filled with crushed ice.",
+    "Put the white rum, brandy, orange juice, lemon juice and orgeat in a blender with two large scoops of crushed ice and blend for up to 10 seconds.",
+    "Pour unstrained into a large bowl and serve with a long straw for each person, or divide it between tiki mugs.",
     "Garnish with a gardenia if you have one."
   ],
   "glass": "tiki",
-  "ice": "crushed",
-  "method": "built",
+  "ice": "blended",
+  "method": "blended",
   "family": "punch",
   "flavors": [
     "fruity",
@@ -36,5 +34,6 @@
   "history": {
     "text": "It began as a single drink called the Scorpion. Its fame as a bowl shared around a table, drunk through long straws from a ceramic bowl usually painted with island scenes, is credited to Trader Vic. Some bars later set a small volcano-shaped dish in the middle, and tiki bars such as the Kahiki and the Mai Kai sold that version as the Mystery Drink.",
     "source": "https://en.wikipedia.org/wiki/Scorpion_bowl"
-  }
+  },
+  "serves": 4
 }

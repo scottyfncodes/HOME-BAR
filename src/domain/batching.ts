@@ -3,7 +3,7 @@
  * stands in for the ice the drink would have met in a shaker or mixing glass.
  */
 import { ingredient } from './ingredients.ts';
-import type { Cocktail } from './schema.ts';
+import type { Cocktail, Line } from './schema.ts';
 import { dilutionShare, lineVolume } from './strength.ts';
 
 export interface BatchPlan {
@@ -24,12 +24,30 @@ const DAIRY = new Set(['cream', 'milk']);
 /** Things that are muddled or dropped in whole, and so belong in the glass, fresh. */
 const FRESH = new Set(['herbs', 'juices']);
 
+/** How many people a recipe's measures serve: more than one for a bowl or a jug. */
+export function servesOf(recipe: Pick<Cocktail, 'serves'>): number {
+  return recipe.serves ?? 1;
+}
+
+/** The multiplier that turns a recipe's measures into `servings` servings. */
+export function servingScale(recipe: Pick<Cocktail, 'serves'>, servings: number): number {
+  return servings / servesOf(recipe);
+}
+
+/** The recipe's lines for a single serving. */
+export function perServing(recipe: Pick<Cocktail, 'serves' | 'lines'>): Line[] {
+  const n = servesOf(recipe);
+  if (n === 1) return recipe.lines;
+  return recipe.lines.map((l) => ({ ...l, amount: l.amount === undefined ? undefined : l.amount / n, max: l.max === undefined ? undefined : l.max / n }));
+}
+
 /** Guidance from four servings up; below that, making them one or two at a time is the better advice. */
 export const BATCH_FROM = 4;
 
 export function batchPlan(recipe: Cocktail, servings: number): BatchPlan | null {
-  if (servings < BATCH_FROM) return null;
-  const required = recipe.lines.filter((l) => !l.optional);
+  // A bowl or jug recipe already says how to make its own servings at once.
+  if (servings < BATCH_FROM || servings <= servesOf(recipe)) return null;
+  const required = perServing(recipe).filter((l) => !l.optional);
   const notes: string[] = [];
 
   if (recipe.method === 'layered') {

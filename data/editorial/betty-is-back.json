@@ -3,19 +3,36 @@
   "description": "Champagne with a little Aperol, a touch of elderflower and a drop of lemon. Dry and lightly bitter, faintly floral, and very easy to pour for a celebration.",
   "steps": [
     "Chill a flute.",
-    "Pour the Aperol, elderflower liqueur and lemon juice into the flute.",
-    "Top slowly with the Champagne and stir once, gently.",
+    "Stir the Aperol, elderflower liqueur and lemon juice with ice for 15 to 20 seconds.",
+    "Strain into the chilled flute.",
+    "Top slowly with the Champagne.",
     "Garnish with a cocktail cherry."
   ],
   "glass": "flute",
   "ice": "none",
-  "method": "built",
+  "method": "stirred",
   "family": "sparkling",
-  "flavors": ["dry", "bright", "floral"],
+  "flavors": [
+    "dry",
+    "bright",
+    "floral"
+  ],
   "era": "contemporary",
-  "occasions": ["aperitivo", "party"],
+  "occasions": [
+    "aperitivo",
+    "party"
+  ],
   "difficulty": 1,
   "minutes": 2,
-  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
-  "look": { "color": "#f2b07a", "body": "translucent", "garnish": "cherry" }
+  "garnish": [
+    {
+      "text": "Cocktail cherry",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#f2b07a",
+    "body": "translucent",
+    "garnish": "cherry"
+  }
 }

@@ -2,14 +2,13 @@
   "id": "daiquiri-4",
   "description": "A Daiquiri with a little maraschino stirred into the rum and lime. The cherry liqueur adds a dry, nutty sweetness; sharp, cold and quick to drink.",
   "steps": [
-    "Chill a coupe.",
-    "Stir the sugar into the lime juice in a shaker until it dissolves.",
-    "Add the white rum and maraschino and shake hard with ice for 10 to 12 seconds.",
-    "Fine-strain into the chilled coupe and serve without a garnish."
+    "Put the white rum, lime juice, maraschino and sugar in a blender with a scoop of crushed ice.",
+    "Blend for about 15 seconds, until smooth and snowy.",
+    "Pour into a coupe and serve with short straws."
   ],
   "glass": "coupe",
-  "ice": "none",
-  "method": "shaken",
+  "ice": "blended",
+  "method": "blended",
   "family": "sour",
   "flavors": [
     "bright",

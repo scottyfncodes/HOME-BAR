@@ -3,20 +3,34 @@
   "description": "A Rusty Nail moved to the orchard: mostly apple brandy, with a splash of Scotch and the honeyed spice of Drambuie. Short, warming and made for sipping by a fire.",
   "steps": [
     "Put one large ice cube in a rocks glass.",
-    "Pour in the apple brandy, Scotch and Drambuie.",
-    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Stir the apple brandy, Scotch and Drambuie with ice in a mixing glass for about 30 seconds.",
+    "Strain into the glass over the large cube.",
     "Garnish with a flake of gold leaf if you have one."
   ],
   "glass": "rocks",
   "ice": "large-cube",
-  "method": "built",
+  "method": "stirred",
   "family": "duo",
-  "flavors": ["rich", "fruity", "boozy"],
+  "flavors": [
+    "rich",
+    "fruity",
+    "boozy"
+  ],
   "era": "contemporary",
-  "occasions": ["after-dinner"],
+  "occasions": [
+    "after-dinner"
+  ],
   "difficulty": 1,
   "minutes": 2,
-  "garnish": [{"text": "Gold leaf"}],
-  "look": {"color": "#b6702e", "body": "translucent", "garnish": "none"},
+  "garnish": [
+    {
+      "text": "Gold leaf"
+    }
+  ],
+  "look": {
+    "color": "#b6702e",
+    "body": "translucent",
+    "garnish": "none"
+  },
   "riffOn": "rusty-nail"
 }

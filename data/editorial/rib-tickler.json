@@ -2,20 +2,37 @@
   "id": "rib-tickler",
   "description": "Dry vermouth and Suze with elderflower liqueur, lengthened with soda. Bitter gentian and floral sweetness over a crisp, wine-like base: light, aromatic and easy before a meal.",
   "steps": [
-    "Fill a highball glass with ice.",
-    "Pour in the dry vermouth, Suze, elderflower liqueur and simple syrup and stir until cold.",
+    "Fill a wine glass with ice.",
+    "Shake the dry vermouth, Suze, elderflower liqueur and simple syrup briefly with ice.",
+    "Strain into the glass over the ice.",
     "Top with the soda water and stir once, gently.",
     "Garnish with a grapefruit wedge."
   ],
-  "glass": "highball",
+  "glass": "wine",
   "ice": "cubes",
-  "method": "built",
+  "method": "shaken",
   "family": "spritz",
-  "flavors": ["bitter", "floral", "refreshing"],
+  "flavors": [
+    "bitter",
+    "floral",
+    "refreshing"
+  ],
   "era": "contemporary",
-  "occasions": ["aperitivo"],
+  "occasions": [
+    "aperitivo"
+  ],
   "difficulty": 1,
   "minutes": 2,
-  "garnish": [{ "text": "Grapefruit wedge", "ingredient": "grapefruit" }],
-  "look": { "color": "#efe6a8", "body": "clear", "garnish": "citrus-wedge", "citrus": "grapefruit" }
+  "garnish": [
+    {
+      "text": "Grapefruit wedge",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#efe6a8",
+    "body": "clear",
+    "garnish": "citrus-wedge",
+    "citrus": "grapefruit"
+  }
 }

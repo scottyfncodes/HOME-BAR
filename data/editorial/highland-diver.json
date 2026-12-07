@@ -4,20 +4,34 @@
   "steps": [
     "In the shaker, stir the honey into the Scotch until it dissolves.",
     "Add the pineapple juice, lemon juice, cream of coconut and cinnamon syrup, then shake hard with ice for 10 to 12 seconds.",
-    "Strain into a rocks glass filled with crushed ice.",
+    "Strain into a tiki mug filled with crushed ice.",
     "Garnish with a pineapple wedge and a little freshly grated nutmeg."
   ],
-  "glass": "rocks",
+  "glass": "tiki",
   "ice": "crushed",
   "method": "shaken",
   "family": "tiki",
-  "flavors": ["tropical", "spiced", "rich"],
+  "flavors": [
+    "tropical",
+    "spiced",
+    "rich"
+  ],
   "era": "contemporary",
   "difficulty": 2,
   "minutes": 4,
   "garnish": [
-    {"text": "Pineapple wedge", "ingredient": "pineapple"},
-    {"text": "Grated nutmeg", "ingredient": "nutmeg"}
+    {
+      "text": "Pineapple wedge",
+      "ingredient": "pineapple"
+    },
+    {
+      "text": "Grated nutmeg",
+      "ingredient": "nutmeg"
+    }
   ],
-  "look": {"color": "#e8d4a4", "body": "cloudy", "garnish": "pineapple"}
+  "look": {
+    "color": "#e8d4a4",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  }
 }

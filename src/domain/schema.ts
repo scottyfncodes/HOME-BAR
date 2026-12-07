@@ -125,6 +125,8 @@ export const editorialSchema = z
     history: z.object({ text: z.string().min(40).max(420), source: z.string().url() }).strict().optional(),
     /** The drink this one is a deliberate variation on. */
     riffOn: slug.optional(),
+    /** How many people the measures serve, for a bowl or a jug. Absent means one drink. */
+    serves: z.number().int().min(2).max(12).optional(),
   })
   .strict();
 export type Editorial = z.infer<typeof editorialSchema>;
