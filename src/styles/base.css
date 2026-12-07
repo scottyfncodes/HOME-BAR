@@ -57,8 +57,8 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 @media (min-width: 1000px) {
   .app { display: grid; grid-template-columns: 248px minmax(0, 1fr); grid-template-rows: 1fr; max-width: 1400px; margin: 0 auto; }
   .rail { display: flex; flex-direction: column; position: sticky; top: 0; height: 100dvh; border-right: 1px solid var(--rule); padding: var(--s8) var(--s4) var(--s6); }
-  .masthead, .app--sub .masthead { display: flex; padding: 0 var(--s3); }
-  .masthead__count { display: none; }
+  .masthead, .app--sub .masthead { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s2); padding: 0 var(--s3); }
+  .masthead__count { min-height: 32px; }
   .wordmark { font-size: 28px; gap: 8px; }
   .mark { width: 38px; height: 38px; }
   .tabs { order: 0; position: static; display: flex; flex-direction: column; gap: 2px; margin-top: var(--s8); padding: 0; border: 0; background: none; }
