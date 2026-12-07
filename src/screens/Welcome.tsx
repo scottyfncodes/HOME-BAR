@@ -5,7 +5,7 @@ import { LIBRARY } from '../data/library.ts';
 import { createMatcher } from '../domain/matching.ts';
 import { dispatch, store } from '../store/app.ts';
 import { actions } from '../store/store.ts';
-import { Mark } from '../ui/Brand.tsx';
+import { Byline, Mark } from '../ui/Brand.tsx';
 import { Icon } from '../ui/Icon.tsx';
 import { Screen } from '../ui/Screen.tsx';
 import { plural } from '../ui/words.ts';
@@ -69,6 +69,7 @@ export function Welcome() {
         </fieldset>
       ))}
       <p className="welcome__more">There are {INGREDIENTS.filter((d) => !d.family && !d.derivedOnly && !d.always).length} ingredients in all. You can add the rest, and your own, in My Bar. Or <Link to="/explore">browse the library first</Link>.</p>
+      <Byline />
 
       <div className="welcome__foot">
         <p className="welcome__tally" aria-live="polite">
