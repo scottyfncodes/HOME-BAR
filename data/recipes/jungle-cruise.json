@@ -1,0 +1,43 @@
+{
+  "id": "jungle-cruise",
+  "name": "Jungle Cruise",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/jungle-cruise-tropical-highball/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Prosecco"
+    }
+  ],
+  "garnishText": "Dehydrated pineapple slice"
+}

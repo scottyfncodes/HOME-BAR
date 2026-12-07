@@ -1,0 +1,37 @@
+{
+  "id": "artichoke-hold",
+  "name": "Artichoke Hold",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/artichoke-hold/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Mint sprig"
+}

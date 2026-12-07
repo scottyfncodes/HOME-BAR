@@ -1,0 +1,31 @@
+{
+  "id": "ancho-problem",
+  "name": "Ancho Problem",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/ancho-problem/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "ancho-reyes",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "backlash-tonic",
+  "name": "Backlash & Tonic",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/backlash-tonic-aperitivo-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tonic-water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cocchi-americano",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Fino sherry"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 4,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Grapefruit twist"
+}

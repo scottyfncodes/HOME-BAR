@@ -1,0 +1,36 @@
+{
+  "id": "wildest-redhead",
+  "name": "Wildest Redhead",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/wildest-redhead/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "allspice-dram",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ]
+}

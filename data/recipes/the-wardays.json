@@ -1,0 +1,32 @@
+{
+  "id": "the-wardays",
+  "name": "The Warday’s",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/blog-post-the-wardays"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "apple-brandy",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon twist."
+}

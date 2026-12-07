@@ -1,0 +1,32 @@
+{
+  "id": "la-vida-buena",
+  "name": "La Vida Buena",
+  "source": {
+    "name": "delmaguey.com",
+    "url": "https://delmaguey.com/recipes/la-vida-buena-2/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange peel"
+}

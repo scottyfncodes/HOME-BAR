@@ -1,0 +1,47 @@
+{
+  "id": "flannel-shirt",
+  "name": "Flannel Shirt",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/flannel-shirt/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 52.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-cider",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "averna",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "allspice-dram",
+      "amount": 0.5,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange peel"
+}

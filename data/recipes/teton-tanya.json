@@ -1,0 +1,27 @@
+{
+  "id": "teton-tanya",
+  "name": "Teton Tanya",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/teton-tanya-boulevardier/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "aperol",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "spritz of Becherovka, orange peel"
+}

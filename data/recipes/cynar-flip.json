@@ -1,0 +1,28 @@
+{
+  "id": "cynar-flip",
+  "name": "Cynar Flip",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/cynar-flip-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cynar",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 2,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "Angostura bitters for garnish"
+}

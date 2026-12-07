@@ -1,0 +1,35 @@
+{
+  "id": "bourbon-lift",
+  "name": "Bourbon Lift",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/bourbon-lift/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ]
+}

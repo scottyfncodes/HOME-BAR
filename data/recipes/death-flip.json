@@ -1,0 +1,38 @@
+{
+  "id": "death-flip",
+  "name": "Death Flip",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/death-flip/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jagermeister",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Garnish with freshly grated nutmeg."
+}

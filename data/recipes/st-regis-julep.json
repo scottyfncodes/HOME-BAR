@@ -1,0 +1,38 @@
+{
+  "id": "st-regis-julep",
+  "name": "St. Regis Julep",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/st-regis-julep/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 0.5,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 6,
+      "unit": "count",
+      "label": "leaves"
+    }
+  ],
+  "garnishText": "Fresh mint bouquet"
+}

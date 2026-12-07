@@ -1,0 +1,36 @@
+{
+  "id": "caribbean-parachute",
+  "name": "Caribbean Parachute",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/caribbean-parachute-rum-highball/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 90,
+      "unit": "ml"
+    }
+  ]
+}

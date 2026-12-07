@@ -1,0 +1,37 @@
+{
+  "id": "the-turnbuckle",
+  "name": "The Turnbuckle",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/the-turnbuckle/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orchid and a mint bouquet"
+}

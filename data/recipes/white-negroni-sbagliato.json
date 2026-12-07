@@ -1,0 +1,28 @@
+{
+  "id": "white-negroni-sbagliato",
+  "name": "White Negroni Sbagliato",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/white-negroni-sbagliato/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "suze",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 120,
+      "unit": "ml",
+      "as": "Prosecco"
+    }
+  ],
+  "garnishText": "cucumber and orange peel"
+}

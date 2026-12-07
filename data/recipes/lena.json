@@ -1,0 +1,48 @@
+{
+  "id": "lena",
+  "name": "Leña",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/lena/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Gentian liqueur"
+    },
+    {
+      "ingredient": "agave-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ancho-reyes",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Tajín (to rim the glass), pineapple half-wheel"
+}

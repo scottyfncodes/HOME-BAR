@@ -1,0 +1,33 @@
+{
+  "id": "scorched-earth",
+  "name": "Scorched Earth",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/scorched-earth-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash",
+      "optional": true
+    }
+  ],
+  "garnishText": "orange peel for garnish"
+}

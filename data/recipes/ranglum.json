@@ -1,0 +1,33 @@
+{
+  "id": "ranglum",
+  "name": "Ranglum",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/ranglum/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "overproof-rum",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 7.5,
+      "max": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime wedge"
+}

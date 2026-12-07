@@ -1,0 +1,32 @@
+{
+  "id": "english-garden",
+  "name": "English Garden",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/english-garden-cocktail-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-juice",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with cucumber"
+}

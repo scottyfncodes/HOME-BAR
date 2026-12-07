@@ -1,0 +1,33 @@
+{
+  "id": "eel-bars-marianito",
+  "name": "Eel Bar’s Marianito",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/eel-bars-marianito/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "green olive, orange twist"
+}

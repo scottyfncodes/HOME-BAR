@@ -1,0 +1,34 @@
+{
+  "id": "wisconsin-old-fashioned",
+  "name": "Wisconsin Old Fashioned",
+  "source": {
+    "name": "Jeffrey Morgenthaler",
+    "url": "https://jeffreymorgenthaler.com/brandy-old-fashioned/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange",
+      "amount": 1,
+      "unit": "count",
+      "label": "wedges"
+    },
+    {
+      "ingredient": "cocktail-cherry",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Orange half and 1 cherry"
+}

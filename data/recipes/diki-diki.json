@@ -1,0 +1,26 @@
+{
+  "id": "diki-diki",
+  "name": "Diki-Diki",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/diki-diki-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "apple-brandy",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "swedish-punsch",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

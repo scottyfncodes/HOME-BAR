@@ -1,0 +1,27 @@
+{
+  "id": "obituary",
+  "name": "Obituary",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/obituary/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 82.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 6,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon twist, discarded"
+}

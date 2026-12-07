@@ -1,0 +1,42 @@
+{
+  "id": "bywater",
+  "name": "Bywater",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/bywater/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 52.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "averna",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist (expressed and discarded), cherry"
+}

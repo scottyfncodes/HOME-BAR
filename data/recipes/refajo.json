@@ -1,0 +1,22 @@
+{
+  "id": "refajo",
+  "name": "Refajo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/refajo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "beer",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "amount": 240,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange slice (optional)"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "poets-dream",
+  "name": "Poet’s Dream",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/poets-dream-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon twist"
+}

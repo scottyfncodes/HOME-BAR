@@ -1,0 +1,31 @@
+{
+  "id": "debbie-dont",
+  "name": "Debbie, Don't",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/debbie-don-t-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "averna",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

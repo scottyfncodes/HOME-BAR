@@ -1,0 +1,32 @@
+{
+  "id": "bourbon-stone-sour",
+  "name": "Bourbon Stone Sour",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/bourbon-stone-sour"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange slice, mint sprig, cocktail cherry"
+}

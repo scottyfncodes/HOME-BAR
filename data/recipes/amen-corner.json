@@ -1,0 +1,34 @@
+{
+  "id": "amen-corner",
+  "name": "Amen Corner",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/amen-corner/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-nonino",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 4,
+      "max": 5,
+      "unit": "count",
+      "label": "leaves"
+    }
+  ],
+  "garnishText": "brandied cherries"
+}

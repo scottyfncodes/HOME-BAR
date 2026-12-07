@@ -1,0 +1,47 @@
+{
+  "id": "halekulani",
+  "name": "Halekulani",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/halekulani-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "pineapple wedge, citrus wheel, or pineapple fronds, for garnish"
+}

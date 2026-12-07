@@ -1,0 +1,41 @@
+{
+  "id": "sawyer",
+  "name": "Sawyer",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/sawyer/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 14,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 7,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 7,
+      "unit": "dash"
+    }
+  ]
+}

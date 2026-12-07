@@ -1,0 +1,36 @@
+{
+  "id": "keoke-coffee",
+  "name": "Keoke Coffee",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/keoke-coffee/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "coffee",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cacao-dark",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "cream",
+      "unit": "float"
+    }
+  ],
+  "garnishText": "Garnish with ground cinnamon."
+}

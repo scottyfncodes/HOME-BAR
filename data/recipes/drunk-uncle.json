@@ -1,0 +1,27 @@
+{
+  "id": "drunk-uncle",
+  "name": "Drunk Uncle",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/drunk-uncle"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "islay-scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a twist of grapefruit."
+}

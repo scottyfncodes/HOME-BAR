@@ -1,0 +1,42 @@
+{
+  "id": "kingston-club",
+  "name": "Kingston Club",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/kingston-club/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "drambuie",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fernet",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange twist"
+}

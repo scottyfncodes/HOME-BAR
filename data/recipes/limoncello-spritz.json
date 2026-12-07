@@ -1,0 +1,28 @@
+{
+  "id": "limoncello-spritz",
+  "name": "Limoncello Spritz",
+  "source": {
+    "name": "Difford's Guide",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/4242/limoncello-spritz"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "limoncello",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Prosecco"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon slice"
+}

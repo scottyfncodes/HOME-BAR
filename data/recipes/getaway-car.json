@@ -1,0 +1,37 @@
+{
+  "id": "getaway-car",
+  "name": "Getaway Car",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/getaway-car/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ancho-reyes",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime wheel and a sprinkle of ancho powder"
+}

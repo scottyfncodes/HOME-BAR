@@ -1,0 +1,38 @@
+{
+  "id": "banana-daiquiri",
+  "name": "Banana Daiquiri",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/palomarbanana-daiquiri/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-banane",
+      "amount": 4.5,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "banana",
+      "amount": 4,
+      "unit": "count",
+      "label": "chunks"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Three pieces of banana-shaped hard candy (optional)"
+}

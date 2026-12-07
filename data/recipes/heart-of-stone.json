@@ -1,0 +1,37 @@
+{
+  "id": "heart-of-stone",
+  "name": "Heart of Stone",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/heart-of-stone-boulevardier-variation/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 3,
+      "unit": "drop"
+    }
+  ],
+  "garnishText": "Flamed orange peel"
+}

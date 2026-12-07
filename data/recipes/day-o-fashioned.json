@@ -1,0 +1,38 @@
+{
+  "id": "day-o-fashioned",
+  "name": "Day-O’ Fashioned",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/day-o-fashioned/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dark-rum",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-banane",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee",
+      "amount": 1,
+      "unit": "barspoon",
+      "as": "Cold brew coffee"
+    }
+  ],
+  "garnishText": "orange slice, black cherry"
+}

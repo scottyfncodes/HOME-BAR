@@ -1,0 +1,26 @@
+{
+  "id": "campbeltown",
+  "name": "Campbeltown",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/campbeltown/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

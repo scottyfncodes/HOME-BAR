@@ -1,0 +1,38 @@
+{
+  "id": "electric-current-fizz",
+  "name": "Electric Current Fizz",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/electric-current-fizz/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Prairie Oyster in a shot glass"
+}

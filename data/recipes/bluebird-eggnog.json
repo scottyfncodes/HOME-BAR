@@ -1,0 +1,38 @@
+{
+  "id": "bluebird-eggnog",
+  "name": "Bluebird Eggnog",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/bluebird-eggnog/?utm_source=Sailthru&utm_medium=email&utm_campaign=20241214_Punch_Content_5%20Things%20to%20Drink%20and%20Read%20This%20Weekend&utm_term=Punch%20-%20Latest%20%28LIST%20TO%20SEND%20TO%29%20%2A%2ASecond%20Attempt%2A%2A"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cream",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "white-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "white chocolate eggshell (see Editor’s Note)"
+}

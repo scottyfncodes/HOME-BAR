@@ -1,0 +1,36 @@
+{
+  "id": "insanely-good-gin-tonic",
+  "name": "Insanely Good Gin & Tonic",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/insanely-good-gin-tonic/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "tonic-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "lime wheel"
+}

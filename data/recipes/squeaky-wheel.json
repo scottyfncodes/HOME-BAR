@@ -1,0 +1,37 @@
+{
+  "id": "squeaky-wheel",
+  "name": "Squeaky Wheel",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/squeaky-wheel-mezcal-negroni/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaretto",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Orange twist"
+}

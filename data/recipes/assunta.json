@@ -1,0 +1,31 @@
+{
+  "id": "assunta",
+  "name": "Assunta",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/assunta-an-italian-mule/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaretto",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Lime wedge"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "boothby",
+  "name": "Boothby",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/boothby-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 30,
+      "max": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Skewered maraschino cherry"
+}

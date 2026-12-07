@@ -1,0 +1,33 @@
+{
+  "id": "jagerita",
+  "name": "Jägerita",
+  "source": {
+    "name": "Jeffrey Morgenthaler",
+    "url": "https://jeffreymorgenthaler.com/my-five-favorite-guilty-pleasure-drinks/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jagermeister",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "pineapple wedge"
+}

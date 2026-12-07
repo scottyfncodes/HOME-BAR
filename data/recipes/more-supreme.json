@@ -1,0 +1,32 @@
+{
+  "id": "more-supreme",
+  "name": "More Supreme",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/more-supreme/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "freshly cracked black pepper"
+}

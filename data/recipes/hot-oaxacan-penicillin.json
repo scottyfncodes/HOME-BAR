@@ -1,0 +1,37 @@
+{
+  "id": "hot-oaxacan-penicillin",
+  "name": "Hot Oaxacan Penicillin",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/hot-oaxacan-penicillin/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "water",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon wheel"
+}

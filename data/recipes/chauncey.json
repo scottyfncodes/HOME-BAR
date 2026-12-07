@@ -1,0 +1,37 @@
+{
+  "id": "chauncey",
+  "name": "Chauncey",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/chauncey/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon or orange twist"
+}

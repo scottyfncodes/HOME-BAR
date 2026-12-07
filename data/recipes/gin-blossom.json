@@ -1,0 +1,32 @@
+{
+  "id": "gin-blossom",
+  "name": "Gin Blossom",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/gin-blossom/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange peel"
+}

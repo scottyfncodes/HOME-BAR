@@ -1,0 +1,32 @@
+{
+  "id": "island-time",
+  "name": "Island Time",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/island-time-a-rum-negroni/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-banane",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lime twist"
+}

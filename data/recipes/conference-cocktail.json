@@ -1,0 +1,47 @@
+{
+  "id": "conference-cocktail",
+  "name": "Conference Cocktail",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/conference-cocktail"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "baby-turtle",
+  "name": "Baby Turtle",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/baby-turtle/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cinnamon-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "grated cinnamon"
+}

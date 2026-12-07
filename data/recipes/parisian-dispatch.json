@@ -1,0 +1,33 @@
+{
+  "id": "parisian-dispatch",
+  "name": "Parisian Dispatch",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/parisian-dispatch-a-blanc-vermouth-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 90,
+      "max": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Fresh mint"
+}

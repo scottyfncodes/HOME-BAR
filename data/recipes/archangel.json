@@ -1,0 +1,28 @@
+{
+  "id": "archangel",
+  "name": "Archangel",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/archangel/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 67.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 2,
+      "unit": "count",
+      "label": "slices"
+    }
+  ],
+  "garnishText": "lemon peel"
+}

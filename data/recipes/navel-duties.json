@@ -1,0 +1,38 @@
+{
+  "id": "navel-duties",
+  "name": "Navel Duties",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/navel-duties-spirit-free-mai-tai-riff/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "orgeat",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "espresso",
+      "amount": 2,
+      "unit": "count",
+      "label": "shot"
+    }
+  ],
+  "garnishText": "Fresh mint sprig, orange slice"
+}
