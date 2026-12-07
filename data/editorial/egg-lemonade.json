@@ -1,0 +1,44 @@
+{
+  "id": "egg-lemonade",
+  "description": "Plain lemonade shaken with a whole egg, which turns it silky and pale gold under a soft foam. Tart and rich at once, closer to a flip than a soft drink.",
+  "steps": [
+    "Muddle the half lemon and half lime well with the sugar in a shaker.",
+    "Add the egg and the still water and shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with slices of orange and pineapple and a few cherries, and serve with straws."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "bright",
+    "creamy",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Orange slice",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Pineapple slice",
+      "ingredient": "pineapple"
+    },
+    {
+      "text": "Cocktail cherries",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#f0e2a8",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  },
+  "riffOn": "plain-lemonade"
+}

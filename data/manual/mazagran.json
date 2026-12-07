@@ -1,0 +1,32 @@
+{
+  "id": "mazagran",
+  "name": "Mazagran",
+  "aka": [
+    "Café Mazagran"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mazagran_(drink)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "espresso",
+      "amount": 1,
+      "unit": "count",
+      "label": "shot",
+      "note": "Sweetened before it goes over the ice"
+    },
+    {
+      "ingredient": "sugar",
+      "unit": "text",
+      "label": "To taste"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 1,
+      "unit": "count",
+      "label": "slice"
+    }
+  ]
+}

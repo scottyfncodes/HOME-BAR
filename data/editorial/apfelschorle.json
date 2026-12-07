@@ -1,0 +1,27 @@
+{
+  "id": "apfelschorle",
+  "description": "Apple juice cut half and half with sparkling water: lighter, drier and far more thirst-quenching than the juice on its own. What Germans, Austrians and the Swiss reach for after sport or on a hot day.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the apple juice.",
+    "Top with the sparkling water and stir once, gently."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "refreshing",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#e2b04c",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

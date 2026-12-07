@@ -1,0 +1,32 @@
+{
+  "id": "caffe-shakerato",
+  "name": "Caffè Shakerato",
+  "aka": [
+    "Shakerato"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Caff%C3%A8_shakerato"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "espresso",
+      "amount": 2,
+      "unit": "count",
+      "label": "shots",
+      "note": "Typically a double shot"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "unit": "text",
+      "label": "A small amount",
+      "optional": true,
+      "subs": [
+        {
+          "use": "sugar"
+        }
+      ]
+    }
+  ]
+}

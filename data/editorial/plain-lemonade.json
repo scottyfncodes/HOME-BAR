@@ -1,0 +1,42 @@
+{
+  "id": "plain-lemonade",
+  "description": "Lemon and lime muddled with sugar, then shaken with still water and ice. Tart, fresh and rounder than juice alone, because the peel's oils go in too.",
+  "steps": [
+    "Muddle the half lemon and half lime well with the sugar in a shaker.",
+    "Add ice and the still water, and shake well.",
+    "Strain into a highball glass over fresh ice.",
+    "Garnish with slices of orange and pineapple and a few cherries, and serve with straws."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "bright",
+    "refreshing",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Orange slice",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Pineapple slice",
+      "ingredient": "pineapple"
+    },
+    {
+      "text": "Cocktail cherries",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#f1ecc4",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
+}

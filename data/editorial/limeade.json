@@ -1,0 +1,32 @@
+{
+  "id": "limeade",
+  "description": "The juice of three limes shaken with sugar and still water. Sharper and greener than lemonade, with a bite that wakes you up on a hot day.",
+  "steps": [
+    "Put the lime juice and sugar in a shaker and stir until the sugar starts to dissolve.",
+    "Add ice and the still water, and shake well.",
+    "Pour everything, ice and all, into a highball glass, adding more ice if needed.",
+    "Garnish with fresh fruit and serve with straws."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "bright",
+    "refreshing",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Fresh fruit"
+    }
+  ],
+  "look": {
+    "color": "#e6edc4",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}
