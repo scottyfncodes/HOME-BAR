@@ -1,0 +1,19 @@
+{
+  "id": "mexican-firing-squad",
+  "description": "A tequila sour colored and sweetened with grenadine, then pulled back into line by a heavy hand of bitters. Tart, pomegranate-fruity and faintly spiced; easy to like on a hot afternoon.",
+  "steps": [
+    "Shake the tequila, lime juice, grenadine and bitters hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "spiced"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime wheel", "ingredient": "lime" }],
+  "look": { "color": "#d9546a", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sea-breeze",
+  "description": "Tart cranberry and bitter grapefruit over vodka: dry for a fruit drink, and very cold. Make it by the jug when the weather turns warm.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, cranberry juice and grapefruit juice.",
+    "Stir gently for about 10 seconds.",
+    "Garnish with a twist of orange zest and a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bright", "fruity", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    { "text": "Orange zest", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "A drink called the sea breeze existed by the late 1920s, but it was made with gin and grenadine. Today's version descends from the Cape Codder, which the cranberry growers of Ocean Spray created in 1945 while promoting their juice as a mixer. By some accounts the breeze drinks did not become very popular until the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Sea_breeze_(cocktail)"
+  },
+  "riffOn": "cape-codder"
+}

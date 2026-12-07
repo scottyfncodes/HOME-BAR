@@ -1,0 +1,20 @@
+{
+  "id": "bitter-giuseppe",
+  "description": "Cynar sits where the whiskey would be in a Manhattan: dark, bittersweet and earthy, brightened by lemon and a heavy hand of orange bitters. Low in alcohol, big in flavor.",
+  "steps": [
+    "Stir the Cynar, sweet vermouth, lemon juice and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "rich"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

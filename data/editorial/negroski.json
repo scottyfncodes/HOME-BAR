@@ -1,0 +1,22 @@
+{
+  "id": "negroski",
+  "description": "The Negroni's bittersweet tug of war with vodka holding the rope instead of gin. Cleaner and less herbal, which leaves the Campari and vermouth squarely in charge.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the vodka, Campari and sweet vermouth.",
+    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Garnish with a slice of orange."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "negroni",
+  "flavors": ["bitter", "sweet", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "negroni"
+}

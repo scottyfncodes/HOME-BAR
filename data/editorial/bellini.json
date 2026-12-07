@@ -1,0 +1,25 @@
+{
+  "id": "bellini",
+  "description": "Ripe peach and cold Prosecco, soft and barely sweet. It is only ever as good as the fruit, so make it in summer with white peaches if you can find them.",
+  "steps": [
+    "Chill a flute.",
+    "Pour the peach purée into the chilled flute.",
+    "Add the Prosecco slowly, since it foams up as it meets the purée.",
+    "Stir gently, once, to combine."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["fruity", "refreshing", "sweet"],
+  "era": "classic",
+  "occasions": ["brunch", "aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Invented sometime between 1934 and 1948 by Giuseppe Cipriani, founder of Harry's Bar in Venice. He named it the Bellini because its pink color reminded him of a painting by the 15th-century Venetian artist Giovanni Bellini. It began as a seasonal specialty at the bar.",
+    "source": "https://en.wikipedia.org/wiki/Bellini_(cocktail)"
+  }
+}

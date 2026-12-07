@@ -1,0 +1,26 @@
+{
+  "id": "pisco-sour",
+  "description": "Grapey, floral pisco under a thick white foam dotted with bitters. Sharper and more perfumed than a Whiskey Sour, and the bitters on top are the first thing you smell with every sip.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the pisco, lemon juice, simple syrup and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into the chilled coupe and let the foam settle for a moment.",
+    "Dot a few dashes of Angostura bitters onto the foam."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "floral", "creamy"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "A few dashes of Angostura bitters on the foam", "ingredient": "angostura-bitters" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "head": true, "garnish": "bitters" },
+  "history": {
+    "text": "Historians and drink experts agree the cocktail as known today was invented in Lima in the early 1920s by Victor Vaughen Morris, an American who opened Morris' Bar there in 1916. The oldest known mentions are advertisements for the bar. Mario Bruiget, a Peruvian bartender at Morris' Bar, added the egg white and Angostura bitters later in the 1920s. Peru and Chile both claim it as their national drink.",
+    "source": "https://en.wikipedia.org/wiki/Pisco_sour"
+  },
+  "riffOn": "whiskey-sour"
+}

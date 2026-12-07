@@ -1,0 +1,22 @@
+{
+  "id": "palmetto",
+  "description": "What happens when Jamaican rum takes the whiskey's seat in a Manhattan. Funky, molasses-rich and smoothed by sweet vermouth, it can stand in for dessert.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Jamaican rum, sweet vermouth and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a strip of orange peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "boozy", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange peel", "ingredient": "orange" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "manhattan"
+}

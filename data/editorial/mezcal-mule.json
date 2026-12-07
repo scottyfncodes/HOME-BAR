@@ -1,0 +1,26 @@
+{
+  "id": "mezcal-mule",
+  "description": "Smoky mezcal, tart passion fruit and cool cucumber under a short pour of ginger beer. Less a long fizzy mule than a fruity, spicy sour with bubbles, and better for it.",
+  "steps": [
+    "Muddle the cucumber slices with the agave syrup in a shaker.",
+    "Add the mezcal, lime juice and passion fruit puree and shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine strainer into a rocks glass over fresh ice.",
+    "Top with the ginger beer.",
+    "Garnish with a slice of cucumber, a piece of candied ginger and a pinch of chili powder."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": ["smoky", "fruity", "spiced"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Cucumber slice", "ingredient": "cucumber" },
+    { "text": "Candied ginger" },
+    { "text": "Pinch of chili powder" }
+  ],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "cucumber" },
+  "riffOn": "moscow-mule"
+}

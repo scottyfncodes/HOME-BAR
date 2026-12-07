@@ -1,0 +1,24 @@
+{
+  "id": "lemon-drop-martini",
+  "description": "Sweet-tart and lemony, closer to candy than to any Martini, with a sugared rim that does half the work. Good for people who say they do not like strong drinks.",
+  "steps": [
+    "Rub the rim of a chilled martini glass with a cut lemon and dip it in sugar.",
+    "Shake the vodka, triple sec and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass, pouring into the middle so the rim stays intact."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Sugar rim", "ingredient": "sugar" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "sugar-rim" },
+  "history": {
+    "text": "Invented sometime in the 1970s by Norman Jay Hobday, founder of Henry Africa's, a fern bar in San Francisco's Russian Hill neighborhood that opened in 1969. It was most likely named after lemon drop candy, and it spread quickly to other saloons in the city.",
+    "source": "https://en.wikipedia.org/wiki/Lemon_drop_(cocktail)"
+  }
+}

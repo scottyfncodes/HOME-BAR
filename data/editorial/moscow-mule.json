@@ -1,0 +1,25 @@
+{
+  "id": "moscow-mule",
+  "description": "Vodka steps back and lets the ginger beer and lime do the talking. Spicy, sharp and ice cold, most of all from a copper mug that frosts in your hand.",
+  "steps": [
+    "Fill a copper mug with ice.",
+    "Pour in the vodka and ginger beer.",
+    "Add the lime juice and stir once, gently.",
+    "Garnish with a slice of lime."
+  ],
+  "glass": "copper-mug",
+  "ice": "cubes",
+  "method": "built",
+  "family": "mule",
+  "flavors": ["spiced", "refreshing", "bright"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime slice", "ingredient": "lime" }],
+  "look": { "color": "#e8dcae", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lime" },
+  "history": {
+    "text": "A 1948 New York Herald Tribune account dates it to 1941 at the Chatham Hotel in New York, where Jack Morgan of Cock 'n' Bull ginger beer and John Martin and Rudolph Kunett of Heublein and its Smirnoff vodka put their products together. A version published in 2007 instead credits Wes Price, who said he just wanted to clean out the basement. The copper mug caught on through Martin's sales trips.",
+    "source": "https://en.wikipedia.org/wiki/Moscow_mule"
+  }
+}

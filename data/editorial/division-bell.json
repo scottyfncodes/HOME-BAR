@@ -1,0 +1,21 @@
+{
+  "id": "division-bell",
+  "description": "Smoke, bitter orange and maraschino's cherry-pit funk, pulled tight by lime. If you like a Last Word or a Paper Plane, this is the mezcal drink to try next.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the mezcal, Aperol, maraschino liqueur and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a grapefruit twist over the top and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["smoky", "bitter", "bright"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Grapefruit twist", "ingredient": "grapefruit" }],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "grapefruit" },
+  "riffOn": "last-word"
+}

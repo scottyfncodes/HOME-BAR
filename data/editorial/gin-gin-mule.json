@@ -1,0 +1,22 @@
+{
+  "id": "gin-gin-mule",
+  "description": "Mint, lime and the warm bite of ginger beer, as if a Mojito and a Moscow Mule had settled their differences over gin. Easy to like, even for people who say they do not drink gin.",
+  "steps": [
+    "In a shaker, gently muddle the mint with the lime juice and simple syrup.",
+    "Add the gin and shake with ice for 10 seconds.",
+    "Strain through a fine sieve into a highball glass filled with fresh ice.",
+    "Top with the ginger beer and stir once.",
+    "Garnish with a few mint leaves."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": ["refreshing", "minty", "spiced"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Mint leaves", "ingredient": "mint" }],
+  "look": { "color": "#e8dcae", "body": "cloudy", "garnish": "mint" },
+  "riffOn": "moscow-mule"
+}

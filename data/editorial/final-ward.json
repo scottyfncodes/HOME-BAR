@@ -1,0 +1,21 @@
+{
+  "id": "final-ward",
+  "description": "The Last Word rebuilt on rye and lemon. Still sharp, herbal and equal parts, but warmer and spicier where the original is cool and piney.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rye, green Chartreuse, maraschino liqueur and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Drop a cocktail cherry into the bottom of the glass."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["herbal", "bright", "sweet"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Cocktail cherry, at the bottom of the glass", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#d3d68a", "body": "cloudy", "garnish": "cherry" },
+  "riffOn": "last-word"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "cardinale",
+  "description": "A Negroni made with dry vermouth instead of sweet. Leaner, drier and more sharply bitter, it suits anyone who finds the original a touch syrupy.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, Campari and dry vermouth with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "dry", "herbal"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "negroni"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "french-martini",
+  "description": "Vodka made soft and fruity with raspberry liqueur and pineapple, shaken until a pale foam settles on top. Sweet, pink and unapologetically a party drink.",
+  "steps": [
+    "Chill a martini glass.",
+    "Shake the vodka, raspberry liqueur and pineapple juice hard with ice for 12 to 15 seconds; the pineapple froths into a pale foam.",
+    "Strain into the chilled glass.",
+    "Squeeze a strip of lemon peel over the surface to release its oil, then discard it."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["fruity", "sweet", "tropical"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon peel, squeezed over the drink and discarded", "ingredient": "lemon" }],
+  "look": { "color": "#e58a9b", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Invented in the 1980s at one of Keith McNally's New York City bars, it later appeared on the drinks menu at his restaurant Balthazar in SoHo in 1996. It is not a true Martini; what makes it French is Chambord, a black raspberry liqueur from France.",
+    "source": "https://en.wikipedia.org/wiki/French_martini"
+  }
+}

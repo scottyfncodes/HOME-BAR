@@ -1,0 +1,21 @@
+{
+  "id": "kingston-negroni",
+  "description": "The Negroni with gin traded for Jamaican rum, whose ripe, funky fruit meets Campari head on. Heavier and wilder than the original, and a good argument for owning the rum.",
+  "steps": [
+    "Stir the rum, sweet vermouth and Campari with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with an orange slice."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "rich", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "negroni"
+}

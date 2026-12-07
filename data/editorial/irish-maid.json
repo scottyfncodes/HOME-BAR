@@ -1,0 +1,20 @@
+{
+  "id": "irish-maid",
+  "description": "Cool cucumber and elderflower wrapped around a soft Irish whiskey sour. Fresh and garden-scented, it is the whiskey drink to pour for people who say they do not like whiskey.",
+  "steps": [
+    "Muddle the cucumber slices in the bottom of a shaker.",
+    "Add the whiskey, elderflower liqueur, lemon juice and simple syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a cucumber slice."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["refreshing", "bright", "floral"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Cucumber slice", "ingredient": "cucumber" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "cucumber" }
+}

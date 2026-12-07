@@ -1,0 +1,21 @@
+{
+  "id": "la-louisiane",
+  "description": "Rye and sweet vermouth made lush with Bénédictine, then sharpened by absinthe and Peychaud's. Sweeter and more perfumed than a Manhattan; pour it late in the evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, sweet vermouth, Bénédictine, absinthe and Peychaud's bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "herbal", "sweet", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "cherry" }
+}

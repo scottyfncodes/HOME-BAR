@@ -1,0 +1,26 @@
+{
+  "id": "shirley-temple",
+  "description": "Ginger ale turned pink with grenadine and crowned with a cherry. Sweet and fizzy, it has been letting children and non-drinkers join the round for generations.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the splash of grenadine.",
+    "Top with the ginger ale.",
+    "Stir once, gently, so the drink turns pink and keeps its fizz.",
+    "Garnish with a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["sweet", "refreshing", "fruity"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "It may have been invented at Chasen's, a restaurant in West Hollywood, for the child actress Shirley Temple, though other claims exist. Temple herself said in a 1986 interview that the Brown Derby in Hollywood created it in about the mid-1930s, that she had nothing to do with it, and that she found it too sweet.",
+    "source": "https://en.wikipedia.org/wiki/Shirley_Temple_(drink)"
+  }
+}

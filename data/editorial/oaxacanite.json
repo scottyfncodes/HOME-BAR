@@ -1,0 +1,20 @@
+{
+  "id": "oaxacanite",
+  "description": "Smoke, honey and lime in a sour that splits its base between mezcal and blanco tequila. Bitters and a grapefruit twist add a spiced, pithy edge that keeps the honey in check.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the mezcal, tequila, honey syrup, lime juice and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Squeeze a grapefruit twist over the surface and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "bright", "sweet"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Grapefruit twist", "ingredient": "grapefruit" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "grapefruit" }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "angel-face",
+  "description": "Apricot and apple over a base of gin, with no citrus to cut them: soft, fruity and all alcohol. Sip it slowly, because it is a good deal stronger than its name.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, apricot liqueur and apple brandy with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": ["fruity", "boozy", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "The drink first appears in the Savoy Cocktail Book, compiled by Harry Craddock, in 1930.",
+    "source": "https://en.wikipedia.org/wiki/Angel_face_(cocktail)"
+  }
+}

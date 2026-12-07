@@ -1,0 +1,25 @@
+{
+  "id": "pegu-club",
+  "description": "Dry, sharp and faintly bitter, with orange liqueur and two kinds of bitters giving the gin a grapefruit-like edge. A hot-weather drink that wakes up the appetite.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, Cointreau, lime juice, Angostura bitters and orange bitters hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a lime twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["dry", "bright", "bitter"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime twist", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lime" },
+  "history": {
+    "text": "This was the signature drink of the Pegu Club, a club for senior British officials and businessmen just outside Rangoon in Burma. It first appeared in the 1923 book ABC of Mixing Cocktails by \"Harry\" of Ciro's, made with preserved lime juice rather than fresh. The drink was revived in the early 2000s, and Audrey Saunders opened a New York bar of the same name in 2005.",
+    "source": "https://en.wikipedia.org/wiki/Pegu_Club_(cocktail)"
+  }
+}

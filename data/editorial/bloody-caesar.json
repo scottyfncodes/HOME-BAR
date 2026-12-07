@@ -1,0 +1,31 @@
+{
+  "id": "bloody-caesar",
+  "description": "Canada's answer to the Bloody Mary, made with clam and tomato juice. Briny, peppery and far more drinkable than it sounds, especially the morning after.",
+  "steps": [
+    "Rub a lime wedge around the rim of a highball glass and dip the rim in celery salt.",
+    "Fill the glass with ice.",
+    "Add the vodka, Clamato, Worcestershire sauce, hot sauce and horseradish.",
+    "Stir gently for 10 seconds, taste, and adjust the heat.",
+    "Garnish with a celery stalk and a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "savory",
+  "flavors": ["savory", "spiced"],
+  "era": "modern-classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Celery salt rim", "ingredient": "celery-salt" },
+    { "text": "Celery stalk", "ingredient": "celery" },
+    { "text": "Lime wedge", "ingredient": "lime" }
+  ],
+  "look": { "color": "#b5391f", "body": "opaque", "garnish": "celery" },
+  "history": {
+    "text": "Walter Chell, a restaurant manager at the Calgary Inn in Calgary, Alberta, invented the Caesar in 1969 when asked for a signature drink for the hotel's new Italian restaurant. He said the idea came from spaghetti alle vongole, pasta with tomato sauce and clams. A recipe combining vodka, tomato juice and clam juice had been published as early as 1951.",
+    "source": "https://en.wikipedia.org/wiki/Caesar_(cocktail)"
+  },
+  "riffOn": "bloody-mary"
+}

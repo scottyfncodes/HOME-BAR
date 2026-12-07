@@ -1,0 +1,21 @@
+{
+  "id": "income-tax",
+  "description": "Gin and both vermouths with a splash of orange juice, pulled into line by Angostura. Drier and spicier than the juice suggests, and some consolation in tax season.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, sweet vermouth, dry vermouth, orange juice and bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange wedge."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": ["herbal", "dry", "fruity"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange wedge", "ingredient": "orange" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "orange" },
+  "riffOn": "bronx"
+}

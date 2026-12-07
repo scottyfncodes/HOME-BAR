@@ -1,0 +1,22 @@
+{
+  "id": "zero-proof-hurricane",
+  "description": "Passion fruit and lemon lengthened with soda: tart, tropical and the color of a sunset. It keeps the fruit and the tall glass of a Hurricane and leaves the rum on the shelf.",
+  "steps": [
+    "Shake the lemon juice, passion fruit syrup, grenadine and bitters with ice for 10 seconds.",
+    "Strain into a hurricane glass filled with fresh ice.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with a cherry or a lemon wheel."
+  ],
+  "glass": "hurricane",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": ["tropical", "fruity", "bright", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry or a lemon wheel", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#f0a58c", "body": "translucent", "garnish": "cherry" },
+  "riffOn": "hurricane"
+}

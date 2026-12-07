@@ -1,0 +1,25 @@
+{
+  "id": "tequila-sunrise",
+  "description": "Looks better than it has any right to: orange at the top, deep red at the bottom, and no skill involved. Sweet, juicy and gentle on the tequila, for brunch or a pool that may or may not exist.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila and orange juice.",
+    "Pour the grenadine slowly down the inside of the glass so it sinks to the bottom. Do not stir.",
+    "Garnish with half a slice of orange."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "sweet", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["brunch", "party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Half an orange slice", "ingredient": "orange" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "accent": "#d9546a", "accentAt": "bottom", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "The first Tequila Sunrise, made with crème de cassis, lime and soda, was created by Gene Sulit at the Arizona Biltmore Hotel in the 1930s or 1940s. The orange juice and grenadine version came from Bobby Lozoff and Billy Rice at the Trident in Sausalito, California, in the early 1970s, and spread after Mick Jagger tried one at a party there launching the Rolling Stones' 1972 American tour.",
+    "source": "https://en.wikipedia.org/wiki/Tequila_sunrise"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "golden-dream",
+  "description": "Vanilla, anise and orange under a soft blanket of cream, something like a melted orange creamsicle with a herbal streak. Small, sweet and meant for after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Galliano, triple sec, orange juice and cream hard with ice for 12 to 15 seconds, until smooth and frothy.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "cream",
+  "flavors": ["creamy", "sweet", "fruity"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e9c55a", "body": "opaque", "garnish": "none" },
+  "history": {
+    "text": "Popular in the 1960s and 1970s, it originated at the Old King Bar in Miami, where it was mixed by Raimundo Alvarez. The drink was dedicated to the actress Joan Crawford and became quite popular on the east coast of the United States at the end of the 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Golden_dream_(cocktail)"
+  }
+}

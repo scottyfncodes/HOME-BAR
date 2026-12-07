@@ -1,0 +1,20 @@
+{
+  "id": "monte-cassino",
+  "description": "Equal parts rye, Bénédictine, yellow Chartreuse and lemon: honeyed, herbal and tart all at once, with the whiskey keeping order. If you like a Last Word, meet its warmer cousin.",
+  "steps": [
+    "Shake the rye, Bénédictine, yellow Chartreuse and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into a chilled coupe.",
+    "Twist a strip of lemon peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["herbal", "bright", "sweet"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "last-word"
+}

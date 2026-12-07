@@ -1,0 +1,23 @@
+{
+  "id": "naked-and-famous",
+  "description": "Smoke, bitter orange, honeyed herbs and lime in equal parts, every one of them loud and none shouting over the others. Tart and vivid, and a friendly first step into mezcal.",
+  "steps": [
+    "Shake the mezcal, yellow Chartreuse, Aperol and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["smoky", "bitter", "bright", "herbal"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Joaquín Simó created it in 2011 at Death and Company in New York, combining elements of the Last Word and the Paper Plane. His notes call for \"an aggressively smoky, funky mezcal\" that can hold its own against two complex liqueurs, and he has said the name comes from a lyric in Tricky's song \"Tricky Kid\". The IBA added it to its official list in 2020.",
+    "source": "https://en.wikipedia.org/wiki/Naked_and_famous_(cocktail)"
+  },
+  "riffOn": "last-word"
+}

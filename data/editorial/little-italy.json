@@ -1,0 +1,21 @@
+{
+  "id": "little-italy",
+  "description": "A Manhattan with an Italian accent: Cynar stands in for the bitters and brings a dark, earthy, bittersweet depth. For the nights when a plain Manhattan feels too polite.",
+  "steps": [
+    "Stir the rye, Cynar and sweet vermouth with ice for 20 to 30 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with a cocktail cherry or two on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["bitter", "rich", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherries on a pick", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "cherry" },
+  "riffOn": "manhattan"
+}

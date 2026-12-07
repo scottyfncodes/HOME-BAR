@@ -1,0 +1,24 @@
+{
+  "id": "gin-basil-smash",
+  "description": "Bright green and intensely fresh, a gin sour shaken with enough basil to taste peppery and almost savory. Make it whenever there is a basil plant that needs cutting back.",
+  "steps": [
+    "Put the basil leaves in a shaker with the lemon juice and simple syrup and muddle firmly, until the leaves are bruised and the liquid turns green.",
+    "Add the gin and shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine sieve into a rocks glass filled with fresh ice.",
+    "Garnish with a few basil leaves."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": ["herbal", "bright", "refreshing"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Basil leaves", "ingredient": "basil" }],
+  "look": { "color": "#b9cf8e", "body": "cloudy", "garnish": "herb" },
+  "history": {
+    "text": "Created in 2008 by the German bartender Jörg Meyer at his bar Le Lion in Hamburg, and inspired by the Whiskey Smash. Meyer first sold it as the Gin Pesto before giving it its current name.",
+    "source": "https://en.wikipedia.org/wiki/Gin_basil_smash"
+  }
+}

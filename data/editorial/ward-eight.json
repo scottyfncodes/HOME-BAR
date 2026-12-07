@@ -1,0 +1,24 @@
+{
+  "id": "ward-eight",
+  "description": "A rye sour with orange juice softening the lemon and a little grenadine for color. Fruitier and gentler than a Whiskey Sour, with the rye still plainly in charge.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rye, lemon juice, orange juice and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a twist of orange peel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "boozy"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "It is traced to 1898 and the bar of the Locke-Ober restaurant in Boston. The story goes that it was created to honor the election of the political boss Martin Lomasney, and named for the city's Ward 8, which reliably delivered him a winning margin. It was originally decorated with a small paper Massachusetts flag.",
+    "source": "https://en.wikipedia.org/wiki/Ward_8_(cocktail)"
+  }
+}

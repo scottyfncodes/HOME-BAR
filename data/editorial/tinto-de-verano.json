@@ -1,0 +1,25 @@
+{
+  "id": "tinto-de-verano",
+  "description": "Red wine made thirst-quenching: cold, fizzy and lightly lemony. Pour it on a hot afternoon when sangria sounds like too much work, and expect the glass to empty before the ice melts.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the red wine.",
+    "Top with the lemon soda and stir once, gently, to keep the fizz.",
+    "Garnish with a slice of lemon."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "fruity", "sweet"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon slice", "ingredient": "lemon" }],
+  "look": { "color": "#6a1b2a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "The name means red wine of summer. One account traces it to the early 20th century, when Federico Vargas mixed red wine and soda for his patrons at Venta Vargas in Córdoba, Spain. The drink is said to have been called un Vargas at first.",
+    "source": "https://en.wikipedia.org/wiki/Tinto_de_verano"
+  }
+}

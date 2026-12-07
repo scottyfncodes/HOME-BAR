@@ -1,0 +1,21 @@
+{
+  "id": "brainstorm",
+  "description": "Irish whiskey with just enough dry vermouth and Bénédictine to give it an herbal, honeyed edge. Strong, smooth and meant for slow sipping.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Irish whiskey, dry vermouth, Bénédictine and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "herbal"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

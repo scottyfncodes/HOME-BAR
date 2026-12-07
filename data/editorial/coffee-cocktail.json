@@ -1,0 +1,22 @@
+{
+  "id": "coffee-cocktail",
+  "description": "There is no coffee in it. Port, cognac and a whole egg shake into something that only looks like a milky coffee and tastes like a rich, boozy custard.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the port, cognac, simple syrup and whole egg without ice for 10 to 15 seconds to emulsify the egg.",
+    "Add ice and shake hard for another 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "flip",
+  "flavors": ["rich", "creamy", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#b08a66", "body": "opaque", "head": true, "garnish": "nutmeg" }
+}

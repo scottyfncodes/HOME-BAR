@@ -1,0 +1,21 @@
+{
+  "id": "absinthe-frappe",
+  "description": "Absinthe at its friendliest: ice cold, sweet with anise and clouded pale green by the melting ice. Made for a hot afternoon, and stronger than it tastes.",
+  "steps": [
+    "Fill a highball glass with crushed ice.",
+    "Shake the absinthe and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the crushed ice.",
+    "Top with the soda water and stir once to bring it together.",
+    "Garnish with a sprig of fresh mint."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": ["herbal", "refreshing", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#d3d68a", "body": "cloudy", "garnish": "mint" }
+}

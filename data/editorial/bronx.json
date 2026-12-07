@@ -1,0 +1,24 @@
+{
+  "id": "bronx",
+  "description": "A Martini loosened up with orange juice and both vermouths. Lighter and fruitier than its neighbors from the other boroughs, and far better when the juice is freshly squeezed.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, sweet vermouth, dry vermouth and orange juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": ["fruity", "herbal", "dry"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "More than one origin story survives. One credits Joseph Sormani, a Bronx restaurateur said to have come across the drink in Philadelphia in 1905. Another, told by the Waldorf-Astoria's historian, credits the hotel bartender Johnnie Solon, who said he named it after a visit to the Bronx Zoo. The name was in print by 1906.",
+    "source": "https://en.wikipedia.org/wiki/Bronx_(cocktail)"
+  }
+}

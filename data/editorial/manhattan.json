@@ -1,0 +1,23 @@
+{
+  "id": "manhattan",
+  "description": "Rye's spice wrapped in sweet vermouth, with a dash of bitters to hold the two together. Dark, silky and strong: what to pour when the day is over and dinner has not started.",
+  "steps": [
+    "Stir the rye, sweet vermouth and bitters with ice for 20 to 30 seconds.",
+    "Strain into a chilled coupe.",
+    "Garnish with a cocktail cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "rich", "spiced"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "Popular history has it invented at the Manhattan Club in the mid-1870s for a banquet hosted by Jennie Jerome, Winston Churchill's mother, but she was in France and pregnant at the time, so the story is likely fiction. Some of the earliest records are in two books of 1884: Charlie Paul's American and Other Drinks and O.H. Byron's The Modern Bartender's Guide.",
+    "source": "https://en.wikipedia.org/wiki/Manhattan_(cocktail)"
+  }
+}

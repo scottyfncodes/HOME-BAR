@@ -1,0 +1,21 @@
+{
+  "id": "don-lockwood",
+  "description": "Half bourbon, half peaty Islay Scotch, sweetened with maple and rounded off with chocolate bitters. A campfire of a nightcap, best poured once the dishes are done.",
+  "steps": [
+    "Stir the bourbon, Islay Scotch, maple syrup, chocolate bitters and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Squeeze an orange twist over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["smoky", "rich", "boozy"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "old-fashioned"
+}

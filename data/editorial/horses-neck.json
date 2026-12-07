@@ -1,0 +1,24 @@
+{
+  "id": "horses-neck",
+  "description": "Brandy and ginger ale under the long curl of lemon peel that gives the drink its name. Light, gently spicy and easy to keep sipping through a long evening.",
+  "steps": [
+    "Peel a lemon in one long spiral and hang it inside a highball glass, with one end hooked over the rim.",
+    "Fill the glass with ice cubes.",
+    "Pour in the brandy and ginger ale and stir gently.",
+    "Add a dash of Angostura bitters, if you like."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "spiced", "sweet"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 4,
+  "garnish": [{ "text": "Long spiral of lemon peel", "ingredient": "lemon" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Dating back to at least the 1900s, the horse's neck began as a non-alcoholic mix of ginger ale, ice and lemon peel. By the 1910s brandy or bourbon was being added for a \"horse's neck with a kick\". In the 1960s it became popular in Royal Navy wardrooms, displacing pink gin as the officers' preferred drink.",
+    "source": "https://en.wikipedia.org/wiki/Horse%27s_neck"
+  }
+}

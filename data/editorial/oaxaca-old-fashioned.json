@@ -1,0 +1,21 @@
+{
+  "id": "oaxaca-old-fashioned",
+  "description": "An Old Fashioned rebuilt on agave. Reposado tequila does the heavy lifting, a small pour of mezcal adds smoke, and chocolate bitters make it a slow sipper for late in the evening.",
+  "steps": [
+    "Stir the reposado tequila, mezcal, agave syrup and chocolate bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Squeeze an orange twist over the drink to release its oils, then drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["smoky", "boozy", "rich"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "old-fashioned"
+}

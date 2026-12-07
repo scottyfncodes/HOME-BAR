@@ -1,0 +1,21 @@
+{
+  "id": "white-negroni",
+  "description": "The shape of a Negroni with everything red taken out. Suze brings an earthy, floral bitterness, Lillet a soft honeyed sweetness, and the whole thing glows pale gold.",
+  "steps": [
+    "Stir the gin, Suze and Lillet Blanc with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Twist a strip of lemon peel over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "floral", "herbal"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f0dfa0", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "negroni"
+}

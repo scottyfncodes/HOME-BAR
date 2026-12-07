@@ -1,0 +1,21 @@
+{
+  "id": "rome-with-a-view",
+  "description": "Campari's bitterness cut with lime and stretched with soda, with dry vermouth keeping it light. Low in alcohol, long and sharp: a hot-afternoon drink for people who like their aperitivo tart.",
+  "steps": [
+    "Shake the Campari, dry vermouth, lime juice and simple syrup with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with an orange wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": ["bitter", "bright", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange wheel", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" }
+}

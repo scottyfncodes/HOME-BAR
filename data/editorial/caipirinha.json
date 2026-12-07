@@ -1,0 +1,25 @@
+{
+  "id": "caipirinha",
+  "description": "Lime, sugar and the grassy, slightly funky kick of cachaça, crushed together in the glass. Rough around the edges on purpose, and hard to beat on a hot day.",
+  "steps": [
+    "Cut the lime into small wedges and put them in a rocks glass with the sugar.",
+    "Muddle gently, pressing out the juice without shredding the peel, which turns the drink bitter.",
+    "Fill the glass with cracked ice.",
+    "Pour in the cachaça and stir gently to lift the lime and sugar through the drink."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "built",
+  "family": "sour",
+  "flavors": ["bright", "sweet", "refreshing"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "Its origin is unknown, though scholars are said to agree that it comes from the interior of the state of São Paulo. One account ties it to a 1918 remedy for Spanish flu made with lemon, garlic and honey; another credits landowning farmers around Piracicaba in the 19th century. It was declared Brazilian cultural heritage in 2003.",
+    "source": "https://en.wikipedia.org/wiki/Caipirinha"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "stinger",
+  "description": "Cognac with a cold flash of mint. It sounds like an odd pairing and drinks like an after-dinner mint with a spine; one is usually the right number.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the cognac and crème de menthe with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Float a mint leaf on top if you like."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "duo",
+  "flavors": ["minty", "boozy", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint leaf, optional", "ingredient": "mint" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "mint" },
+  "history": {
+    "text": "It dates from about 1890 in the United States and may derive from The Judge, a mix of brandy, crème de menthe and syrup in William Schmidt's 1892 book The Flowing Bowl. New York took to it at once as a society drink, taken after dinner rather than before. It began to lose favor in America in the late 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Stinger_(cocktail)"
+  }
+}

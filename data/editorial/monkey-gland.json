@@ -1,0 +1,22 @@
+{
+  "id": "monkey-gland",
+  "description": "Gin and orange juice sound like breakfast until the absinthe arrives. Fruity, anise-scented and the pink of a late sunset; stranger than it looks and better than it sounds.",
+  "steps": [
+    "Shake the gin, orange juice, absinthe and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "herbal", "sweet"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Created in the 1920s by Harry MacElhone, owner of Harry's New York Bar in Paris. It is named after the pseudo-scientific idea, developed by the doctor Serge Voronoff, that grafting monkey testicle tissue into humans would increase longevity.",
+    "source": "https://en.wikipedia.org/wiki/Monkey_gland_(cocktail)"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "seelbach",
+  "description": "A Champagne cocktail with a heavy hand on the bitters. Bourbon and orange liqueur sit underneath, the color is a rosy amber, and the finish is dry and spiced rather than sweet.",
+  "steps": [
+    "Chill a flute.",
+    "Stir the bourbon, Cointreau, Angostura bitters and Peychaud's bitters with ice in a mixing glass for 15 to 20 seconds.",
+    "Strain into the chilled flute.",
+    "Top slowly with the cold Champagne.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "stirred",
+  "family": "sparkling",
+  "flavors": ["spiced", "dry", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e39a5c", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "japanese-cocktail",
+  "description": "Nothing Japanese about it but the name: brandy stirred with almond syrup and bitters. Silky, nutty and strong, somewhere between an Old Fashioned and marzipan.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the brandy, orgeat and bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["nutty", "rich", "boozy"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

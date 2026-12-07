@@ -1,0 +1,21 @@
+{
+  "id": "sex-on-the-beach",
+  "description": "Peach, orange and cranberry with vodka somewhere underneath. Sweet, fruity and unserious, which is the whole point; mix a round for a crowd and nobody will complain.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, peach liqueur, orange juice and cranberry juice.",
+    "Stir briefly to blend the juices.",
+    "Garnish with half a slice of orange."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "punch",
+  "flavors": ["fruity", "sweet", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Half an orange slice", "ingredient": "orange" }],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" }
+}

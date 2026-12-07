@@ -1,0 +1,20 @@
+{
+  "id": "fancy-free",
+  "description": "Bourbon with a faint cherry-and-almond edge, because maraschino liqueur does the job that sugar does in an Old Fashioned. Three bottles, no syrup to make, done in a minute.",
+  "steps": [
+    "Stir the bourbon, maraschino liqueur, Angostura bitters and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Twist a strip of orange peel over the glass to release its oil, then drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["boozy", "rich", "fruity"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "old-fashioned"
+}

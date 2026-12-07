@@ -1,0 +1,29 @@
+{
+  "id": "bloody-mary",
+  "description": "Savory, peppery and thick enough to count as a first course. Stir it rather than shake it so the tomato juice keeps its body, then season it the way you like it.",
+  "steps": [
+    "Add the vodka, tomato juice, lemon juice, Worcestershire sauce, Tabasco, celery salt and black pepper to a mixing glass with ice.",
+    "Stir gently for about 10 seconds; shaking thins the tomato juice.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Taste and adjust the seasoning.",
+    "Garnish with a celery stick and, if you like, a lemon wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "savory",
+  "flavors": ["savory", "spiced", "bright"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Celery stick", "ingredient": "celery" },
+    { "text": "Lemon wedge (optional)", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#b5391f", "body": "opaque", "garnish": "celery" },
+  "history": {
+    "text": "Its origin is contested. Fernand Petiot is claimed to have first mixed vodka and tomato juice in 1921 at the New York Bar in Paris, later Harry's New York Bar. A New York gossip column of 1939 credited a half-and-half version to the comedian George Jessel, and Petiot said he worked out the seasoned drink in 1934 at the St. Regis Hotel's King Cole Room.",
+    "source": "https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)"
+  }
+}

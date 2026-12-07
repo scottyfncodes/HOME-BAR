@@ -1,0 +1,22 @@
+{
+  "id": "art-of-choke",
+  "description": "Earthy, bittersweet Cynar and light rum, lifted by mint and a trace of Chartreuse. A slow, stirred sipper for people who order the amaro instead of dessert.",
+  "steps": [
+    "Press the mint sprig gently in a mixing glass with the demerara syrup, just enough to bruise the leaves.",
+    "Add the white rum, Cynar, green Chartreuse and lime juice.",
+    "Fill with ice and stir for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with a fresh mint sprig."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "minty"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "mint" }
+}

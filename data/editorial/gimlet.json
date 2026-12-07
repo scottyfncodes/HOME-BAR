@@ -1,0 +1,24 @@
+{
+  "id": "gimlet",
+  "description": "Sharp, bracing and mostly gin, with lime and only enough sugar to keep the peace. This one uses fresh juice in place of the old lime cordial, so it tastes clean rather than candied.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "dry", "boozy"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime wheel", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" },
+  "history": {
+    "text": "The name is first attested in 1928, when the drink was described as gin and a spot of lime. The Savoy Cocktail Book (1930) gives half gin and half lime cordial, and Raymond Chandler's The Long Goodbye (1953) insists on the same. The name may come from the hole-boring tool; a theory crediting the Royal Navy surgeon Sir Thomas Gimlette goes unmentioned in his obituaries.",
+    "source": "https://en.wikipedia.org/wiki/Gimlet_(cocktail)"
+  }
+}

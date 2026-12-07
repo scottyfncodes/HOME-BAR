@@ -1,0 +1,22 @@
+{
+  "id": "picante",
+  "description": "Green, grassy heat on top of lime and agave. A fresh chili and a handful of cilantro are muddled into a tequila sour; how hot it gets depends on your chili, so taste a sliver first.",
+  "steps": [
+    "Gently muddle the piece of chili and the cilantro leaves in the bottom of a shaker.",
+    "Add the tequila, lime juice and agave syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into a rocks glass over fresh ice.",
+    "Garnish with the stem end of the chili."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["spiced", "bright", "herbal"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Stem end of the chili", "ingredient": "chilli" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "none" },
+  "riffOn": "tommys-margarita"
+}

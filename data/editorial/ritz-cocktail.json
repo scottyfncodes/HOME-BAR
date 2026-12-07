@@ -1,0 +1,22 @@
+{
+  "id": "ritz-cocktail",
+  "description": "For toasts that deserve more than plain Champagne. Cognac, orange liqueur and maraschino go in first, stirred cold, so there is brandy warmth under the bubbles and very little sweetness.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the cognac, Cointreau, lemon juice and maraschino with ice for 15 to 20 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with the Champagne, pouring slowly.",
+    "Squeeze a strip of orange zest over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "sparkling",
+  "flavors": ["dry", "fruity", "bright"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange zest", "ingredient": "orange" }],
+  "look": { "color": "#f0dfa0", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "new-york-sour",
+  "description": "The red wine floats on top like a stripe, so the first sips are dry and fruity before the lemon and whiskey of the sour underneath come through. Worth making for the look alone.",
+  "steps": [
+    "If using egg white, shake the whiskey, lemon juice, simple syrup and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Pour the red wine slowly over the back of a spoon held just above the surface, so it floats on top.",
+    "Garnish with a lemon twist and a cherry."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "rich", "fruity"],
+  "era": "classic",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Lemon twist", "ingredient": "lemon" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e2b45a", "body": "cloudy", "head": true, "accent": "#6a1b2a", "accentAt": "top", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "whiskey-sour"
+}

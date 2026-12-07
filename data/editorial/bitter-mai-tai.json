@@ -1,0 +1,21 @@
+{
+  "id": "bitter-mai-tai",
+  "description": "Campari does most of the work that rum usually does in a Mai Tai. Bitter orange meets almond and lime over crushed ice: tropical, but with a grown-up scowl.",
+  "steps": [
+    "Shake the Campari, Jamaican rum, Cointreau, orgeat and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with crushed ice.",
+    "Mound a little more crushed ice on top.",
+    "Garnish with a generous bouquet of mint."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["bitter", "bright", "nutty", "tropical"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint bouquet", "ingredient": "mint" }],
+  "look": { "color": "#a3301f", "body": "cloudy", "garnish": "mint" },
+  "riffOn": "mai-tai"
+}

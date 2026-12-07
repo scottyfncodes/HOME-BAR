@@ -1,0 +1,24 @@
+{
+  "id": "russian-spring-punch",
+  "description": "Sharp lemon and jammy blackcurrant lifted by a cold pour of Champagne. Tall, pink and stronger than it looks, which makes it a dependable party drink.",
+  "steps": [
+    "Shake the vodka, lemon juice, crème de cassis and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Top with the Champagne and stir once, gently.",
+    "Garnish with blackberries and, if you like, a slice of lemon."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sparkling",
+  "flavors": ["fruity", "bright", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Blackberries", "ingredient": "blackberry" },
+    { "text": "Lemon slice, optional", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#d9546a", "body": "cloudy", "garnish": "berries" }
+}

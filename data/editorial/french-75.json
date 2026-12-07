@@ -1,0 +1,25 @@
+{
+  "id": "french-75",
+  "description": "Lemony, dry and livelier than either half alone, this is a small gin sour topped up with Champagne. It goes down like sparkling lemonade and lands rather harder, so pace the toasts.",
+  "steps": [
+    "Chill a flute.",
+    "Shake the gin, lemon juice and simple syrup with ice for 10 to 12 seconds.",
+    "Strain into the chilled flute.",
+    "Top slowly with cold Champagne and stir once, gently."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sparkling",
+  "flavors": ["bright", "dry", "refreshing"],
+  "era": "classic",
+  "occasions": ["party", "brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": { "color": "#f0dfa0", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "First recorded as the \"75\" in 1922, in Harry MacElhone's Harry's ABC of Mixing Cocktails and Robert Vermeire's Cocktails: How to Mix Them, though those recipes differed from today's. The gin, lemon, sugar and Champagne version appears as the French 75 in Here's How (1927) and The Savoy Cocktail Book (1930). MacElhone said it was named after a French 75 mm field gun.",
+    "source": "https://en.wikipedia.org/wiki/French_75_(cocktail)"
+  }
+}

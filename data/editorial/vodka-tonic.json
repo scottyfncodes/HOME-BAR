@@ -1,0 +1,21 @@
+{
+  "id": "vodka-tonic",
+  "description": "Clean, cold and faintly bitter. The vodka stays out of the way, so this one is really about good tonic, plenty of ice and a hard squeeze of lime.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka.",
+    "Top with the tonic water and stir once, gently.",
+    "Squeeze a wedge of lime over the drink and drop it in."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bitter", "dry"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Wedge of lime or lemon", "ingredient": "lime" }],
+  "look": { "color": "#eef0d6", "body": "clear", "garnish": "citrus-wedge", "citrus": "lime" },
+  "riffOn": "gin-tonic"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "morning-glory-fizz",
+  "description": "Scotch softened with citrus and egg white, then lifted by soda and a ghost of absinthe. Frothy, faintly smoky and oddly restorative, which is what the name was promising all along.",
+  "steps": [
+    "Shake the Scotch, lemon juice, lime juice, simple syrup, absinthe and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into a chilled highball glass with no ice.",
+    "Top slowly with the soda water so the foam rises to the rim."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": ["bright", "smoky", "herbal"],
+  "era": "forgotten-classic",
+  "occasions": ["brunch"],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": { "color": "#f0dfa0", "body": "cloudy", "head": true, "garnish": "none" }
+}

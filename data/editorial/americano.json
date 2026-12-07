@@ -1,0 +1,28 @@
+{
+  "id": "americano",
+  "description": "Campari and sweet vermouth stretched with soda into something long, gently bitter and low in alcohol. The drink for a warm early evening when a Negroni would end it too soon.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the Campari and sweet vermouth.",
+    "Top with the soda water and stir gently, once or twice.",
+    "Garnish with half a slice of orange and a lemon twist."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "negroni",
+  "flavors": ["bitter", "refreshing", "herbal"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    { "text": "Half an orange slice", "ingredient": "orange" },
+    { "text": "Lemon twist", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "Said to have been first served in the 1860s at Caffè Campari, Gaspare Campari's bar in Milan. It descends directly from the Milano-Torino, a mix of Campari from Milan and vermouth from Turin that had no soda water. An Americano is also the first drink James Bond orders in Casino Royale, the first of Ian Fleming's novels.",
+    "source": "https://en.wikipedia.org/wiki/Americano_(cocktail)"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "hemingway-daiquiri",
+  "description": "A Daiquiri with the sugar taken out and grapefruit and maraschino put in. Tart, dry and faintly bitter, it suits anyone who finds the original too sweet.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rum, grapefruit juice, maraschino and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "dry", "fruity"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Based on the daiquiri of the Floridita bar in Havana. By the bar's account, Ernest Hemingway tried its signature drink and said he preferred it without sugar and with double the rum, which became known as the Hemingway daiquiri or Papa Doble. Grapefruit juice was added later, and that version was named the Hemingway special.",
+    "source": "https://en.wikipedia.org/wiki/Hemingway_special"
+  },
+  "riffOn": "daiquiri"
+}

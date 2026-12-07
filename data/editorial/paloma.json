@@ -1,0 +1,21 @@
+{
+  "id": "paloma",
+  "description": "Built for hot afternoons: tequila and grapefruit soda with a squeeze of lime and a pinch of salt. Light, slightly bitter, and quicker to make than to describe.",
+  "steps": [
+    "Pour the tequila and lime juice into a highball glass.",
+    "Add the pinch of salt and fill the glass with ice.",
+    "Top with the grapefruit soda.",
+    "Stir gently, once or twice, so the soda keeps its fizz.",
+    "Garnish with a grapefruit wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bright", "bitter"],
+  "era": "modern-classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Grapefruit wedge", "ingredient": "grapefruit" }],
+  "look": { "color": "#f0a58c", "body": "translucent", "garnish": "citrus-wedge", "citrus": "grapefruit" }
+}

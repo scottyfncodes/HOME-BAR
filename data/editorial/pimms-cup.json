@@ -1,0 +1,26 @@
+{
+  "id": "pimms-cup",
+  "description": "Summer in a tall glass: Pimm's, lemon-lime soda and more fruit than seems reasonable. Low in alcohol, lightly spiced and bittersweet, it is made for long afternoons outdoors.",
+  "steps": [
+    "Fill a highball glass with ice, tucking the cucumber, lemon and strawberry slices in between the cubes.",
+    "Pour in the Pimm's.",
+    "Top with the lemon-lime soda.",
+    "Stir gently, once or twice, so the soda keeps its fizz.",
+    "Garnish with a sprig of mint."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "refreshing", "herbal"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "cucumber" },
+  "history": {
+    "text": "Pimm's itself was created some time after 1823, when James Pimm opened an oyster bar and began serving spirit-based punches and cups. The liqueur, designed to be mixed with lemonade, was trademarked and released commercially in 1912. The drink reached the United States in the late 1940s, and for the last 50 years it has been associated with Wimbledon.",
+    "source": "https://en.wikipedia.org/wiki/Pimm%27s_cup"
+  }
+}

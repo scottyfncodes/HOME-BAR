@@ -1,0 +1,25 @@
+{
+  "id": "mimosa",
+  "description": "Half Champagne, half orange juice, and the reason brunch runs long. Light, fizzy and gently sweet; use juice you would happily drink on its own and keep everything very cold.",
+  "steps": [
+    "Chill the Champagne and the orange juice well beforehand.",
+    "Pour the orange juice into a flute.",
+    "Top slowly with the Champagne, tilting the glass to keep the bubbles.",
+    "Garnish with an orange twist, if you like."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["bright", "fruity", "refreshing"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange twist (optional)", "ingredient": "orange" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Named after the yellow flowers of the mimosa plant, and originally called a champagne orange. Its origin is unclear: some credit Frank Meier, bartender at the Paris Ritz, but his 1934 book marks his own inventions with a special symbol and the mimosa does not carry it. The near-identical Buck's Fizz appears to date from 1921.",
+    "source": "https://en.wikipedia.org/wiki/Mimosa_(cocktail)"
+  }
+}

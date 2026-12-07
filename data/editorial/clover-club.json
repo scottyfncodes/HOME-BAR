@@ -1,0 +1,25 @@
+{
+  "id": "clover-club",
+  "description": "Raspberry and lemon under a silky white foam, with gin keeping it dry. Pink, yes, but tart and grown-up; shake it longer than seems necessary and the foam repays you.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, raspberry syrup, lemon juice and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain through a fine strainer into the chilled coupe.",
+    "Garnish with fresh raspberries on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "creamy"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Fresh raspberries", "ingredient": "raspberry" }],
+  "look": { "color": "#e58a9b", "body": "cloudy", "head": true, "garnish": "berries" },
+  "history": {
+    "text": "Named for a Philadelphia men's club, chartered in 1882, that met at the Bellevue-Stratford Hotel. Recipes nearly identical to the modern one were in print by 1908, and its first appearance in a cocktail book under the Clover Club name was in Raymond E. Sullivan's The Barkeeper's Manual in 1910. It later fell from favor and was all but forgotten.",
+    "source": "https://en.wikipedia.org/wiki/Clover_Club_cocktail"
+  }
+}

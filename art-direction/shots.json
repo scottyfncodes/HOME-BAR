@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "product": "app",
+ "viewports": ["phone", "desktop"],
+ "shots": [
+  {"id": "welcome", "name": "Welcome, first visit", "kind": "title", "steps": [], "wait_for": {"selector": "[data-screen='welcome'] [data-ready]", "timeout_ms": 8000}},
+  {"id": "make", "name": "Make: the first count", "kind": "moment", "moment": "first-count", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}], "wait_for": {"selector": "[data-screen='make'] [data-count][data-settled='true']", "timeout_ms": 8000}},
+  {"id": "make-empty", "name": "Make with an empty shelf", "kind": "screen", "steps": [{"click": "Skip for now"}], "wait_for": {"selector": "[data-screen='make'] [data-empty]", "timeout_ms": 8000}},
+  {"id": "recipe", "name": "Recipe: Daiquiri", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "a[href='/drinks/daiquiri']"}], "wait_for": {"selector": "[data-screen='recipe'] [data-measures]", "timeout_ms": 8000}},
+  {"id": "made-stamp", "name": "Recipe: the Made stamp", "kind": "moment", "moment": "made-stamp", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "a[href='/drinks/daiquiri']"}, {"wait": 200}, {"selector": "[data-action='made']"}], "wait_for": {"selector": "[data-screen='recipe'] [data-stamp]", "timeout_ms": 8000}},
+  {"id": "bartender", "name": "Bartender Mode, first step", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "a[href='/drinks/daiquiri']"}, {"selector": "a[href='/drinks/daiquiri/make']"}, {"selector": "[data-action='next']"}], "wait_for": {"selector": "[data-screen='bartender'] [data-step='1']", "timeout_ms": 8000}},
+  {"id": "bar", "name": "My Bar", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "nav a[href='/bar']"}], "wait_for": {"selector": "[data-screen='bar'] [data-shelf]", "timeout_ms": 8000}},
+  {"id": "expand", "name": "Expand Your Bar", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "a[href='/bar/expand']"}], "wait_for": {"selector": "[data-screen='expand'] [data-suggestion]", "timeout_ms": 8000}},
+  {"id": "unlock", "name": "Expand Your Bar: one bottle, new drinks", "kind": "moment", "moment": "unlock", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "a[href='/bar/expand']"}, {"wait": 200}, {"selector": "[data-suggestion] [data-action='add-to-bar']"}], "wait_for": {"selector": "[data-screen='expand'] [data-unlocked]", "timeout_ms": 8000}},
+  {"id": "explore", "name": "Explore", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "nav a[href='/explore']"}], "wait_for": {"selector": "[data-screen='explore'] [data-collections]", "timeout_ms": 8000}},
+  {"id": "explore-search", "name": "Explore: searching", "kind": "screen", "steps": [{"click": "Tick the usual bottles"}, {"click": "Show what I can make"}, {"selector": "nav a[href='/explore']"}, {"fill": {"selector": "input[type='search']", "value": "campari"}}], "wait_for": {"selector": "[data-screen='explore'] [data-results]", "timeout_ms": 8000}},
+  {"id": "favorites-empty", "name": "Favorites, nothing saved yet", "kind": "screen", "steps": [{"click": "Skip for now"}, {"selector": "nav a[href='/favorites']"}], "wait_for": {"selector": "[data-screen='favorites'] [data-empty]", "timeout_ms": 8000}}
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "godmother",
+  "description": "Amaretto with the strength turned up. The vodka adds proof and very little else, so what you taste is sweet almond, cold and uncomplicated.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the vodka and amaretto.",
+    "Stir gently until the glass feels cold, about 15 seconds."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "duo",
+  "flavors": ["sweet", "nutty"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "none" },
+  "riffOn": "godfather"
+}

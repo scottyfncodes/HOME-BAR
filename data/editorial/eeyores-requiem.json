@@ -1,0 +1,22 @@
+{
+  "id": "eeyores-requiem",
+  "description": "A Negroni turned inside out: Campari leads, the gin barely gets a word in, and Cynar and fernet darken the mood. For the days when bitter is the whole point.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Campari, blanc vermouth, gin, Cynar, fernet and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze an orange twist over the top and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "sweet"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "negroni"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "batanga",
+  "description": "Tequila and cola with lime and a salted rim, which sounds like a shortcut and tastes like a plan. Sweet, salty, sharp and very cold.",
+  "steps": [
+    "Wet the rim of a highball glass with a little of the lime juice and dip it in salt.",
+    "Fill the glass with ice and add the tequila and the rest of the lime juice.",
+    "Top with the cola.",
+    "Stir briefly, just enough to mix without knocking out the fizz."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "sweet", "bright"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Salt rim", "ingredient": "salt" }],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "salt-rim" },
+  "history": {
+    "text": "Credit is often given to Don Javier Delgado, owner of La Capilla in Tequila, Mexico, who is said to have invented it in 1961. At La Capilla the drink is stirred with a long, wood-handled knife that has also chopped the limes and other kitchen ingredients, which leaves a faint trace of them in the glass.",
+    "source": "https://en.wikipedia.org/wiki/Batanga_(cocktail)"
+  },
+  "riffOn": "cuba-libre"
+}

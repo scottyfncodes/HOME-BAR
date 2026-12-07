@@ -1,0 +1,26 @@
+{
+  "id": "pornstar-martini",
+  "description": "Loud, sweet-sharp and built for a crowd. Passion fruit and vanilla are shaken to a froth and served with a cold shot of Champagne on the side; what you do with the shot is up to you.",
+  "steps": [
+    "Chill a martini glass and, if you are serving the side shot, a shot glass.",
+    "Shake the vanilla vodka, passion fruit liqueur, passion fruit purée and vanilla sugar hard with ice for 12 to 15 seconds.",
+    "Fine-strain into the chilled martini glass.",
+    "Float half a passion fruit on top, cut side up.",
+    "If you like, pour chilled Champagne into the shot glass and serve it alongside."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "tropical", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Half a passion fruit", "ingredient": "passion-fruit" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Douglas Ankrah, owner of LAB Bar in Soho, invented it in 2002 at his London bar Townhouse. He denied the name was \"anything sexual\", saying it was simply what he thought a porn star would drink. It was reported to be the most ordered cocktail in the United Kingdom in November 2018, and in 2019 Marks & Spencer renamed its version the passion fruit martini after complaints.",
+    "source": "https://en.wikipedia.org/wiki/Porn_star_martini"
+  }
+}

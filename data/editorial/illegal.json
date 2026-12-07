@@ -1,0 +1,25 @@
+{
+  "id": "illegal",
+  "description": "Smoky mezcal in a Daiquiri's clothes, with falernum bringing clove and ginger and a spoonful of maraschino rounding it off. Bright, a little strange, and at its best ice cold.",
+  "steps": [
+    "Chill a coupe.",
+    "If using egg white, shake the mezcal, rum, falernum, maraschino, lime juice, simple syrup and egg white without ice for 10 seconds.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "bright", "spiced"],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": { "color": "#ece4b4", "body": "cloudy", "head": true, "garnish": "none" },
+  "history": {
+    "text": "The Italian bartender Samuele Ambrosi devised it in the late 1990s at the Castel Brando hotel in Cison di Valmarino as a Daiquiri variant made with tequila, later replacing the tequila with mezcal. In one telling, an American guest said it tasted \"so good it must be illegal\"; the name is also linked to the Ilegal mezcal brand. It joined the IBA official list in 2020.",
+    "source": "https://en.wikipedia.org/wiki/Illegal_(cocktail)"
+  },
+  "riffOn": "daiquiri"
+}

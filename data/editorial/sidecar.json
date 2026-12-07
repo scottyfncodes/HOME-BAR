@@ -1,0 +1,23 @@
+{
+  "id": "sidecar",
+  "description": "Cognac's warmth against sharp lemon, with orange liqueur as the only sweetener. Drier and more grown-up than most sours; if a Whiskey Sour is your usual, try this next.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the cognac, triple sec and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "dry", "boozy"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Its exact origin is unclear; it is thought to date from around the end of World War I, in London or Paris, and takes its name from the motorcycle sidecar. The first recipes appear in 1922, in books by Robert Vermeire and Harry MacElhone, both crediting Pat MacGarry of Buck's Club in London, though MacElhone later named himself. The Ritz in Paris also claims it.",
+    "source": "https://en.wikipedia.org/wiki/Sidecar_(cocktail)"
+  }
+}

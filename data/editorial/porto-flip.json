@@ -1,0 +1,25 @@
+{
+  "id": "porto-flip",
+  "description": "Boozy custard, more or less. Port and brandy are shaken with an egg yolk until velvety, then dusted with nutmeg; make it after dinner on a cold night.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the brandy, port and egg yolk very hard with ice for about 15 seconds, until the yolk is fully blended and the drink is frothy.",
+    "Fine-strain into the chilled coupe.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "flip",
+  "flavors": ["rich", "creamy", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#b08a66", "body": "opaque", "garnish": "nutmeg" },
+  "history": {
+    "text": "Jerry Thomas recorded the drink in his 1862 Bartender's Guide, though under the name Coffee Cocktail, a name that describes how it looks rather than what goes into it.",
+    "source": "https://en.wikipedia.org/wiki/Porto_flip"
+  }
+}

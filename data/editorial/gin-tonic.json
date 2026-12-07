@@ -1,0 +1,26 @@
+{
+  "id": "gin-tonic",
+  "description": "Juniper against quinine, bitter and bright, with nowhere for a tired ingredient to hide. Plenty of ice and properly cold tonic matter more than which gin you choose.",
+  "steps": [
+    "Fill a highball glass to the top with ice.",
+    "Pour in the gin.",
+    "Top with cold tonic water, pouring slowly down the side of the glass to keep the fizz.",
+    "Stir once, gently.",
+    "Squeeze a lime wedge over the drink and drop it in."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bitter", "dry"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#eef0d6", "body": "clear", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "It traces back to British officers stationed in India in the 19th century. Quinine tonic water, first sold in 1858 and bought in bulk by the military against malaria, was bitter and unpleasant, so officers who had a gin ration took to adding gin and sugar to it. The first known reference in print is in the Oriental Sporting Magazine.",
+    "source": "https://en.wikipedia.org/wiki/Gin_and_tonic"
+  }
+}

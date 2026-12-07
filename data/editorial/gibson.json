@@ -1,0 +1,26 @@
+{
+  "id": "gibson",
+  "description": "Swap the Martini's olive for a pickled onion and you have a Gibson. The onion brings a faint sweet-and-sour, savory note that makes the cold gin taste crisper still.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the gin and dry vermouth with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Garnish with a pickled pearl onion on a pick."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "boozy", "savory"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Pickled pearl onion", "ingredient": "cocktail-onion" }],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "onion" },
+  "history": {
+    "text": "The first known recipe was published by William Boothby in 1908. The origin is unclear: one popular tale credits the illustrator Charles Dana Gibson at the Players Club in New York, while a version now considered more probable has the San Francisco businessman Walter D. K. Gibson creating it at the Bohemian Club in the 1890s. The first mention in print is credited to a humorous essay of 1898.",
+    "source": "https://en.wikipedia.org/wiki/Gibson_(cocktail)"
+  },
+  "riffOn": "martini"
+}

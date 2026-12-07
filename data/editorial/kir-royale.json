@@ -1,0 +1,21 @@
+{
+  "id": "kir-royale",
+  "description": "A Kir in evening dress: Champagne in place of still wine, with blackcurrant liqueur tinting the bubbles pink. For toasts, and for making a modest bottle of fizz feel like an occasion.",
+  "steps": [
+    "Chill a flute.",
+    "Pour the crème de cassis into the flute.",
+    "Top up slowly with the chilled Champagne, so it does not foam over."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["fruity", "dry", "refreshing"],
+  "era": "classic",
+  "occasions": ["aperitivo", "party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#e58a9b", "body": "translucent", "garnish": "none" },
+  "riffOn": "kir"
+}

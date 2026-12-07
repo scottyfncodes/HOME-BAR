@@ -1,0 +1,26 @@
+{
+  "id": "tommys-margarita",
+  "description": "The Margarita pared back to tequila, lime and agave syrup. With no orange liqueur in the way it tastes cleaner and sharper, and a good tequila gets to do the talking.",
+  "steps": [
+    "Shake the tequila, lime juice and agave syrup hard with ice for 10 to 12 seconds.",
+    "Fill a rocks glass with fresh ice.",
+    "Strain the drink over the ice.",
+    "Garnish with a slice of lime."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime slice", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" },
+  "history": {
+    "text": "Julio Bermejo came up with it in 1990 at Tommy's Mexican Restaurant in San Francisco, using agave nectar where a Margarita has triple sec so that the agave in the tequila stands out. In 2008 it became the first venue-specific cocktail added to the IBA's manual.",
+    "source": "https://en.wikipedia.org/wiki/Tommy%27s_margarita"
+  },
+  "riffOn": "margarita"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "rabo-de-galo",
+  "description": "Brazil's answer to the Manhattan, built on cachaça. Grassy cane spirit, sweet vermouth and a spoonful of artichoke amaro make a short, bittersweet drink for the hour before dinner.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the cachaça, sweet vermouth and Cynar.",
+    "Stir briefly, about 15 seconds, until the glass is cold.",
+    "Squeeze a lime twist over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "negroni",
+  "flavors": ["herbal", "bitter", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime twist", "ingredient": "lime" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lime" },
+  "history": {
+    "text": "The name is Portuguese for \"rooster's tail\". The drink rose to popularity in São Paulo in the mid-1950s, after the vermouth producer Cinzano opened a factory in the city and encouraged Brazilians to mix its vermouth with their own cachaça. It has since become one of the most widely consumed cocktails in Brazil.",
+    "source": "https://en.wikipedia.org/wiki/Rabo_de_Galo"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "michelada",
+  "description": "Cold lager sharpened with lime and seasoned with hot sauce, soy and Worcestershire, drunk through a salted rim. Savory, fizzy and hard to beat on a hot day with spicy food.",
+  "steps": [
+    "Rub the rim of a chilled pint glass with a lime wedge and dip it in coarse salt. Keep the wedge.",
+    "Add the lime juice, hot sauce, soy sauce and Worcestershire sauce to the glass.",
+    "Pour in the cold beer slowly, tilting the glass so it does not foam over.",
+    "Squeeze the lime wedge over the top and drop it in."
+  ],
+  "glass": "pint",
+  "ice": "none",
+  "method": "built",
+  "family": "savory",
+  "flavors": ["savory", "spiced", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Coarse salt rim", "ingredient": "salt" },
+    { "text": "Lime wedge", "ingredient": "lime" }
+  ],
+  "look": { "color": "#e0b24e", "body": "translucent", "head": true, "garnish": "salt-rim" },
+  "history": {
+    "text": "There are two popular accounts of the name. One credits Michel Ésper, who in the 1960s began asking for his beer with lime, salt, ice and a straw at the Club Deportivo Potosino in San Luis Potosí; other members took to ordering \"Michel's lemonade\", shortened over time to michelada. The other reads it as a contraction of mi chela helada, \"my ice-cold beer\".",
+    "source": "https://en.wikipedia.org/wiki/Michelada"
+  }
+}

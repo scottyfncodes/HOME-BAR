@@ -1,0 +1,24 @@
+{
+  "id": "tia-mia",
+  "description": "A Mai Tai with half the rum traded for mezcal. Smoke and Jamaican funk arrive first, almond and lime follow, and it is far easier to drink than that sounds.",
+  "steps": [
+    "Shake the mezcal, Jamaican rum, Cointreau, orgeat and lime juice hard with ice for 10 to 12 seconds.",
+    "Fill a rocks glass with crushed ice.",
+    "Strain the drink over the ice.",
+    "Garnish with a sprig of mint and a lime wheel."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["smoky", "nutty", "bright", "tropical"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Lime wheel", "ingredient": "lime" }
+  ],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "mint" },
+  "riffOn": "mai-tai"
+}

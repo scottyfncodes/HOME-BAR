@@ -1,0 +1,20 @@
+{
+  "id": "industry-sour",
+  "description": "Fernet and green Chartreuse in equal parts, which reads like a dare and drinks like a sour. Bitter, minty and fiercely herbal: one for people who already love both bottles.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Fernet, green Chartreuse, simple syrup and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["herbal", "bitter", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime wheel, dehydrated if you have one", "ingredient": "lime" }],
+  "look": { "color": "#9c8646", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" }
+}

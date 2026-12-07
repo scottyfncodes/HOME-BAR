@@ -1,0 +1,25 @@
+{
+  "id": "greyhound",
+  "description": "Grapefruit juice with a quiet measure of vodka: tart, a little bitter and very cold. An easy one for brunch or a hot afternoon, and better still when the juice is freshly squeezed.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and grapefruit juice.",
+    "Stir for about 10 seconds to chill.",
+    "Garnish with a twist of lime or lemon."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bright", "bitter", "refreshing"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime or lemon twist", "ingredient": "lime" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lime" },
+  "history": {
+    "text": "Harry Craddock's Savoy Cocktail Book of 1930 describes a \"grapefruit cocktail\" of gin, grapefruit jelly and ice. The name Greyhound appears in Harper's Magazine in 1945 for a mix of gin, sugar and canned grapefruit juice, served at Post House, the restaurant chain the Greyhound bus company ran at its terminals.",
+    "source": "https://en.wikipedia.org/wiki/Greyhound_(cocktail)"
+  }
+}

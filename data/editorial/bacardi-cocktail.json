@@ -1,0 +1,26 @@
+{
+  "id": "bacardi-cocktail",
+  "description": "A Daiquiri blushed pink with grenadine: crisp rum and lime with a little pomegranate fruit behind them. Short, tart and a good way to start an evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, lime juice, grenadine and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a thin wheel of lime on the rim."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "refreshing"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime wheel", "ingredient": "lime" }],
+  "look": { "color": "#e58a9b", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" },
+  "history": {
+    "text": "Originally the same drink as the Daiquiri: rum, lime juice and sugar. The grenadine version originated in the United States, while the Bacardí company's own recipe, without the red, came from Cuba. On 28 April 1936 the New York Supreme Court ruled that the drink must contain Bacardí rum to be called a Bacardi cocktail.",
+    "source": "https://en.wikipedia.org/wiki/Bacardi_cocktail"
+  },
+  "riffOn": "daiquiri"
+}

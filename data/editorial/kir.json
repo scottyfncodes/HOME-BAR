@@ -1,0 +1,24 @@
+{
+  "id": "kir",
+  "description": "Dry white wine sweetened and stained pink with a little blackcurrant liqueur. About the simplest aperitif there is, and a kind thing to do to an ordinary bottle.",
+  "steps": [
+    "Chill the wine and a wine glass.",
+    "Pour the crème de cassis into the glass.",
+    "Top with the white wine."
+  ],
+  "glass": "wine",
+  "ice": "none",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["fruity", "dry", "sweet"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": { "color": "#e58a9b", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "Formerly called blanc-cassis, it now carries the name of Félix Kir (1876 to 1968), mayor of Dijon in Burgundy, who popularized it after the Second World War by offering it to visiting delegations at receptions. It was originally made with Bourgogne Aligoté, a white Burgundy.",
+    "source": "https://en.wikipedia.org/wiki/Kir_(cocktail)"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "paper-plane",
+  "description": "Four equal parts that land exactly between bitter, sour and sweet. Bourbon gives it backbone, Aperol and amaro the orange and herbs, lemon the snap. Easy to remember, hard to stop at one.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, Amaro Nonino, Aperol and lemon juice hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bitter", "bright", "herbal"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Sam Ross and Sasha Petraske created it in 2008 for Toby Maloney's bar The Violet Hour in Chicago, where it first went on the menu as the Paper Airplane. Ross calls it a riff on the Last Word and says the name came from the M.I.A. song \"Paper Planes\". His first version used Campari, which he replaced with Aperol after deciding it was too bitter.",
+    "source": "https://en.wikipedia.org/wiki/Paper_plane_(cocktail)"
+  },
+  "riffOn": "last-word"
+}

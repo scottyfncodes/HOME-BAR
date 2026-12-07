@@ -1,0 +1,28 @@
+{
+  "id": "hurricane",
+  "description": "A great deal of dark rum under a great deal of passion fruit, with lemon holding it together. Loud, sweet and sharp, and built for a party. One is plenty.",
+  "steps": [
+    "Fill a hurricane glass with ice.",
+    "Shake the rum, passion fruit syrup and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "glass": "hurricane",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "fruity", "sweet", "boozy"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Orange slice", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "The oldest known recipe under the name, printed in 1935, is a different drink of whiskey, gin and crème de menthe. The rum and passion fruit version is credited to the New Orleans bar owner Pat O'Brien, who in the 1940s needed to use up the rum that distributors made him buy before he could get scotch and other whiskeys. He served it in glasses shaped like hurricane lamps.",
+    "source": "https://en.wikipedia.org/wiki/Hurricane_(cocktail)"
+  }
+}

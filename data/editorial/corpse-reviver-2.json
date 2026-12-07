@@ -1,0 +1,25 @@
+{
+  "id": "corpse-reviver-2",
+  "description": "Equal parts and bracingly tart, with orange, lemon and a trace of absinthe in every sip. Billed as a morning-after cure, though it does better work as the first drink of the evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, Cointreau, Lillet Blanc, lemon juice and absinthe with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "herbal", "dry"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Corpse reviver was a name for a mixed drink as early as 1861, when it appears in Punch. The No. 2 is the gin version set down by Harry Craddock in the Savoy Cocktail Book, with the warning that four taken in swift succession will unrevive the corpse again. His recipe called for Kina Lillet, which is now usually replaced.",
+    "source": "https://en.wikipedia.org/wiki/Corpse_reviver"
+  }
+}

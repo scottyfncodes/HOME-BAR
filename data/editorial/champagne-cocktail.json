@@ -1,0 +1,29 @@
+{
+  "id": "champagne-cocktail",
+  "description": "A bitters-soaked sugar cube fizzing at the bottom of a glass of Champagne, with a little cognac for depth. Festive, dry and almost no work at all.",
+  "steps": [
+    "Chill a flute.",
+    "Drop the sugar cube into the flute and dash the bitters onto it.",
+    "Add the cognac, and a few drops of Grand Marnier if you like.",
+    "Pour in the chilled Champagne slowly so it does not foam over.",
+    "Garnish with an orange twist and a cherry."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["dry", "spiced"],
+  "era": "classic",
+  "occasions": ["party", "aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Maraschino cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#f0dfa0", "body": "clear", "accent": "#b46a2a", "accentAt": "bottom", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "A recipe appears as early as Jerry Thomas's The Bon Vivant's Companion of 1862. That version leaves out the brandy and is considered the classic American form of the drink.",
+    "source": "https://en.wikipedia.org/wiki/Champagne_cocktail"
+  }
+}

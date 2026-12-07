@@ -1,0 +1,24 @@
+{
+  "id": "aviation",
+  "description": "Sharp lemon and gin with a cherry-almond note from the maraschino and a breath of violet. Pale, tart and floral; measure the violette carefully or it turns to soap.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, maraschino liqueur, lemon juice and crème de violette hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["floral", "bright", "dry"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Maraschino cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#b9a3cf", "body": "cloudy", "garnish": "cherry" },
+  "history": {
+    "text": "Created by Hugo Ensslin, head bartender at the Hotel Wallick in New York, in the early twentieth century; the first published recipe is in his 1916 Recipes for Mixed Drinks. Harry Craddock's Savoy Cocktail Book (1930) left out the crème de violette, and many later bartenders followed, the violet liqueur being hard to find.",
+    "source": "https://en.wikipedia.org/wiki/Aviation_(cocktail)"
+  }
+}

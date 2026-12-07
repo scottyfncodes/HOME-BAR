@@ -1,0 +1,24 @@
+{
+  "id": "gunner",
+  "description": "Double ginger with a bitter, spicy edge, made for hot weather. It passes for a soft drink, though the dash of bitters does bring a trace of alcohol.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the Angostura bitters and, if you are using it, the lime cordial.",
+    "Pour in the ginger beer and the ginger ale.",
+    "Stir once, gently, so it keeps its fizz."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["spiced", "refreshing", "sweet"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#e8dcae", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "Invented by Ewen Fergusson and Robert Renton at the Singapore Golf Club, now part of the Singapore Island Country Club. It is served in clubs and bars popular with expats in Singapore, Hong Kong and other parts of Asia once under British rule, and has been described as \"the only real Hong Kong cocktail\".",
+    "source": "https://en.wikipedia.org/wiki/Gunner_(cocktail)"
+  }
+}

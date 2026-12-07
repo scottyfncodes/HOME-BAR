@@ -1,0 +1,25 @@
+{
+  "id": "bijou",
+  "description": "Intensely herbal, sweet and strong, with green Chartreuse out in front and gin and vermouth holding it together. A nightcap for people who like their drinks loud.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, sweet vermouth, green Chartreuse and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "sweet", "boozy"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Maraschino cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "Invented by Harry Johnson, who called it bijou because it combined the colors of three jewels: gin for diamond, vermouth for ruby and Chartreuse for emerald. The equal-parts recipe in his 1900 manual dates back to the 1890s. The drink disappeared after Prohibition until Dale DeGroff came across it in Johnson's book in the 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Bijou_(cocktail)"
+  }
+}

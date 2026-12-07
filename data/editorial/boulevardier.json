@@ -1,0 +1,29 @@
+{
+  "id": "boulevardier",
+  "description": "The Negroni's whiskey-drinking cousin. Bourbon rounds off the Campari and brings vanilla and warmth, so it suits the months when a Negroni feels too brisk.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the bourbon, Campari and sweet vermouth with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of orange peel over the drink and drop it in. A lemon peel alongside is optional."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "rich", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Lemon twist (optional)", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "First printed in Harry MacElhone's Barflies and Cocktails (Paris, 1927), which credits it to Erskine Gwynne, an American-born writer who ran a Paris magazine called Boulevardier. It then disappeared: no cocktail book is known to mention it between 1927 and 2007, when Ted Haigh revived it in Imbibe magazine.",
+    "source": "https://en.wikipedia.org/wiki/Boulevardier_(cocktail)"
+  },
+  "riffOn": "negroni"
+}

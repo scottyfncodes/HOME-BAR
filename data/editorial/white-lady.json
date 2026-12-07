@@ -1,0 +1,25 @@
+{
+  "id": "white-lady",
+  "description": "What a Sidecar becomes when gin replaces the brandy: sharp lemon, sweet orange and juniper, shaken until pale and icy. Bracing, clean and well suited to the hour before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, triple sec and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "fruity", "dry"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Harry MacElhone devised the first White Lady in 1919 at Ciro's Club in London with crème de menthe, and replaced it with gin at Harry's New York Bar in Paris in 1929. The Savoy's American Bar credits Harry Craddock instead, and the gin, Cointreau and lemon version appears in the Savoy Cocktail Book of 1930.",
+    "source": "https://en.wikipedia.org/wiki/White_Lady_(cocktail)"
+  },
+  "riffOn": "sidecar"
+}

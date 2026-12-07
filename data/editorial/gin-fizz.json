@@ -1,0 +1,26 @@
+{
+  "id": "gin-fizz",
+  "description": "Tart lemon, light sweetness and a prickle of bubbles: a gin sour made tall and frothy with soda. Drink it quickly, while it is still fizzing.",
+  "steps": [
+    "Chill a highball glass.",
+    "Shake the gin, lemon juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass, without ice.",
+    "Top with cold soda water.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": ["bright", "refreshing", "dry"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon slice", "ingredient": "lemon" }],
+  "look": { "color": "#eef0d6", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "A fizz is a variation on the older sour, defined by an acidic juice and carbonated water, and the gin fizz is the best known of the family. Fizzes were widely popular in America between 1900 and the 1940s; the gin fizz was a New Orleans specialty in such demand that bars employed teams of bartenders to take turns shaking them.",
+    "source": "https://en.wikipedia.org/wiki/Fizz_(cocktail)"
+  }
+}

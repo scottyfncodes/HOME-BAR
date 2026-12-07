@@ -1,0 +1,21 @@
+{
+  "id": "tipperary",
+  "description": "Irish whiskey dressed as a Manhattan, with green Chartreuse adding a sweet herbal depth that lingers long after the sip. Rich and unhurried, one for the end of the evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Irish whiskey, sweet vermouth, green Chartreuse and bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a slice of orange."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["herbal", "rich", "boozy"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "bay-breeze",
+  "description": "Tart cranberry softened by sweet pineapple, with the vodka staying politely out of the way. Easy, fruity and pink: a poolside drink that asks nothing of you.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, cranberry juice and pineapple juice.",
+    "Stir for a few seconds to combine.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "refreshing", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" },
+  "riffOn": "cape-codder"
+}

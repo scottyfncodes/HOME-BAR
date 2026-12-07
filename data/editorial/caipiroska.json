@@ -1,0 +1,22 @@
+{
+  "id": "caipiroska",
+  "description": "The Caipirinha with vodka standing in for cachaça. Cleaner and milder, so the lime and sugar take over; a good one for anyone who finds cachaça too wild.",
+  "steps": [
+    "Put the lime wedges and sugar in a highball glass and muddle gently, pressing out the juice without crushing the rind, which turns the drink bitter.",
+    "Pour in the vodka and stir until the sugar has dissolved.",
+    "Fill the glass with crushed ice and stir again.",
+    "Garnish with a lime slice or wedge."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "built",
+  "family": "sour",
+  "flavors": ["bright", "refreshing", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime slice or wedge", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lime" },
+  "riffOn": "caipirinha"
+}

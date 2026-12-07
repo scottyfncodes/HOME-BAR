@@ -1,0 +1,22 @@
+{
+  "id": "southside",
+  "description": "Gin, lemon and fresh mint shaken until the whole drink tastes cool and green. Sharper and neater than a Mojito, and a fine thing to hand someone on a warm evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Add the gin, lemon juice, simple syrup and mint leaves to a shaker. There is no need to muddle: the ice will bruise the mint.",
+    "If using egg white, add it and shake without ice for 10 seconds.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Double-strain through a fine sieve into the chilled coupe to catch the mint.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["minty", "bright", "refreshing"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "mint" }
+}

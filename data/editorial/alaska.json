@@ -1,0 +1,20 @@
+{
+  "id": "alaska",
+  "description": "Gin warmed by the honeyed herbs of yellow Chartreuse. Cold, strong and silky, for the nights when a Martini feels too austere.",
+  "steps": [
+    "Chill a Nick and Nora glass.",
+    "Stir the gin, yellow Chartreuse and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "nick-and-nora",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "boozy", "sweet"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f0dfa0", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" }
+}

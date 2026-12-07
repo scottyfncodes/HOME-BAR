@@ -1,0 +1,21 @@
+{
+  "id": "siesta",
+  "description": "Tequila and lime with a ruby tint: a splash of grapefruit and a little Campari add a bitter edge that keeps you sipping. Think of a Margarita with an Italian accent.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the tequila, lime juice, simple syrup, grapefruit juice and Campari hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "bitter", "fruity"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime wheel", "ingredient": "lime" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mary-pickford",
+  "description": "Soft, pink and fruity: white rum and pineapple with a faint cherry-stone note from the maraschino. Sweet without being syrupy, and a gentle way into rum drinks.",
+  "steps": [
+    "Shake the rum, pineapple juice, maraschino and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "sweet", "tropical"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e58a9b", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Named for the film actress Mary Pickford and said to have been created for her in the 1920s at the Hotel Nacional de Cuba, though research into travel schedules shows the trip in the story never happened. The first published rum-based recipe dates from 1927, and Basil Woon's When It's Cocktail Time in Cuba (1928) is generally considered the first to print the standard one.",
+    "source": "https://en.wikipedia.org/wiki/Mary_Pickford_(cocktail)"
+  }
+}

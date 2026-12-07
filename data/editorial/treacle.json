@@ -1,0 +1,21 @@
+{
+  "id": "treacle",
+  "description": "A rum Old Fashioned finished with a float of apple juice. Funky Jamaican rum and apple land somewhere close to toffee apple, and the drink sweetens as the two mix in the glass.",
+  "steps": [
+    "Add the simple syrup, bitters and Jamaican rum to a rocks glass.",
+    "Fill the glass with ice and stir for about 30 seconds, until well chilled.",
+    "Float the apple juice on top by pouring it slowly over the back of a spoon.",
+    "Garnish with a twist of lemon peel."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "old-fashioned",
+  "flavors": ["rich", "sweet", "fruity", "boozy"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "accent": "#e0b24e", "accentAt": "top", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "old-fashioned"
+}

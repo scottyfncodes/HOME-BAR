@@ -1,0 +1,22 @@
+{
+  "id": "black-manhattan",
+  "description": "Averna stands in for the vermouth, which turns a Manhattan darker, rounder and more bittersweet, with hints of cola and orange peel. One for after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye whiskey, Averna, Angostura bitters and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "bitter", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "cherry" },
+  "riffOn": "manhattan"
+}

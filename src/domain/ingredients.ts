@@ -91,7 +91,7 @@ const defs: IngredientDef[] = [
   { id: 'bourbon', name: 'Bourbon', category: 'spirits', parent: 'whiskey', aliases: ['bourbon whiskey'], hint: 'American, corn-based, sweet and oaky', abv: 45, starter: true },
   { id: 'rye-whiskey', name: 'Rye whiskey', category: 'spirits', parent: 'whiskey', aliases: ['rye'], hint: 'Spicier and drier than bourbon', abv: 45, starter: true },
   { id: 'scotch', name: 'Blended Scotch', category: 'spirits', parent: 'whiskey', aliases: ['scotch whisky', 'scotch'], hint: 'Unpeated or lightly peated Scotch', abv: 40, starter: true },
-  { id: 'islay-scotch', name: 'Peated Islay Scotch', category: 'spirits', parent: 'whiskey', aliases: ['smoky scotch', 'peated whisky', 'islay whisky'], hint: 'Heavily smoky single malt', abv: 46 },
+  { id: 'islay-scotch', name: 'Peated Islay Scotch', category: 'spirits', parent: 'whiskey', aliases: ['islay scotch', 'smoky scotch', 'peated whisky', 'islay whisky'], hint: 'Heavily smoky single malt', abv: 46 },
   { id: 'irish-whiskey', name: 'Irish whiskey', category: 'spirits', parent: 'whiskey', hint: 'Smooth, light, unpeated', abv: 40 },
 
   { id: 'rum', name: 'Rum', category: 'spirits', family: true, usual: 'white-rum', base: 'rum', abv: 40 },
@@ -119,7 +119,7 @@ const defs: IngredientDef[] = [
   // ───────────────────────────── Liqueurs ─────────────────────────────
   { id: 'triple-sec', name: 'Triple sec', category: 'liqueurs', aliases: ['orange liqueur', 'cointreau', 'orange curaçao', 'curacao', 'dry curaçao', 'grand marnier'], hint: 'Any orange liqueur: Cointreau, curaçao, Grand Marnier', abv: 38, starter: true },
   { id: 'blue-curacao', name: 'Blue curaçao', category: 'liqueurs', aliases: ['blue curacao'], abv: 22 },
-  { id: 'maraschino', name: 'Maraschino liqueur', category: 'liqueurs', aliases: ['luxardo'], hint: 'Clear, dry cherry liqueur', abv: 32 },
+  { id: 'maraschino', name: 'Maraschino liqueur', category: 'liqueurs', aliases: ['maraschino', 'luxardo'], hint: 'Clear, dry cherry liqueur', abv: 32 },
   { id: 'campari', name: 'Campari', category: 'liqueurs', hint: 'Red bitter aperitivo', abv: 25, starter: true },
   { id: 'aperol', name: 'Aperol', category: 'liqueurs', hint: 'Lighter, sweeter orange aperitivo', abv: 11 },
   { id: 'cynar', name: 'Cynar', category: 'liqueurs', hint: 'Artichoke amaro', abv: 16.5 },
@@ -136,8 +136,8 @@ const defs: IngredientDef[] = [
   { id: 'coffee-liqueur', name: 'Coffee liqueur', category: 'liqueurs', aliases: ['kahlua', 'kahlúa'], abv: 20, starter: true },
   { id: 'amaretto', name: 'Amaretto', category: 'liqueurs', hint: 'Almond liqueur', abv: 28 },
   { id: 'irish-cream', name: 'Irish cream', category: 'liqueurs', aliases: ['baileys'], abv: 17 },
-  { id: 'creme-de-cacao-white', name: 'Crème de cacao, white', category: 'liqueurs', aliases: ['white creme de cacao', 'clear chocolate liqueur'], abv: 24 },
-  { id: 'creme-de-cacao-dark', name: 'Crème de cacao, dark', category: 'liqueurs', aliases: ['dark creme de cacao', 'brown creme de cacao', 'chocolate liqueur'], abv: 24 },
+  { id: 'creme-de-cacao-white', name: 'Crème de cacao, white', category: 'liqueurs', aliases: ['creme de cacao', 'white creme de cacao', 'clear chocolate liqueur'], abv: 24 },
+  { id: 'creme-de-cacao-dark', name: 'Crème de cacao, dark', category: 'liqueurs', aliases: ['creme de cacao', 'dark creme de cacao', 'brown creme de cacao', 'chocolate liqueur'], abv: 24 },
   { id: 'creme-de-menthe', name: 'Crème de menthe', category: 'liqueurs', aliases: ['mint liqueur', 'creme de menthe'], abv: 24 },
   { id: 'creme-de-violette', name: 'Crème de violette', category: 'liqueurs', aliases: ['violet liqueur', 'creme de violette'], abv: 20 },
   { id: 'creme-de-cassis', name: 'Crème de cassis', category: 'liqueurs', aliases: ['blackcurrant liqueur', 'cassis'], abv: 16 },

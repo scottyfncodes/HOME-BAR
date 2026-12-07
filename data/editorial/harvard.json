@@ -1,0 +1,22 @@
+{
+  "id": "harvard",
+  "description": "Cognac where the Manhattan has rye, loosened with a splash of soda. Rounder and fruitier than its whiskey cousin, with a faint sparkle that keeps it from feeling heavy.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the cognac, sweet vermouth and bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with the soda water.",
+    "Twist a strip of orange peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "fruity", "boozy"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "manhattan"
+}

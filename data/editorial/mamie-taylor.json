@@ -1,0 +1,20 @@
+{
+  "id": "mamie-taylor",
+  "description": "Scotch, lime and ginger beer: a mule with malt and a little smoke where the vodka would be. Tall, spicy and bracing, and a fine summer job for a bottle of blended Scotch.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the Scotch and lime juice.",
+    "Top with the ginger beer and stir once, gently.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "mule",
+  "flavors": ["spiced", "refreshing", "smoky"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#e8dcae", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" }
+}

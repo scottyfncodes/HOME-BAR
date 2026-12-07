@@ -1,0 +1,25 @@
+{
+  "id": "penicillin",
+  "description": "The first thing you notice is peat smoke from the Islay float. Underneath is honey, lemon and fresh ginger on blended Scotch, like a cold remedy that happens to taste good.",
+  "steps": [
+    "Muddle the ginger slices in the bottom of a shaker.",
+    "Add the blended Scotch, lemon juice and honey syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into a rocks glass over one large ice cube.",
+    "Pour the Islay Scotch gently over the back of a spoon so it floats on top.",
+    "Garnish with a piece of candied ginger."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "spiced", "bright"],
+  "era": "modern-classic",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [{ "text": "Candied ginger" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Sam Ross, an Australian bartender living in New York at the time, created the drink in 2005, and it was first served that year at Milk & Honey. The name borrows from the drug discovered by the Scottish scientist Alexander Fleming, a hint at the medicinal reputation of some of its ingredients.",
+    "source": "https://en.wikipedia.org/wiki/Penicillin_(cocktail)"
+  }
+}

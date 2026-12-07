@@ -1,0 +1,32 @@
+{
+ "style": "editorial-serif",
+ "look_name": "Editorial Serif",
+ "style_how": "named in the request",
+ "liked_in_others": "The person chose \"A \u00b7 The Handbook, coupe icon\" from the design pick question. No notes about the other designs.",
+ "approved_by": "a person (production_approve)",
+ "icon": "coupe",
+ "icon_idea": "An ivory coupe of amber on oxblood, with a lime wheel on the rim.",
+ "design": "a",
+ "name": "The Handbook",
+ "idea": "A well-thumbed cocktail handbook: a big oxblood count of what you can pour tonight, then a ruled index of drinks, each with its own small illustrated plate.",
+ "palette": {
+  "background": "#f4ecdb",
+  "surface": "#fbf6ea",
+  "primary": "#7a1f2b",
+  "accent": "#b9792a",
+  "text": "#2b2622"
+ },
+ "type": {
+  "display": "Fraunces (soft, slightly wonky old-style serif)",
+  "body": "Instrument Sans"
+ },
+ "composition": "Left-aligned and ruled like a book index. The count leads at display size, the eye drops down a single column of rows (plate, name, ingredients, method and minutes). Desktop: side rail navigation, two-column index, Almost There and Expand Your Bar in a right-hand column.",
+ "flavor": "Warm, bookish and quietly confident, like the handbook a good bartender keeps behind the bar.",
+ "files": {
+  "phone": "art-direction/target/phone.png",
+  "browser": "art-direction/target/browser.png",
+  "desktop": "art-direction/target/desktop.png",
+  "icon": "art-direction/target/icon.png"
+ },
+ "saved": "2026-12-07T00:18:27+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "nuclear-daiquiri",
+  "description": "Take a Daiquiri, swap in overproof rum and green Chartreuse, and stand back. Herbal, sharp and far stronger than it tastes; one is plenty.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the overproof rum, lime juice, green Chartreuse and falernum hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["herbal", "bright", "boozy"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#d3d68a", "body": "cloudy", "garnish": "none" },
+  "riffOn": "daiquiri"
+}

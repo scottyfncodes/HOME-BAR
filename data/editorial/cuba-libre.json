@@ -1,0 +1,25 @@
+{
+  "id": "cuba-libre",
+  "description": "Rum and cola with a squeeze of lime, and the lime matters: it cuts the sweetness and turns a mixer into a drink. Cold, easy and welcome at any party.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the rum and lime juice.",
+    "Top with the cola and stir once, gently, to keep the fizz.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["sweet", "refreshing", "bright"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "Created in Cuba in the early 1900s, though exactly how is not certain. It caught on soon after bottled Coca-Cola was first imported in 1900, and its name, Free Cuba, was the slogan of the Cuban independence movement. A Bacardi executive's sworn account of seeing the first one ordered in a Havana bar in August 1900 has been doubted.",
+    "source": "https://en.wikipedia.org/wiki/Rum_and_Coke"
+  }
+}

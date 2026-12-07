@@ -1,0 +1,21 @@
+{
+  "id": "gin-it",
+  "description": "Gin and Italian vermouth, which is all the name means. Softer and sweeter than a Martini, with the vermouth's herbs and a little bitters filling in around the juniper.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, sweet vermouth and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a lemon twist over the top and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "sweet", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

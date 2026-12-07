@@ -1,0 +1,25 @@
+{
+  "id": "daiquiri",
+  "description": "Rum, lime and sugar, and nothing to hide behind. When the balance is right it is crisp, tart and dangerously easy to finish; taste, and adjust the sugar to your limes.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rum, lime juice and sugar in the shaker until the sugar dissolves.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wedge on the rim."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "refreshing", "dry"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "Named for a beach and an iron mine near Santiago de Cuba. Historians widely agree it was invented by Jennings Cox, an American mining engineer who was in Cuba at the time of the Spanish-American War of 1898. In 1909 a U.S. Navy medical officer, Lucius W. Johnson, tried the drink and introduced it to the Army and Navy Club in Washington, D.C.",
+    "source": "https://en.wikipedia.org/wiki/Daiquiri"
+  }
+}

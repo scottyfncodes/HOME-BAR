@@ -1,0 +1,20 @@
+{
+  "id": "neruda",
+  "description": "Pomegranate, lime and warm cinnamon stretched with soda into a tall ruby cooler. Sweet-tart with a baking-spice finish, and proof that a drink without alcohol can still have a point of view.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the grenadine, lime juice and cinnamon syrup.",
+    "Top with the soda water and stir gently to lift the syrups from the bottom.",
+    "Garnish with cherries."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "collins",
+  "flavors": ["fruity", "spiced", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Cherries", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "cherry" }
+}

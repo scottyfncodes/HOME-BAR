@@ -1,0 +1,22 @@
+{
+  "id": "mango-mule",
+  "description": "No spirit here, just ripe mango, cool cucumber, honey and plenty of lime under a ginger beer top. Thick, tangy and bright; hand it to whoever is driving and nobody will feel left out.",
+  "steps": [
+    "Muddle the cucumber slices with the honey syrup in a shaker.",
+    "Add the mango puree and lime juice and shake hard with ice for 10 to 12 seconds.",
+    "Strain into a copper mug filled with ice.",
+    "Top with the ginger beer and stir once, gently.",
+    "Garnish with lime slices."
+  ],
+  "glass": "copper-mug",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": ["tropical", "bright", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Lime slices", "ingredient": "lime" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" },
+  "riffOn": "moscow-mule"
+}

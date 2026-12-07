@@ -1,0 +1,26 @@
+{
+  "id": "three-dots-and-a-dash",
+  "description": "Tiki at full stretch: grassy rhum agricole and aged rum under honey, lime and a warm run of clove and allspice. Spiced rather than sweet, and worth the shopping list.",
+  "steps": [
+    "Add the rhum agricole, aged rum, orange curaçao, falernum, allspice dram, lime juice, honey syrup and Angostura bitters to a shaker.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Strain into a tiki mug filled with crushed ice.",
+    "Spear three cherries on a pick and set them beside a pineapple spear: three dots and a dash.",
+    "Finish with a few pineapple leaves, and an orchid if you have one."
+  ],
+  "glass": "tiki",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["spiced", "tropical", "bright"],
+  "era": "forgotten-classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 6,
+  "garnish": [
+    { "text": "Three brandied cherries on a pick", "ingredient": "cocktail-cherry" },
+    { "text": "Pineapple spear and leaves", "ingredient": "pineapple" },
+    { "text": "An orchid, if you have one" }
+  ],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "pineapple" }
+}

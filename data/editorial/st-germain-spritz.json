@@ -1,0 +1,21 @@
+{
+  "id": "st-germain-spritz",
+  "description": "Elderflower, bubbles and not much else: floral, lightly sweet and low enough in alcohol to have a second. A gentler choice for anyone who finds the orange and red spritzes too bitter.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the elderflower liqueur, then the Champagne.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["floral", "sweet", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo", "brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f0dfa0", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" }
+}

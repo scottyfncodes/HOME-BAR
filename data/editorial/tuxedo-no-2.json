@@ -1,0 +1,25 @@
+{
+  "id": "tuxedo-no-2",
+  "description": "Nearer to a Martini than the first Tuxedo: more gin, less vermouth, and enough maraschino for a faint cherry-almond sweetness. Crisp, very cold and a little dressed up.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the gin, dry vermouth, maraschino and orange bitters with ice for 20 to 30 seconds, until very cold.",
+    "Strain into the chilled glass.",
+    "Garnish with a lemon twist and a brandied cherry."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "boozy", "floral"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Lemon twist", "ingredient": "lemon" },
+    { "text": "Brandied cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "tuxedo"
+}

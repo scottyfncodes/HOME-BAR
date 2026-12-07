@@ -1,0 +1,24 @@
+{
+  "id": "dark-n-stormy",
+  "description": "Dark rum floated over fiery ginger beer, so the first sip is all molasses and the last all spice. Two ingredients, one lime wedge, no skill required.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the ginger beer.",
+    "Float the dark rum on top by pouring it slowly over the back of a spoon.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "mule",
+  "flavors": ["spiced", "refreshing", "rich"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#e8dcae", "body": "translucent", "accent": "#4a2a1c", "accentAt": "top", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "Gosling Brothers of Bermuda claims the drink was invented there just after World War I. The firm has held a United States trademark on the name Dark 'n Stormy since 1991 and uses it to insist that a drink sold under that name be made with its Black Seal rum.",
+    "source": "https://en.wikipedia.org/wiki/Dark_%27n%27_stormy"
+  }
+}

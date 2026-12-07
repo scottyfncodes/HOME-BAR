@@ -1,0 +1,24 @@
+{
+  "id": "20th-century",
+  "description": "Tart lemon and gin up front, then a faint trail of chocolate that should not work and does. Light, dry and a little strange, in the best way.",
+  "steps": [
+    "Chill a coupe in the freezer, or fill it with ice and water while you mix.",
+    "Shake the gin, white crème de cacao, Lillet Blanc and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "sweet", "floral"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Created in 1937 by a British bartender, C.A. Tuck, and named for the 20th Century Limited, the train that ran between New York City and Chicago from 1902 to 1967. The recipe was first published that year in the Café Royal Cocktail Book by William J. Tarling, head bartender at the Café Royal.",
+    "source": "https://en.wikipedia.org/wiki/20th_century_(cocktail)"
+  }
+}

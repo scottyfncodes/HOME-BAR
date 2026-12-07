@@ -1,0 +1,25 @@
+{
+  "id": "arsenic-and-old-lace",
+  "description": "Think of a dry Martini that has walked through a flower bed: crisp gin and vermouth with a violet edge and a pale lilac tint. Gentler than the name lets on.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, crème de violette and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["floral", "dry", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#b9a3cf", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "A drink of gin, vermouth, crème de violette and absinthe is in Hugo Ensslin's 1917 Recipes for Mixed Drinks as the Attention Cocktail, and in the 1930 Savoy Cocktail Book as the Atty. It first carries its present name in Crosby Gaige's 1941 Cocktail Guide and Ladies' Companion, the year the play Arsenic and Old Lace opened on Broadway. The timing implies a link, though who renamed it is speculation.",
+    "source": "https://en.wikipedia.org/wiki/Arsenic_and_Old_Lace_(cocktail)"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "spicy-fifty",
+  "description": "Vanilla and elderflower up front, honey in the middle, then a slow chili burn that arrives after you swallow. Sweet and hot at once; go easy on the chili the first time.",
+  "steps": [
+    "Chill a coupe.",
+    "Drop the chili slices into a shaker and, for more heat, press them lightly with a muddler.",
+    "Add the vanilla vodka, elderflower cordial, lime juice and honey syrup and shake hard with ice for 10 to 12 seconds.",
+    "Double-strain through a fine sieve into the chilled coupe.",
+    "Perch a small red chili on the rim, for looks rather than eating."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["spiced", "floral", "sweet"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Small red chili on the rim", "ingredient": "chilli" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Salvatore Calabrese created it in 2004 or 2005 as the signature drink for the first menu of FIFTY, the London bar that opened in February 2005 and gave it its name. He was influenced by the chili-led cooking of the chef Jean-Georges Vongerichten, at a time when vanilla vodka was in fashion. The IBA added it to its official list in 2020.",
+    "source": "https://en.wikipedia.org/wiki/Spicy_Fifty"
+  }
+}

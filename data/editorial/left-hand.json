@@ -1,0 +1,22 @@
+{
+  "id": "left-hand",
+  "description": "Bourbon, Campari and vermouth, steered toward dark chocolate and orange peel by a couple of dashes of chocolate bitters. Bitter, plush and best sipped slowly after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the bourbon, Campari, sweet vermouth and chocolate bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "rich", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "cherry" },
+  "riffOn": "boulevardier"
+}

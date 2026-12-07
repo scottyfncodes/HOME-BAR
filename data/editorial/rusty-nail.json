@@ -1,0 +1,25 @@
+{
+  "id": "rusty-nail",
+  "description": "Scotch sweetened with its own honeyed, herbal liqueur. Two bottles, one glass, no skill required, and just right when you want something slow and warming after dinner.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the Scotch and Drambuie.",
+    "Stir gently for 10 to 15 seconds.",
+    "Twist a strip of lemon zest over the top and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "duo",
+  "flavors": ["boozy", "sweet", "herbal"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon zest", "ingredient": "lemon" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Scotch with Drambuie first appears in 1937 as the B.I.F., credited to one F. Benniman and ostensibly named after the British Industries Fair. It went by several other names, D&S and Knucklehead among them, until 1963, when the chairwoman of the Drambuie company endorsed the Rusty Nail in The New York Times and the name stuck.",
+    "source": "https://en.wikipedia.org/wiki/Rusty_nail_(cocktail)"
+  }
+}

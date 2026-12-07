@@ -1,0 +1,21 @@
+{
+  "id": "enzoni",
+  "description": "Halfway between a Negroni and a gin sour, with muddled grapes standing in for the vermouth. Bitter, juicy and friendlier than its red color suggests.",
+  "steps": [
+    "Muddle the grapes in a shaker until they have given up their juice.",
+    "Add the gin, Campari, lemon juice and simple syrup and shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine sieve into a rocks glass filled with fresh ice.",
+    "Garnish with a few grapes on a pick."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bitter", "fruity", "bright"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Grapes on a pick", "ingredient": "grapes" }],
+  "look": { "color": "#d9546a", "body": "cloudy", "garnish": "berries" },
+  "riffOn": "negroni"
+}

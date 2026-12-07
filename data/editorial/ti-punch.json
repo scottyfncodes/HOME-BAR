@@ -1,0 +1,25 @@
+{
+  "id": "ti-punch",
+  "description": "Grassy, full-strength rhum agricole with a squeeze of lime and just enough syrup to round it off. Less a mixed drink than a seasoned pour of rum, short and meant for sipping.",
+  "steps": [
+    "Cut a coin-sized disc from the side of a lime, taking a little flesh with the peel.",
+    "Squeeze the disc over a rocks glass and drop it in.",
+    "Add the simple syrup and the rhum agricole.",
+    "Stir briefly to blend. Serve as it is, or add an ice cube if you prefer it cold."
+  ],
+  "glass": "rocks",
+  "ice": "none",
+  "method": "built",
+  "family": "sour",
+  "flavors": ["boozy", "herbal", "bright"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "The squeezed lime disc, left in the glass", "ingredient": "lime" }],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "The name means small punch. It is the national cocktail of Martinique and Guadeloupe, usually served as an aperitif, and by tradition the host sets out rum, syrup and limes so that each drinker mixes their own. The drink predates the wide availability of ice in the Caribbean, and both the neat and the iced versions are common today.",
+    "source": "https://en.wikipedia.org/wiki/Ti%27_punch"
+  }
+}
