@@ -178,4 +178,5 @@
 @media (min-width: 1360px) {
   .make__main .rows--two { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--s8); }
 }
-.screen--welcome > .haveanapp-byline { margin-bottom: var(--s5); }
+.screen--welcome > .haveanapp-byline { margin-bottom: var(--s4); }
+.screen--welcome > .haveanapp-byline a { display: inline-flex; align-items: center; min-height: var(--tap); }
