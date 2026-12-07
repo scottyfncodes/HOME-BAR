@@ -955,6 +955,353 @@
           "expect": "[data-screen='bartender'] .gather input[type='checkbox']"
         }
       ]
+    },
+    {
+      "name": "my recipes: write one down",
+      "requirement": "Create a personal recipe with arbitrary ingredients, validated, saved privately on the device",
+      "steps": [
+        {
+          "click": "button:has-text('Skip for now')"
+        },
+        {
+          "expect": "[data-screen='make'] [data-empty]"
+        },
+        {
+          "click": "nav a[href='/bar']"
+        },
+        {
+          "expect": "[data-my-recipes] [data-empty]"
+        },
+        {
+          "click": "[data-action='create-recipe']"
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='editor'] [role='alert']",
+          "text": "needs fixing"
+        },
+        {
+          "click": "button:has-text('Cancel')"
+        },
+        {
+          "expect": "[data-my-recipes] [data-empty]"
+        },
+        {
+          "click": "[data-action='create-recipe']"
+        },
+        {
+          "expect": "[data-screen='editor'] input[placeholder='Name your drink']"
+        },
+        {
+          "fill": "input[placeholder='Name your drink']",
+          "value": "Porch Swing"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__amt",
+          "value": "2"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__name",
+          "value": "Rye whiskey"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__amt",
+          "value": "3/4"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__name",
+          "value": "Grandma's plum shrub"
+        },
+        {
+          "fill": "textarea[placeholder^='Stir']",
+          "value": "Stir the rye and the shrub with ice.\nStrain into a chilled coupe."
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] [data-mine]",
+          "text": "My Recipe"
+        },
+        {
+          "expect": ".mline__what",
+          "text": "Grandma's plum shrub"
+        },
+        {
+          "expect": ".mline__amt",
+          "text": "oz"
+        },
+        {
+          "assert": "JSON.parse(localStorage.getItem('home-bar/v1')).recipes[0].lines[1].name === \"Grandma's plum shrub\"",
+          "name": "the recipe is saved on the device"
+        },
+        {
+          "click": "nav a[href='/bar']"
+        },
+        {
+          "expect": "[data-my-recipes] .myrecipes__list b",
+          "text": "Porch Swing"
+        }
+      ]
+    },
+    {
+      "name": "my recipes: edit and delete",
+      "requirement": "Open, edit and delete a saved recipe, with confirmation before deleting",
+      "steps": [
+        {
+          "click": "button:has-text('Skip for now')"
+        },
+        {
+          "expect": "[data-screen='make'] [data-empty]"
+        },
+        {
+          "click": "nav a[href='/bar']"
+        },
+        {
+          "click": "[data-action='create-recipe']"
+        },
+        {
+          "expect": "[data-screen='editor'] input[placeholder='Name your drink']"
+        },
+        {
+          "fill": "input[placeholder='Name your drink']",
+          "value": "Porch Swing"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__amt",
+          "value": "2"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__name",
+          "value": "Rye whiskey"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__amt",
+          "value": "3/4"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__name",
+          "value": "Grandma's plum shrub"
+        },
+        {
+          "fill": "textarea[placeholder^='Stir']",
+          "value": "Stir the rye and the shrub with ice.\nStrain into a chilled coupe."
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] [data-mine]",
+          "text": "My Recipe"
+        },
+        {
+          "click": "[data-action='edit']"
+        },
+        {
+          "fill": "input[placeholder='Name your drink']",
+          "value": "Porch Swing No. 2"
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] h1",
+          "text": "Porch Swing No. 2"
+        },
+        {
+          "assert": "JSON.parse(localStorage.getItem('home-bar/v1')).recipes.length === 1",
+          "name": "editing does not make a copy"
+        },
+        {
+          "click": "[data-action='delete']"
+        },
+        {
+          "click": "[data-action='confirm-delete']"
+        },
+        {
+          "expect": "[data-my-recipes] [data-empty]"
+        },
+        {
+          "assert": "JSON.parse(localStorage.getItem('home-bar/v1')).recipes.length === 0",
+          "name": "the recipe is gone"
+        }
+      ]
+    },
+    {
+      "name": "my recipes: unsaved changes",
+      "requirement": "Leaving the editor with unsaved changes asks before discarding them",
+      "steps": [
+        {
+          "click": "button:has-text('Skip for now')"
+        },
+        {
+          "expect": "[data-screen='make'] [data-empty]"
+        },
+        {
+          "click": "nav a[href='/bar']"
+        },
+        {
+          "click": "[data-action='create-recipe']"
+        },
+        {
+          "fill": "input[placeholder='Name your drink']",
+          "value": "Half Written"
+        },
+        {
+          "click": "button:has-text('Cancel')"
+        },
+        {
+          "expect": "dialog.sheet h2",
+          "text": "Leave without saving?"
+        },
+        {
+          "click": "dialog.sheet button:has-text('Keep editing')"
+        },
+        {
+          "expect": "input[placeholder='Name your drink'][value='Half Written']"
+        },
+        {
+          "click": "button:has-text('Cancel')"
+        },
+        {
+          "click": "[data-action='discard']"
+        },
+        {
+          "expect": "[data-my-recipes] [data-empty]"
+        }
+      ]
+    },
+    {
+      "name": "my recipes: save a variation",
+      "requirement": "Start from a library recipe, save a personal variation linked to it, and leave the library recipe unchanged",
+      "steps": [
+        {
+          "click": "button:has-text('Skip for now')"
+        },
+        {
+          "expect": "[data-screen='make'] [data-empty]"
+        },
+        {
+          "click": "nav a[href='/explore']"
+        },
+        {
+          "fill": "input[type='search']",
+          "value": "negroni"
+        },
+        {
+          "click": "[data-results] a[href='/drinks/negroni']"
+        },
+        {
+          "click": "[data-action='variation']"
+        },
+        {
+          "expect": "[data-screen='editor'] [data-lineage]",
+          "text": "Negroni"
+        },
+        {
+          "expect": ".edline__name[value='Campari']"
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] [data-mine]",
+          "text": "My Variation"
+        },
+        {
+          "click": "[data-lineage] a"
+        },
+        {
+          "expect": "[data-screen='recipe'] h1",
+          "text": "Negroni"
+        },
+        {
+          "expect": "[data-variations] a",
+          "text": "My Negroni"
+        },
+        {
+          "assert": "JSON.parse(localStorage.getItem('home-bar/v1')).recipes[0].basedOn.id === 'negroni'",
+          "name": "the variation remembers its source"
+        }
+      ]
+    },
+    {
+      "name": "my recipes: bartender mode",
+      "requirement": "A personal recipe can be made step by step in Bartender Mode",
+      "steps": [
+        {
+          "click": "button:has-text('Skip for now')"
+        },
+        {
+          "expect": "[data-screen='make'] [data-empty]"
+        },
+        {
+          "click": "nav a[href='/bar']"
+        },
+        {
+          "click": "[data-action='create-recipe']"
+        },
+        {
+          "expect": "[data-screen='editor'] input[placeholder='Name your drink']"
+        },
+        {
+          "fill": "input[placeholder='Name your drink']",
+          "value": "Porch Swing"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__amt",
+          "value": "2"
+        },
+        {
+          "fill": ".edline:nth-child(1) .edline__name",
+          "value": "Rye whiskey"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__amt",
+          "value": "3/4"
+        },
+        {
+          "fill": ".edline:nth-child(2) .edline__name",
+          "value": "Grandma's plum shrub"
+        },
+        {
+          "fill": "textarea[placeholder^='Stir']",
+          "value": "Stir the rye and the shrub with ice.\nStrain into a chilled coupe."
+        },
+        {
+          "click": "[data-action='save']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] [data-mine]",
+          "text": "My Recipe"
+        },
+        {
+          "click": "a:has-text('Start Bartender Mode')"
+        },
+        {
+          "expect": "[data-screen='bartender'] .gather__what",
+          "text": "Rye whiskey"
+        },
+        {
+          "click": "[data-action='next']"
+        },
+        {
+          "expect": ".pour span",
+          "text": "Grandma's plum shrub"
+        },
+        {
+          "click": "[data-action='next']"
+        },
+        {
+          "click": "[data-action='finish']"
+        },
+        {
+          "expect": "[data-screen='my-recipe'] h1",
+          "text": "Porch Swing"
+        }
+      ]
     }
   ]
 }

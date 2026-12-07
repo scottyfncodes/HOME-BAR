@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { cocktail } from '../data/library.ts';
-import { servesOf, servingScale } from '../domain/batching.ts';
-import type { Cocktail } from '../domain/schema.ts';
+import { servesOf, servingScale, withAdjustments } from '../domain/batching.ts';
+import type { Cocktail, Line } from '../domain/schema.ts';
 import { GLASS_NAMES } from '../domain/search.ts';
 import { linesByStep } from '../domain/steps.ts';
 import { formatMeasure } from '../domain/units.ts';
@@ -13,7 +13,6 @@ import { Measure } from '../ui/Measure.tsx';
 import { Screen } from '../ui/Screen.tsx';
 import { ICE_NAMES, nameOf, plural } from '../ui/words.ts';
 import { NotFound } from './NotFound.tsx';
-import { withAdjustments } from './Recipe.tsx';
 
 /** Keeps the screen on while a drink is being made, where the browser allows it. */
 function useWakeLock(): 'on' | 'off' | 'unsupported' {
@@ -44,26 +43,60 @@ function useWakeLock(): 'on' | 'off' | 'unsupported' {
 
 export function Bartender() {
   const c = cocktail(useParams().id);
-  return c ? <BartenderPage key={c.id} c={c} /> : <main className="solo"><NotFound what="That recipe" /></main>;
+  return c ? <LibraryBartender key={c.id} c={c} /> : <main className="solo"><NotFound what="That recipe" /></main>;
 }
 
-function BartenderPage({ c }: { c: Cocktail }) {
+function LibraryBartender({ c }: { c: Cocktail }) {
   const state = useAppState();
   const navigate = useNavigate();
   const [params] = useSearchParams();
-  const servings = Math.min(24, Math.max(1, Number.parseInt(params.get('servings') ?? '', 10) || servesOf(c)));
+  const servings = servingsParam(params, servesOf(c));
   const lines = useMemo(() => withAdjustments(c, state.adjustments[c.id]), [c, state.adjustments]);
   const perStep = useMemo(() => linesByStep(c.steps, lines), [c, lines]);
+  return (
+    <BartenderView
+      name={c.name}
+      steps={c.steps}
+      lines={lines}
+      names={lines.map((l) => l.as ?? nameOf(l.ingredient))}
+      perStep={perStep}
+      servings={servings}
+      scale={servingScale(c, servings)}
+      kit={[['Glass', GLASS_NAMES[c.glass]], ['Ice', ICE_NAMES[c.ice]], ['Garnish', c.garnish.map((g) => g.text).join('; ')]]}
+      closeTo={`/drinks/${c.id}`}
+      onFinish={() => {
+        dispatch(actions.logMade(c.id, new Date().toISOString()));
+        navigate(`/drinks/${c.id}`, { replace: true });
+      }}
+    />
+  );
+}
+
+export const servingsParam = (params: URLSearchParams, fallback: number) => Math.min(24, Math.max(1, Number.parseInt(params.get('servings') ?? '', 10) || fallback));
+
+interface ViewProps {
+  name: string;
+  steps: readonly string[];
+  lines: readonly Line[];
+  /** What each line is called on screen. */
+  names: readonly string[];
+  perStep: readonly number[][];
+  servings: number;
+  scale: number;
+  /** Glass, ice and garnish; an empty value is left out. */
+  kit: [string, string | undefined][];
+  closeTo: string;
+  onFinish: () => void;
+}
+
+/** Bartender Mode itself: the same for a library recipe and for one of the person's own. */
+export function BartenderView({ name, steps, lines, names, perStep, servings, scale, kit, closeTo, onFinish }: ViewProps) {
+  const units = useAppState().units;
   const [step, setStep] = useState(0);
   const [got, setGot] = useState<ReadonlySet<number>>(new Set());
   const awake = useWakeLock();
-  const last = c.steps.length;
-  const units = state.units;
+  const last = steps.length;
 
-  const finish = () => {
-    dispatch(actions.logMade(c.id, new Date().toISOString()));
-    navigate(`/drinks/${c.id}`, { replace: true });
-  };
   const toggle = (i: number) => setGot((prev) => {
     const next = new Set(prev);
     if (next.has(i)) next.delete(i);
@@ -73,10 +106,10 @@ function BartenderPage({ c }: { c: Cocktail }) {
 
   return (
     <main className="bartender">
-      <Screen name="bartender" title={`Making ${c.name}`}>
+      <Screen name="bartender" title={`Making ${name}`}>
         <header className="bartender__top">
-          <Link className="iconbtn" to={`/drinks/${c.id}`} replace aria-label="Close Bartender Mode"><Icon name="close" /></Link>
-          <p className="bartender__name">{c.name}{servings > 1 && <span> · {plural(servings, 'serving')}</span>}</p>
+          <Link className="iconbtn" to={closeTo} replace aria-label="Close Bartender Mode"><Icon name="close" /></Link>
+          <p className="bartender__name">{name}{servings > 1 && <span> · {plural(servings, 'serving')}</span>}</p>
           <p className={`bartender__awake bartender__awake--${awake}`}><Icon name="awake" size={18} />{awake === 'on' ? 'Screen stays on' : awake === 'off' ? 'Screen may dim' : 'Screen may dim in this browser'}</p>
         </header>
         <div className="progress" role="progressbar" aria-label="Progress" aria-valuemin={0} aria-valuemax={last} aria-valuenow={step}>
@@ -93,16 +126,14 @@ function BartenderPage({ c }: { c: Cocktail }) {
                   <li key={i}>
                     <label>
                       <input type="checkbox" checked={got.has(i)} onChange={() => toggle(i)} />
-                      <Measure className="gather__amt" text={formatMeasure(line, units, servingScale(c, servings))} />
-                      <span className="gather__what">{line.as ?? nameOf(line.ingredient)}{line.optional && <i> optional</i>}</span>
+                      <Measure className="gather__amt" text={formatMeasure(line, units, scale)} />
+                      <span className="gather__what">{names[i]}{line.optional && <i> optional</i>}</span>
                     </label>
                   </li>
                 ))}
               </ul>
               <dl className="gather__kit">
-                <div><dt>Glass</dt><dd>{GLASS_NAMES[c.glass]}</dd></div>
-                <div><dt>Ice</dt><dd>{ICE_NAMES[c.ice]}</dd></div>
-                {c.garnish.length > 0 && <div><dt>Garnish</dt><dd>{c.garnish.map((g) => g.text).join('; ')}</dd></div>}
+                {kit.filter(([, value]) => value).map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}
               </dl>
             </>
           ) : (
@@ -111,11 +142,11 @@ function BartenderPage({ c }: { c: Cocktail }) {
               {perStep[step - 1]!.length > 0 && (
                 <ul className="pour">
                   {perStep[step - 1]!.map((i) => (
-                    <li key={i}><Measure className="pour__amt" text={formatMeasure(lines[i]!, units, servingScale(c, servings))} /><span>{lines[i]!.as ?? nameOf(lines[i]!.ingredient)}</span></li>
+                    <li key={i}><Measure className="pour__amt" text={formatMeasure(lines[i]!, units, scale)} /><span>{names[i]}</span></li>
                   ))}
                 </ul>
               )}
-              <h1 className="bartender__step">{c.steps[step - 1]}</h1>
+              <h1 className="bartender__step">{steps[step - 1]}</h1>
             </>
           )}
         </div>
@@ -124,7 +155,7 @@ function BartenderPage({ c }: { c: Cocktail }) {
           <button type="button" className="btn btn--quiet" onClick={() => setStep((s) => s - 1)} disabled={step === 0}>Back</button>
           {step < last
             ? <button type="button" className="btn btn--primary btn--big" data-action="next" onClick={() => setStep((s) => s + 1)}>{step === 0 ? 'Start' : 'Next'}</button>
-            : <button type="button" className="btn btn--primary btn--big" data-action="finish" onClick={finish}>Made it</button>}
+            : <button type="button" className="btn btn--primary btn--big" data-action="finish" onClick={onFinish}>Made it</button>}
         </footer>
       </Screen>
       <div id="live" className="vh" role="status" aria-live="polite" />

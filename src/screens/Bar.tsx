@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { CATEGORIES, INGREDIENTS, STOCKABLE, type CategoryId, type IngredientDef } from '../domain/ingredients.ts';
+import { ingredientsLine } from '../domain/myRecipes.ts';
 import { normalize } from '../domain/search.ts';
 import { dispatch, store, useAppState, useShelf } from '../store/app.ts';
 import type { CustomIngredient } from '../store/state.ts';
@@ -8,6 +9,7 @@ import { actions } from '../store/store.ts';
 import { Icon } from '../ui/Icon.tsx';
 import { announce, Screen } from '../ui/Screen.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
+import { myRecipePath } from './MyRecipe.tsx';
 import { nameOf, plural } from '../ui/words.ts';
 
 const STAPLES = INGREDIENTS.filter((d) => d.staple).map((d) => d.id);
@@ -77,6 +79,8 @@ export function Bar() {
             <Link to="/bar/shopping"><span><b>Shopping list</b><small>{state.shopping.length === 0 ? 'Nothing on it yet' : plural(state.shopping.length, 'item')}</small></span><Icon name="forward" size={20} /></Link>
           </nav>
 
+          <MyRecipes />
+
           <div data-shelf="">
             {CATEGORIES.map((cat) => {
               const inCat = items.filter((it) => it.category === cat.id);
@@ -116,6 +120,34 @@ export function Bar() {
 
       <CustomSheet key={adding ?? 'closed'} name={adding} onClose={() => setAdding(null)} onSaved={() => { setAdding(null); setText(''); }} taken={items} />
     </Screen>
+  );
+}
+
+/** The person's own recipes: newest change first, each one a ruled line like the rest of My Bar. */
+function MyRecipes() {
+  const recipes = [...useAppState().recipes].sort((a, b) => b.updated.localeCompare(a.updated));
+  return (
+    <section className="myrecipes" aria-labelledby="my-recipes" data-my-recipes="">
+      <div className="sec"><h2 id="my-recipes">My Recipes</h2>{recipes.length > 0 && <span>{plural(recipes.length, 'recipe')}</span>}</div>
+      {recipes.length === 0 ? (
+        <p className="myrecipes__empty" data-empty="">Write down drinks of your own, or open any recipe in the library and save your variation of it. They stay on this device.</p>
+      ) : (
+        <ul className="barlinks myrecipes__list">
+          {recipes.map((r) => (
+            <li key={r.id}>
+              <Link to={myRecipePath(r.id)}>
+                <span>
+                  <b>{r.name}</b>
+                  <small>{r.basedOn ? <>Variation of {r.basedOn.name} · </> : null}{ingredientsLine(r)}</small>
+                </span>
+                <Icon name="forward" size={20} />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+      <p className="actions"><Link className="btn btn--quiet" to="/bar/recipes/new" data-action="create-recipe"><Icon name="plus" size={20} />Create a recipe</Link></p>
+    </section>
   );
 }
 
