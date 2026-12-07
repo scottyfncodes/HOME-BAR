@@ -1,0 +1,34 @@
+{
+  "id": "electric-current-fizz",
+  "description": "A gin fizz made with the whole egg rather than the white, so it comes out paler gold and a little richer. Lemon keeps it lively, a short splash of soda lifts the foam.",
+  "steps": [
+    "Chill a highball glass.",
+    "Crack the egg into a shaker and add the gin, lemon juice and simple syrup.",
+    "Shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard for 10 to 12 seconds.",
+    "Strain into the chilled glass with no ice.",
+    "Top with the soda water, pouring slowly so the foam rises."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": [
+    "creamy",
+    "bright",
+    "refreshing"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": {
+    "color": "#ecd79e",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  },
+  "riffOn": "gin-fizz"
+}

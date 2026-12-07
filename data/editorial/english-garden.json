@@ -1,0 +1,33 @@
+{
+  "id": "english-garden",
+  "description": "Gin and elderflower liqueur lengthened with apple juice and a squeeze of lime. Floral, fruity and gentle, a long summer drink for the garden it is named after.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the gin, elderflower liqueur, apple juice and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Garnish with a slice of cucumber."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "floral",
+    "fruity",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Cucumber slice",
+      "ingredient": "cucumber"
+    }
+  ],
+  "look": {
+    "color": "#e9dfa6",
+    "body": "cloudy",
+    "garnish": "cucumber"
+  }
+}

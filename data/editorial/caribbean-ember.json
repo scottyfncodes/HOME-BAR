@@ -1,0 +1,34 @@
+{
+  "id": "caribbean-ember",
+  "description": "Dark rum and a little rye with pineapple, maple and a heavy hand of Angostura, lengthened with ginger beer. Spicy, warm-tasting and refreshing at once, like a mule from the islands.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the dark rum, rye whiskey, pineapple juice, maple syrup, lime juice and Angostura bitters briefly with ice, about 5 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Top with the ginger beer and stir once, gently.",
+    "Garnish with a generous bouquet of mint."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": [
+    "spiced",
+    "tropical",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Mint bouquet",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#b8743a",
+    "body": "cloudy",
+    "garnish": "mint"
+  }
+}

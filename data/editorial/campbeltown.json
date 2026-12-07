@@ -1,0 +1,30 @@
+{
+  "id": "campbeltown",
+  "description": "Scotch with a good measure of cherry liqueur and a smaller one of green Chartreuse. Dark fruit up front, alpine herbs on the finish, and strong enough to sip slowly.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, cherry liqueur and green Chartreuse with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "boozy",
+    "fruity",
+    "herbal"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#7a2a1e",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

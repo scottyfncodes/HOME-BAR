@@ -1,0 +1,27 @@
+{
+  "id": "dreamy-dorini-smoking-martini",
+  "description": "Ice-cold vodka with a measure of peaty Islay Scotch and a single dash of pastis. Clean and very dry, with a long trail of smoke and a faint hint of anise.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the vodka, Islay Scotch and pastis with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass and serve without a garnish."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "smoky",
+    "dry",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#efe7c9",
+    "body": "clear",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chauncey",
+  "description": "Gin, cognac and rye in equal parts with the same again of sweet vermouth. It reads like a Manhattan that could not decide on a base, and the three spirits make it richer than any one alone.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, cognac, rye whiskey, sweet vermouth and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon or orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "boozy",
+    "rich",
+    "herbal"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon or orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#8a3b1e",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  },
+  "riffOn": "manhattan"
+}

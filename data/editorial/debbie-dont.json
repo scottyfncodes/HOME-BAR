@@ -1,0 +1,27 @@
+{
+  "id": "debbie-dont",
+  "description": "Reposado tequila and Averna in equal parts, with lemon and maple syrup. Sour and bittersweet at once, with maple and agave sharing the finish; it works well before or after a meal.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the reposado tequila, Averna, lemon juice and maple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "bitter",
+    "bright",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#9a5a2a",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

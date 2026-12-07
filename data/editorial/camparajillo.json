@@ -1,0 +1,37 @@
+{
+  "id": "camparajillo",
+  "description": "Campari meets the Spanish carajillo: coffee liqueur and vanilla-scented Licor 43 soften the bitterness, sweet vermouth rounds it, and a little tequila and mezcal add smoke. Made for after dinner.",
+  "steps": [
+    "Put a large ice cube in a rocks glass.",
+    "Stir the Campari, coffee liqueur, Licor 43, sweet vermouth, blanco tequila and mezcal with ice for 20 to 30 seconds.",
+    "Strain into the glass over the large cube.",
+    "Float a single coffee bean on top."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "coffee",
+    "sweet",
+    "smoky"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "A single coffee bean",
+      "ingredient": "coffee-beans"
+    }
+  ],
+  "look": {
+    "color": "#6b1f17",
+    "body": "translucent",
+    "garnish": "coffee-beans"
+  }
+}

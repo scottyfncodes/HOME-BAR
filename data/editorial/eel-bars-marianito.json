@@ -1,0 +1,40 @@
+{
+  "id": "eel-bars-marianito",
+  "description": "A take on the Basque marianito, the vermouth aperitif: sweet vermouth on ice, sharpened with grassy rhum agricole, Cointreau and Angostura. Low in strength and made for the hour before dinner.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the sweet vermouth, rhum agricole, Cointreau and Angostura bitters.",
+    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Garnish with a green olive and an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "manhattan",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Green olive",
+      "ingredient": "olive"
+    },
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#7e2a18",
+    "body": "translucent",
+    "garnish": "olive"
+  }
+}

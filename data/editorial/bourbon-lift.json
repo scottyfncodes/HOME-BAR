@@ -1,0 +1,32 @@
+{
+  "id": "bourbon-lift",
+  "description": "An egg cream with a bourbon spine: coffee liqueur, cream and almond orgeat shaken hard, then lifted with soda into a tall, frothy head. A good one for brunch or a slow afternoon.",
+  "steps": [
+    "Chill a highball glass.",
+    "Shake the bourbon, coffee liqueur, cream and orgeat hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass with no ice.",
+    "Top with the soda water, pouring it slowly into the center so the foam rises above the rim."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": [
+    "creamy",
+    "coffee",
+    "nutty"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#c9a27c",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  }
+}

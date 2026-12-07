@@ -1,0 +1,31 @@
+{
+  "id": "diki-diki",
+  "description": "Calvados shaken with Swedish Punsch and grapefruit: dry apple up front, then the spiced, rummy sweetness of the punsch and a bitter citrus finish. Short, tart and very easy to like.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Calvados, Swedish Punsch and grapefruit juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "fruity",
+    "bright",
+    "dry"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e6c48c",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "The Belgian bartender Robert Vermiere is credited with it: he printed it in his book Cocktails: How to Mix Them, noting that he introduced it at London's Embassy Club in February 1922. He claimed it was named for a tiny Philippine island chief, a story that is likely invented. Harry MacElhone called it very popular in London a year later, and it is now often served in tiki bars.",
+    "source": "https://en.wikipedia.org/wiki/Diki-diki"
+  }
+}

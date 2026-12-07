@@ -1,0 +1,35 @@
+{
+  "id": "conference-cocktail",
+  "description": "An Old Fashioned built on four spirits at once: bourbon, rye, brandy and apple brandy, sweetened with demerara and two kinds of bitters. Deep, spicy and fruity, a drink to linger over.",
+  "steps": [
+    "Put a large ice cube in a rocks glass.",
+    "Stir the bourbon, rye whiskey, brandy, apple brandy, demerara syrup, Angostura bitters and chocolate bitters with ice for 20 to 30 seconds.",
+    "Strain into the glass over the large cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "boozy",
+    "spiced",
+    "rich"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#a65a24",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  },
+  "riffOn": "old-fashioned"
+}

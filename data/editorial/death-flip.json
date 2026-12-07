@@ -1,0 +1,38 @@
+{
+  "id": "death-flip",
+  "description": "Tequila, yellow Chartreuse and Jägermeister shaken with a whole egg. It sounds like a dare and drinks like a spiced, herbal eggnog with an agave bite; serve it after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Crack the egg into a shaker and add the blanco tequila, yellow Chartreuse, Jägermeister and simple syrup.",
+    "Shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "flip",
+  "flavors": [
+    "herbal",
+    "creamy",
+    "spiced"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Freshly grated nutmeg",
+      "ingredient": "nutmeg"
+    }
+  ],
+  "look": {
+    "color": "#b98d55",
+    "body": "opaque",
+    "head": true,
+    "garnish": "nutmeg"
+  }
+}

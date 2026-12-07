@@ -1,0 +1,41 @@
+{
+  "id": "bywater",
+  "description": "Dark rum stirred with Averna and green Chartreuse, with falernum adding lime and clove at the edges. Bittersweet and herbal, a rum drink for people who like a Manhattan.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the dark rum, Averna, green Chartreuse, falernum, Peychaud's bitters and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express an orange twist over the drink and discard it, then garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "herbal",
+    "bitter",
+    "spiced",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist, expressed and discarded",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Cocktail cherry",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#6e2e1a",
+    "body": "translucent",
+    "garnish": "cherry"
+  }
+}
