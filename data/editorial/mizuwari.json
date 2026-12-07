@@ -1,0 +1,24 @@
+{
+  "id": "mizuwari",
+  "description": "Whisky cut with more than twice its measure of cold water over ice. The water opens the whisky up and lets you drink it slowly through a long meal.",
+  "steps": [
+    "Pour the whisky into a highball glass.",
+    "Fill the glass with ice.",
+    "Pour in the cold water.",
+    "Stir gently to combine."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["dry", "refreshing"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#e6c784", "body": "clear", "garnish": "none" },
+  "history": {
+    "text": "The Japanese name means cut with water. The habit comes from the way shochu is drunk in Japan and carried over to whisky, where it is now very popular. Made with hot water instead, the same drink is called oyuwari.",
+    "source": "https://en.wikipedia.org/wiki/Mizuwari"
+  }
+}

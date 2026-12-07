@@ -1,0 +1,32 @@
+{
+  "id": "countermand",
+  "name": "Countermand",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/countermand/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "expressed and discarded lemon peel"
+}

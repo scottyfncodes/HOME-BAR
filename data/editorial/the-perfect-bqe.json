@@ -1,0 +1,20 @@
+{
+  "id": "the-perfect-bqe",
+  "description": "Rye with both sweet and dry vermouth, sharpened by a little green Chartreuse and a spoon of maraschino. Herbal and firm, for anyone who likes a Manhattan with more going on.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye whiskey, sweet vermouth, dry vermouth, green Chartreuse and maraschino liqueur with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["herbal", "boozy", "rich"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Cocktail cherry", "ingredient": "cocktail-cherry"}],
+  "look": {"color": "#8c4022", "body": "translucent", "garnish": "cherry"}
+}

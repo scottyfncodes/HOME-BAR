@@ -1,0 +1,30 @@
+{
+  "id": "yellow-parrot",
+  "description": "Absinthe, yellow Chartreuse and apricot brandy in equal parts: anise and honeyed herbs over ripe stone fruit. Strong and sweet, best sipped slowly in a small glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the absinthe, yellow Chartreuse and apricot liqueur with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "duo",
+  "flavors": [
+    "herbal",
+    "sweet",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#d7b23c",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

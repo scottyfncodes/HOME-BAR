@@ -1,0 +1,25 @@
+{
+  "id": "reading-nook",
+  "description": "A double espresso shaken with tart cherry juice, orgeat and an egg white until it wears a thick, pale foam. Dark fruit, roast and almond, with a pinch of salt to sharpen it and no alcohol at all.",
+  "steps": [
+    "Chill a coupe and pull the double espresso.",
+    "Put the espresso, tart cherry juice, orgeat, saline and egg white in a shaker and shake hard without ice for 15 seconds.",
+    "Add ice and shake again for 10 to 12 seconds, until the tin is very cold.",
+    "Strain into the chilled coupe and let the foam settle for a moment.",
+    "Express an orange peel over the top and garnish with cherries on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["coffee", "fruity", "nutty", "rich"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Cherries on a pick", "ingredient": "cocktail-cherry" },
+    { "text": "Orange peel", "ingredient": "orange" }
+  ],
+  "look": { "color": "#5a2a24", "body": "opaque", "head": true, "garnish": "cherry" }
+}

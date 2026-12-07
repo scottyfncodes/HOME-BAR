@@ -1,0 +1,36 @@
+{
+  "id": "chocolate-martica",
+  "name": "Chocolate Martica",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/elements-chocolate-bitters/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ]
+}

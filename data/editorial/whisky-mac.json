@@ -1,0 +1,33 @@
+{
+  "id": "whisky-mac",
+  "description": "Blended Scotch and green ginger wine in equal measure, with no ice. Warm with ginger, gently sweet: the drink after a cold round of golf or a wet walk.",
+  "steps": [
+    "Pour the Scotch and the green ginger wine into a wine glass.",
+    "Stir briefly. Serve without ice."
+  ],
+  "glass": "wine",
+  "ice": "none",
+  "method": "built",
+  "family": "duo",
+  "flavors": [
+    "spiced",
+    "boozy",
+    "sweet"
+  ],
+  "era": "classic",
+  "occasions": [
+    "winter-warmer"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#b5731f",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Short for Whisky Macdonald, it is attributed to Colonel Hector MacDonald, who is said to have devised it in India under the British Raj. It is also known as the golfers' favourite, apparently for warming players after a cold round on the links.",
+    "source": "https://en.wikipedia.org/wiki/Whisky_Mac"
+  }
+}

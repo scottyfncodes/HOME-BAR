@@ -1,0 +1,37 @@
+{
+  "id": "andalusian-buck",
+  "description": "Gin and fino sherry in equal parts, with lime and ginger beer. The sherry makes it drier and saltier than a usual buck, which suits it to a plate of olives before dinner.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the gin, fino sherry, lime juice and simple syrup and stir briefly.",
+    "Add the ginger beer and stir once, gently.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "mule",
+  "flavors": [
+    "dry",
+    "spiced",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Lime wheel",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#e8e0b4",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lime"
+  }
+}

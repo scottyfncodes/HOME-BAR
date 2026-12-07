@@ -1,0 +1,34 @@
+{
+  "id": "coronation",
+  "description": "Sherry and dry vermouth, half and half, lifted by a dash of maraschino and orange bitters. Dry, nutty and light enough to drink before dinner without regret.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sherry, dry vermouth, maraschino and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "dry",
+    "nutty",
+    "herbal"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e3c27a",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "MacElhone's 1923 book gives the same sherry, French vermouth, maraschino and orange bitters, and credits the recipe to Joseph Rose of Murray Bros. Café in Newark, New Jersey, in 1903.",
+    "source": "https://archive.org/details/corrected-ocr-1923-macelhone-abc-of-mixing-cocktails"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "brandy-daisy",
+  "description": "Brandy and lemon sweetened with yellow Chartreuse and given a splash of soda. Honeyed and gently herbal, with just enough fizz to keep it light on its feet.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the brandy, yellow Chartreuse and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with a splash of chilled soda water."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "herbal",
+    "bright",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e3c060",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "One of the earliest known recipes appeared in the 1876 second edition of Jerry Thomas's bartender's guide, sweetened with gum syrup and curaçao and topped with seltzer. Yellow Chartreuse was suggested by the writer Nathaniel Gubbins in 1899. The daisy is regarded as a forerunner of the Sidecar and the Margarita.",
+    "source": "https://en.wikipedia.org/wiki/Brandy_daisy"
+  }
+}

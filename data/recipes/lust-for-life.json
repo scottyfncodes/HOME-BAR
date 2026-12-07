@@ -1,0 +1,37 @@
+{
+  "id": "lust-for-life",
+  "name": "Lust for Life",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/lust-for-life/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "cocoa powder"
+}

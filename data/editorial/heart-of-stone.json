@@ -1,0 +1,33 @@
+{
+  "id": "heart-of-stone",
+  "description": "A smoky, bitter Manhattan: bourbon with a little mezcal, sweet vermouth and Cynar, rounded by a few drops of saline. Dark and grown up, best sipped slowly.",
+  "steps": [
+    "Stir the bourbon, mezcal, sweet vermouth, Cynar and saline with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Hold a coin of orange peel skin side down over the glass, warm it with a lit match, then squeeze so the oils flash through the flame onto the drink. Drop the peel in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "bitter",
+    "smoky",
+    "rich"
+  ],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Flamed orange peel",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#5e2a18",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

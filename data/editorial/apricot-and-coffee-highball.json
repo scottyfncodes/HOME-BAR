@@ -1,0 +1,35 @@
+{
+  "id": "apricot-and-coffee-highball",
+  "description": "Scotch and tonic with a little Islay smoke, plus small measures of coffee and apricot liqueur that read as dried fruit and roast. Long, bitter and quietly complex.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the Scotch, Islay Scotch, coffee liqueur and apricot liqueur.",
+    "Add the tonic water and stir once, gently.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "smoky",
+    "coffee",
+    "fruity",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#c99a5a",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

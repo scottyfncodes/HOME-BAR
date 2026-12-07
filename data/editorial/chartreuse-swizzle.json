@@ -1,0 +1,28 @@
+{
+  "id": "chartreuse-swizzle",
+  "description": "Green Chartreuse does the heavy lifting here: herbal and hot, softened by pineapple, sharpened by lime and spiced with falernum. A long, cold drink with a lot of character for so few ingredients.",
+  "steps": [
+    "Pour the green Chartreuse, pineapple juice, lime juice and falernum into a highball glass.",
+    "Fill the glass most of the way with crushed ice.",
+    "Swizzle with a bar spoon, spinning it between your palms, until the outside of the glass frosts over.",
+    "Top up with more crushed ice.",
+    "Garnish with a sprig of mint and a little freshly grated nutmeg."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "swizzled",
+  "family": "swizzle",
+  "flavors": ["herbal", "tropical", "refreshing", "spiced"],
+  "era": "modern-classic",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Grated nutmeg", "ingredient": "nutmeg" }
+  ],
+  "look": { "color": "#bcc56a", "body": "cloudy", "garnish": "mint" },
+  "history": {
+    "text": "The San Francisco bartender Marcovaldo Dionysos made it in 2003 for a cocktail competition sponsored by Chartreuse, and it took first prize. It stayed mostly local until 2008, when he put it on the menu at Michael Mina's Clock Bar, and it travelled with Mina's restaurants from there. The IBA added it to its official list in 2024.",
+    "source": "https://en.wikipedia.org/wiki/Chartreuse_swizzle"
+  }
+}

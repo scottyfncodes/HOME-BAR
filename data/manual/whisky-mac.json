@@ -1,0 +1,29 @@
+{
+  "id": "whisky-mac",
+  "name": "Whisky Mac",
+  "aka": [
+    "Whisky Macdonald"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Whisky_Mac"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Blended Scotch whisky"
+    },
+    {
+      "ingredient": "ginger-wine",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Green ginger wine"
+    }
+  ],
+  "corrections": [
+    "The article's 1 1/2 imperial fl oz of each, rounded to 45 ml."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kalimotxo",
+  "description": "Red wine and cola in equal measure over plenty of ice: sweet, fizzy and faintly tannic. A Basque festival drink, and a fair use for a cheap bottle of red.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the red wine, then the cola.",
+    "Stir once, gently, so the cola keeps its fizz."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "sweet",
+    "refreshing"
+  ],
+  "era": "classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#4a1418",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Red wine and cola were already being mixed in the Basque Country by the 1920s, though cola was hard to find until Spain got its first Coca-Cola factory in 1953. The name came in 1972, at a festival in Algorta, Biscay: it joins the nicknames of the two people credited with serving it there, Kalimero and Motxongo.",
+    "source": "https://en.wikipedia.org/wiki/Kalimotxo"
+  }
+}

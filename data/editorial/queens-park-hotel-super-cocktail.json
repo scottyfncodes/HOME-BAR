@@ -1,0 +1,20 @@
+{
+  "id": "queens-park-hotel-super-cocktail",
+  "description": "White rum with sweet vermouth, grenadine and lime, plus two dashes of Angostura. Pink, tart and fruity, with the vermouth giving it more depth than a plain rum sour.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, sweet vermouth, grenadine, lime juice and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Express a strip of lime zest over the top and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "bright", "sweet"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime zest", "ingredient": "lime" }],
+  "look": { "color": "#d8606a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lime" }
+}

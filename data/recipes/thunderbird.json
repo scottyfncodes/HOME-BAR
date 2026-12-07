@@ -1,0 +1,47 @@
+{
+  "id": "thunderbird",
+  "name": "Thunderbird",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/thunderbird/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 0.5,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "orange wheel"
+}

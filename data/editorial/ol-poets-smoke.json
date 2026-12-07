@@ -1,0 +1,19 @@
+{
+  "id": "ol-poets-smoke",
+  "description": "A Scotch sour sweetened with honey and given an herbal, orange-blossom lift by Amaro Montenegro. Soft, warming and easy to drink on a cold evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Scotch, Amaro Montenegro, lemon juice, honey syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "herbal", "rich"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {"color": "#d6a04a", "body": "cloudy", "garnish": "none"}
+}

@@ -1,0 +1,26 @@
+{
+  "id": "boozy-shakerato",
+  "name": "Boozy Shakerato",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/boozy-shakerato/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "espresso",
+      "amount": 36,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "limoncello",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ]
+}

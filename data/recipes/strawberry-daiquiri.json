@@ -1,0 +1,39 @@
+{
+  "id": "strawberry-daiquiri",
+  "name": "Strawberry Daiquiri",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/strawberry-daiquiri-jl-remix/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 15,
+      "unit": "ml",
+      "optional": true
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "strawberry",
+      "amount": 2,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Skewered strawberry half dusted with black pepper"
+}

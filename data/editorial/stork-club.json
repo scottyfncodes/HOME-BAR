@@ -1,0 +1,37 @@
+{
+  "id": "stork-club",
+  "description": "Gin and triple sec with a good pour of orange juice and a squeeze of lime. Soft, orange-forward and easygoing, closer to brunch than to a nightcap.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, triple sec, orange juice, lime juice and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "fruity",
+    "bright",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#f2a845",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

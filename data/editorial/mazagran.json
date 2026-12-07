@@ -1,0 +1,32 @@
+{
+  "id": "mazagran",
+  "description": "A sweetened espresso poured over ice with a slice of lemon in the glass. Bittersweet and cold, with a citrus edge that keeps the coffee bright.",
+  "steps": [
+    "Pull the espresso and stir in sugar to taste while it is still hot, until it dissolves.",
+    "Fill a tall, narrow glass with ice and tuck in the lemon slice.",
+    "Pour the sweetened espresso over the ice and stir briefly."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "coffee",
+    "bitter",
+    "bright"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#3b2416",
+    "body": "opaque",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "Usually traced to Algeria. One account ties the name to the fortress of Mazagran, where French colonial troops drank coffee syrup mixed with cold water; another credits soldiers at the 1840 siege there, who drank their coffee cold and cut with water for want of milk or brandy. Back in Paris they are said to have asked cafés for it in tall glasses, and café mazagran took its name.",
+    "source": "https://en.wikipedia.org/wiki/Mazagran_(drink)"
+  }
+}

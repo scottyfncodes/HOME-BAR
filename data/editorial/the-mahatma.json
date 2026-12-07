@@ -1,0 +1,23 @@
+{
+  "id": "the-mahatma",
+  "description": "Bourbon, lime and a generous pour of grenadine, with Peychaud's bitters for an anise edge. Tart and ruby red, it tastes of pomegranate first and whiskey second.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, grenadine, lime juice and Peychaud's bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a few dried rose petals and a sprig of thyme."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "bright", "boozy"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {"text": "Dried rose petals"},
+    {"text": "Thyme sprig"}
+  ],
+  "look": {"color": "#c2403e", "body": "cloudy", "garnish": "herb"}
+}

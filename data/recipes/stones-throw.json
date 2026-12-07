@@ -1,0 +1,40 @@
+{
+  "id": "stones-throw",
+  "name": "Stone’s Throw",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/stones-throw-from-juniper-and-ivy/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 5,
+      "max": 6,
+      "unit": "count",
+      "label": "leaves"
+    }
+  ],
+  "garnishText": "Dehydrated lemon wheel"
+}

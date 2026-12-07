@@ -1,0 +1,41 @@
+{
+  "id": "bay-ridge",
+  "name": "Bay Ridge",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/bay-ridge-cocktail-recipe-8399143"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ]
+}

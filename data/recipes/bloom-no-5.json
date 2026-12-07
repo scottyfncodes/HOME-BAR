@@ -1,0 +1,37 @@
+{
+  "id": "bloom-no-5",
+  "name": "Bloom No. 5",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/bloom-no-5-spring-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon peel"
+}

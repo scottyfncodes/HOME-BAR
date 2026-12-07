@@ -1,0 +1,27 @@
+{
+  "id": "deauville",
+  "description": "Brandy and calvados in equal shares with Cointreau and lemon: a Sidecar with an orchard running through it. Tart, bright and quick to put together.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the brandy, calvados, Cointreau and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "bright",
+    "fruity",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e6c27a",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

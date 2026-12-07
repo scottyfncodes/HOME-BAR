@@ -1,0 +1,32 @@
+{
+  "id": "snowball",
+  "description": "Advocaat shaken with a squeeze of lime and lengthened with fizzy lemonade: custardy, sweet and surprisingly light. A drink for Christmas parties.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the advocaat and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass.",
+    "Top with the lemonade and stir once, gently."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "creamy",
+    "sweet",
+    "bright"
+  ],
+  "era": "classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#f3e2a0",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  }
+}

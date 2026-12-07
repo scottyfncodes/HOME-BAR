@@ -1,0 +1,32 @@
+{
+  "id": "palmetto-no-2",
+  "name": "Palmetto No. 2",
+  "source": {
+    "name": "Haus Alpenz",
+    "url": "https://alpenz.com/recipe-yubeBzov2U.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "aged-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with an orange peel."
+}

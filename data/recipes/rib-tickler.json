@@ -1,0 +1,36 @@
+{
+  "id": "rib-tickler",
+  "name": "Rib Tickler",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/st-germain-white-negroni-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with a grapefruit wedge"
+}

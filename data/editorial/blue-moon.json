@@ -1,0 +1,30 @@
+{
+  "id": "blue-moon",
+  "description": "A two-to-one gin and dry vermouth Martini, tinted with a dash of violet liqueur and finished with a little claret on top. Dry and faintly floral, with a dark rim of wine.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, orange bitters and crème de violette with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Pour a little red wine slowly over the back of a spoon so it floats on top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "dry",
+    "floral",
+    "herbal"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#d9d3e0",
+    "body": "clear",
+    "accent": "#6e1f2a",
+    "accentAt": "top",
+    "garnish": "none"
+  }
+}

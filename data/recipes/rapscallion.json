@@ -1,0 +1,27 @@
+{
+  "id": "rapscallion",
+  "name": "Rapscallion",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/rapscallion/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pedro-ximenez",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pastis",
+      "amount": 0.5,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "lemon peel"
+}

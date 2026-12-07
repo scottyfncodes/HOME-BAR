@@ -1,0 +1,30 @@
+{
+  "id": "tequila-matador",
+  "description": "Three ingredients: tequila, lime and plenty of pineapple juice, which does the sweetening on its own. Tart, tropical and light, an easy one to make for a crowd.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the tequila, lime juice and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "tropical",
+    "bright",
+    "fruity"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#f0d98a",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "amoxicillin",
+  "name": "Amoxicillin",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/amoxicillin/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lemon wheel"
+}

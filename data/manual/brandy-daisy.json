@@ -1,0 +1,30 @@
+{
+  "id": "brandy-daisy",
+  "name": "Brandy Daisy",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brandy_daisy"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "splash"
+    }
+  ]
+}

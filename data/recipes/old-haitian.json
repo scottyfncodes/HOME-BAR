@@ -1,0 +1,44 @@
+{
+  "id": "old-haitian",
+  "name": "Old Haitian",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/old-haitian/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 1,
+      "unit": "barspoon",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Champagne"
+    }
+  ],
+  "garnishText": "mint"
+}

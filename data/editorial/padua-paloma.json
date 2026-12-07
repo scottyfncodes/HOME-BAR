@@ -1,0 +1,25 @@
+{
+  "id": "padua-paloma",
+  "description": "Tequila and fresh grapefruit juice with Aperol for an orange, gently bitter edge and a splash of soda to lift it. Long and tart, a Paloma that leans toward the spritz.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila, Aperol, lime juice and grapefruit juice and stir briefly.",
+    "Top with the soda water.",
+    "Garnish with a grapefruit wheel and a pinch of black salt."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bright", "bitter"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Grapefruit wheel", "ingredient": "grapefruit" },
+    { "text": "A pinch of black salt", "ingredient": "salt" }
+  ],
+  "look": { "color": "#f08e5e", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "grapefruit" },
+  "riffOn": "paloma"
+}

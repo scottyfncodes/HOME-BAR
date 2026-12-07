@@ -1,0 +1,20 @@
+{
+  "id": "field-trip",
+  "description": "Six equal parts: reposado and mezcal, blanc vermouth, Suze, lime and agave. Earthy gentian bitterness meets light smoke and sharp lime, in a drink that is easy to measure and hard to pin down.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the tequila reposado, mezcal, blanc vermouth, Suze, lime juice and agave syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wedge dipped in salt, or a plain lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bitter", "bright", "smoky"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Salted lime wedge", "ingredient": "lime"}],
+  "look": {"color": "#e3d896", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lime"}
+}

@@ -1,0 +1,21 @@
+{
+  "id": "parisian-dispatch",
+  "description": "Blanc vermouth, a half ounce of absinthe and orgeat, stretched long with soda. Light, anise-scented and gently sweet, it is the kind of low-strength drink you can sip through an afternoon.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the blanc vermouth, absinthe and orgeat and stir until cold.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with fresh mint."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["herbal", "nutty", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Fresh mint", "ingredient": "mint" }],
+  "look": { "color": "#ece6c8", "body": "cloudy", "garnish": "mint" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "oaxaca-negroni",
+  "description": "Mezcal with sweet vermouth, Cynar and Aperol, and a dash of chocolate bitters. Smoky and earthy rather than sharply bitter, with grapefruit oil to brighten it.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Stir the mezcal, sweet vermouth, Cynar, Aperol and chocolate bitters with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the glass.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["smoky", "bitter", "herbal"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Grapefruit twist", "ingredient": "grapefruit" }],
+  "look": { "color": "#7a2e1c", "body": "translucent", "garnish": "citrus-twist", "citrus": "grapefruit" },
+  "riffOn": "negroni"
+}

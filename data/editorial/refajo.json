@@ -1,0 +1,37 @@
+{
+  "id": "refajo",
+  "description": "Cold lager and cola in equal measure, poured to share. Sweet, fizzy and low in strength, it belongs at a long lunch or a barbecue where people want something easy.",
+  "steps": [
+    "Chill the beer, the cola and a pint glass.",
+    "Pour the beer into the glass, tilting it to keep the head down.",
+    "Top with the cola and give it a single gentle stir.",
+    "Add an orange slice if you like."
+  ],
+  "glass": "pint",
+  "ice": "none",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "sweet",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Orange slice, if you like",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#7a4a1e",
+    "body": "translucent",
+    "head": true,
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "silver-fizz",
+  "name": "Silver Fizz",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fizz_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "splash"
+    }
+  ],
+  "garnishText": "Lemon slice",
+  "corrections": [
+    "Wikipedia describes the silver fizz as a gin fizz with egg white added; the gin, lemon, syrup and soda are its gin fizz specification."
+  ]
+}

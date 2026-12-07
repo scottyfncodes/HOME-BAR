@@ -1,0 +1,47 @@
+{
+  "id": "monks-respite",
+  "name": "Monk’s Respite",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/monks-respite-from-smugglers-cove/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "coconut-water",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Orchid and mint sprig"
+}

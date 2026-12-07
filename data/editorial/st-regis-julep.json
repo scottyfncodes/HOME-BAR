@@ -1,0 +1,35 @@
+{
+  "id": "st-regis-julep",
+  "description": "Rye does the work of a julep here, with a measure of funky Jamaican rum behind it and a little grenadine for color. Spicier and fruitier than the bourbon original, and just as cold.",
+  "steps": [
+    "Put the mint leaves and demerara syrup in a julep cup and press gently with a muddler to bruise the leaves.",
+    "Add the rye, Jamaican rum and grenadine.",
+    "Fill the cup with crushed ice and stir until the outside frosts.",
+    "Top with more crushed ice and garnish with a big bouquet of mint."
+  ],
+  "glass": "julep",
+  "ice": "crushed",
+  "method": "built",
+  "family": "julep",
+  "flavors": [
+    "minty",
+    "boozy",
+    "spiced",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Mint bouquet",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#b8582e",
+    "body": "translucent",
+    "garnish": "mint"
+  },
+  "riffOn": "mint-julep"
+}

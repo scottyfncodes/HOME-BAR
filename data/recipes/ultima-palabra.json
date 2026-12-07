@@ -1,0 +1,37 @@
+{
+  "id": "ultima-palabra",
+  "name": "Ultima Palabra",
+  "source": {
+    "name": "Difford's Guide",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/3663/ultima-palabra"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Thyme sprig"
+}

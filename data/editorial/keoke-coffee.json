@@ -1,0 +1,38 @@
+{
+  "id": "keoke-coffee",
+  "description": "Hot coffee with brandy and dark crème de cacao, a touch of syrup and cold cream floated on top. Chocolate and coffee by the fire, finished with cinnamon.",
+  "steps": [
+    "Warm a heatproof mug with hot water, then empty it.",
+    "Pour in the hot coffee, crème de cacao, brandy and simple syrup and stir.",
+    "Pour the cream slowly over the back of a spoon so that it floats on the coffee. Do not stir.",
+    "Dust with a little ground cinnamon."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": [
+    "coffee",
+    "creamy",
+    "rich"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner",
+    "winter-warmer"
+  ],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Ground cinnamon",
+      "ingredient": "cinnamon"
+    }
+  ],
+  "look": {
+    "color": "#3a2418",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  }
+}

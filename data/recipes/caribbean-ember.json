@@ -1,0 +1,46 @@
+{
+  "id": "caribbean-ember",
+  "name": "Caribbean Ember",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/caribbean-ember-from-zasu-new-orleans/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 5,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Mint bouquet"
+}

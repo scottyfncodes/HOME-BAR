@@ -1,0 +1,47 @@
+{
+  "id": "the-modern",
+  "description": "Scotch and sloe gin in equal measure, with a little lemon and sugar and a trace of absinthe. Plummy and tart over a malty base, an odd pairing that works.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sugar into the lemon juice in a shaker until it dissolves.",
+    "Add the Scotch, sloe gin, absinthe and orange bitters.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist, a lime twist and a cocktail cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "boozy",
+    "herbal"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    },
+    {
+      "text": "Lime twist",
+      "ingredient": "lime"
+    },
+    {
+      "text": "Cocktail cherry",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#9c3440",
+    "body": "cloudy",
+    "garnish": "cherry"
+  },
+  "history": {
+    "text": "Craddock's Savoy Cocktail Book of 1930 lists two Modern Cocktails, both resting on Scotch with a dash of absinthe. The second is the ancestor of this one: one part Scotch to two of sloe gin, with a dash of grenadine in place of lemon and sugar.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

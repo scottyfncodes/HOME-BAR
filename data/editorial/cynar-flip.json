@@ -1,0 +1,38 @@
+{
+  "id": "cynar-flip",
+  "description": "Bitter artichoke amaro shaken with a whole egg and a touch of syrup until silky. Rich and custardy, with Cynar's bittersweet herbs running all the way through; a dessert you drink.",
+  "steps": [
+    "Chill a coupe.",
+    "Crack the egg into a shaker and add the Cynar and simple syrup.",
+    "Shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Dash a few drops of Angostura bitters on the foam."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "flip",
+  "flavors": [
+    "rich",
+    "bitter",
+    "creamy"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Angostura bitters dashed on the foam",
+      "ingredient": "angostura-bitters"
+    }
+  ],
+  "look": {
+    "color": "#7a5636",
+    "body": "opaque",
+    "head": true,
+    "garnish": "bitters"
+  }
+}

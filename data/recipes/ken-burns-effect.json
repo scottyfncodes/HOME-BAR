@@ -1,0 +1,32 @@
+{
+  "id": "ken-burns-effect",
+  "name": "Ken Burns Effect",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/ken-burns-effect/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist"
+}

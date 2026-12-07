@@ -1,0 +1,36 @@
+{
+  "id": "getaway-car",
+  "description": "Dark rum and pineapple with the slow chile heat and cocoa note of Ancho Reyes. Fruity at first sip, warm at the back of the throat, and easy to like.",
+  "steps": [
+    "Shake the dark rum, pineapple juice, Ancho Reyes, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a lime wheel and a light pinch of ancho chile powder."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "tropical",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lime wheel",
+      "ingredient": "lime"
+    },
+    {
+      "text": "Pinch of ancho chile powder"
+    }
+  ],
+  "look": {
+    "color": "#d6923c",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lime"
+  }
+}

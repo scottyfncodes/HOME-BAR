@@ -1,0 +1,36 @@
+{
+  "id": "rabbit-szn",
+  "name": "Rabbit Szn",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/rabbit-szn/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "spring of mint"
+}

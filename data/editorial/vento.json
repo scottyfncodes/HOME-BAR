@@ -1,0 +1,28 @@
+{
+  "id": "vento",
+  "description": "Grappa made gentle: lemon and honey take the edge off, and chamomile cordial adds a soft, hay-like floral note. Bright and clean, a good introduction to grappa.",
+  "steps": [
+    "Chill a rocks glass and fill it with ice.",
+    "Put the grappa, lemon juice, honey syrup and chamomile cordial in a shaker, with the egg white if you like.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass over the ice.",
+    "Garnish with a twist of lemon zest and a couple of white grapes."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "floral", "sweet"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Lemon zest", "ingredient": "lemon" },
+    { "text": "White grapes", "ingredient": "grapes" }
+  ],
+  "look": { "color": "#e8dfae", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Created by the Italian bartenders Samuele Ambrosi and Leonardo Veronesi, it joined the IBA's New Era list in 2020 as the first grappa drink there. The name comes from the first letters of Veneto and Trentino, two grappa regions that also supply its ingredients.",
+    "source": "https://en.wikipedia.org/wiki/Ve.n.to"
+  }
+}

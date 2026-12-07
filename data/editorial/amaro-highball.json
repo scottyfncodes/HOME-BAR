@@ -1,0 +1,42 @@
+{
+  "id": "amaro-highball",
+  "description": "Amaro Montenegro leads, with a little mezcal smoke and Cynar underneath, lemon and agave to balance and soda to lengthen. Bitter, bright and long enough for a slow aperitivo.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the Amaro Montenegro, mezcal, Cynar, lemon juice and agave syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the glass and add the soda water.",
+    "Garnish with an olive and a lemon wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "smoky",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Green olive",
+      "ingredient": "olive"
+    },
+    {
+      "text": "Lemon wheel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#c47a3e",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  }
+}

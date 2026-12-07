@@ -1,0 +1,37 @@
+{
+  "id": "angie",
+  "description": "Gin sour made tropical with passion fruit syrup and floral with elderflower liqueur. Tart and fragrant, with lemon keeping the sweetness in check.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, passion fruit syrup, lemon juice and elderflower liqueur hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Dust a little matcha powder over half the surface and garnish with a lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "tropical",
+    "floral",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Dusting of matcha powder"
+    },
+    {
+      "text": "Lime wheel",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#f0c35a",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lime"
+  }
+}

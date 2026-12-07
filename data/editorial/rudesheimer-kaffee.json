@@ -1,0 +1,27 @@
+{
+  "id": "rudesheimer-kaffee",
+  "description": "German brandy coffee: the brandy is flamed with sugar cubes until it turns to a warm syrup, then lengthened with strong coffee under a thick cap of vanilla cream.",
+  "steps": [
+    "Warm a heatproof mug with hot water, then empty it.",
+    "Put the sugar cubes in the mug and pour the brandy over them.",
+    "Carefully light the brandy with a long match, keeping hair and sleeves clear, and stir for about a minute until the sugar dissolves.",
+    "Pour in the hot coffee, which puts out any flame that is left, and stir.",
+    "Whip the cream until thick with a little vanilla sugar, then spoon it over the top.",
+    "Sprinkle with dark chocolate shavings."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": ["coffee", "creamy", "rich", "sweet"],
+  "era": "classic",
+  "occasions": ["after-dinner", "winter-warmer"],
+  "difficulty": 3,
+  "minutes": 6,
+  "garnish": [{ "text": "Dark chocolate shavings" }],
+  "look": { "color": "#3a2418", "body": "opaque", "head": true, "garnish": "none" },
+  "history": {
+    "text": "Named for Rüdesheim am Rhein in Germany, where the television chef Hans Karl Adam is credited with inventing it in 1957. Rüdesheim serves it in a cup made for the purpose, traditionally with the town's Asbach Uralt brandy, and it became a regular in German coffee houses.",
+    "source": "https://en.wikipedia.org/wiki/R%C3%BCdesheimer_Kaffee"
+  }
+}

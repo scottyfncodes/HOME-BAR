@@ -1,0 +1,38 @@
+{
+  "id": "archangel",
+  "description": "Gin and Aperol stirred over a little muddled cucumber. Crisp and green, with a gentle orange bitterness, it tastes like a lighter, cooler Negroni.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the cucumber slices in the bottom of a mixing glass.",
+    "Add the gin and Aperol and stir with ice for 20 to 30 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "refreshing",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#ee7a4a",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

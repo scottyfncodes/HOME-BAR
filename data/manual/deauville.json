@@ -1,0 +1,33 @@
+{
+  "id": "deauville",
+  "name": "Deauville",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Calvados"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

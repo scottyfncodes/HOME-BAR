@@ -1,0 +1,26 @@
+{
+  "id": "the-end-of-the-road",
+  "name": "The End of the Road",
+  "source": {
+    "name": "galumbi.com",
+    "url": "https://www.galumbi.com/blog/2023/10/27/the-end-of-the-road/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "islay-scotch",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

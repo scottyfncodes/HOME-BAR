@@ -1,0 +1,37 @@
+{
+  "id": "island-time",
+  "description": "Dark rum, sweet vermouth and Campari in the shape of a Negroni, with crème de banane slipped in. Bitter first, then ripe banana and molasses.",
+  "steps": [
+    "Stir the dark rum, sweet vermouth, Campari and crème de banane with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with a lime twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "fruity",
+    "rich"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lime twist",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#7a2a1a",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lime"
+  },
+  "riffOn": "negroni"
+}

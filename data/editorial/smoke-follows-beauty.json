@@ -1,0 +1,29 @@
+{
+  "id": "smoke-follows-beauty",
+  "description": "A mezcal margarita cooled by cucumber and lifted with cilantro, with one slice of chili for a slow warmth at the back. Green, smoky and bright, and best with food that has some heat of its own.",
+  "steps": [
+    "Muddle the cucumber slices, cilantro sprigs and chili slice in the bottom of a shaker.",
+    "Add the mezcal, Cointreau, lime juice and agave syrup.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into a rocks glass filled with fresh ice and serve without a garnish."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "smoky",
+    "herbal",
+    "bright",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": {
+    "color": "#cdd99c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

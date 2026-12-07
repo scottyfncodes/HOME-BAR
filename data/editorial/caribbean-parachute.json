@@ -1,0 +1,28 @@
+{
+  "id": "caribbean-parachute",
+  "description": "A rum sour that lands softly in a tall glass of tonic. Amaro Montenegro brings rose and orange peel, the quinine a clean bitter edge; a long, easy drink for a hot day.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the white rum, lime juice, Amaro Montenegro and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Top with the tonic water and stir once, gently."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "refreshing",
+    "bitter",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#ead9b8",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

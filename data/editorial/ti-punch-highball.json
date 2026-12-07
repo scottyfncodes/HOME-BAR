@@ -1,0 +1,22 @@
+{
+  "id": "ti-punch-highball",
+  "description": "The Martinique sipper made tall: grassy rhum agricole, a squeezed coin of lime and a little demerara syrup, opened up with coconut water and tonic. Dry, faintly bitter and slow to finish.",
+  "steps": [
+    "Cut a coin of peel from the side of a lime, taking a little flesh with it.",
+    "Squeeze it over a highball glass and drop it in, then add the demerara syrup and rhum agricole and stir to blend.",
+    "Fill the glass with ice and pour in the coconut water.",
+    "Top with the tonic water and stir once, gently."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["herbal", "refreshing", "bitter"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#ece8d8", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" },
+  "riffOn": "ti-punch"
+}

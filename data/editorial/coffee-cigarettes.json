@@ -1,0 +1,30 @@
+{
+  "id": "coffee-cigarettes",
+  "description": "Peaty Islay Scotch with coffee liqueur, a spoon of sweet vermouth and chocolate bitters. The name is the flavor: smoke, roast and a little sweetness, best late at night.",
+  "steps": [
+    "Put a large ice cube in a rocks glass.",
+    "Stir the Islay Scotch, coffee liqueur, sweet vermouth and chocolate bitters with ice for 20 to 30 seconds.",
+    "Strain into the glass over the large cube and serve without a garnish."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "smoky",
+    "coffee",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#4f2614",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

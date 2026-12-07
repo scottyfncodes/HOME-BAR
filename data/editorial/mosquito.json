@@ -1,0 +1,20 @@
+{
+  "id": "mosquito",
+  "description": "Equal parts mezcal, Campari, lemon and ginger syrup. Smoke, bitterness and heat in one short pour, with enough sugar from the ginger to hold it all together.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the mezcal, lemon juice, ginger syrup and Campari hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Garnish with a piece of candied ginger."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "bitter", "spiced"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Candied ginger" }],
+  "look": { "color": "#c9502e", "body": "cloudy", "garnish": "none" }
+}

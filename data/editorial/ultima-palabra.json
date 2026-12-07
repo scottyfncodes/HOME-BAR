@@ -1,0 +1,21 @@
+{
+  "id": "ultima-palabra",
+  "description": "A Last Word made with mezcal, with pineapple juice joining the lime. Green Chartreuse and maraschino still lead, but smoke and tropical fruit round off their sharp edges.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the mezcal, green Chartreuse, maraschino liqueur, pineapple juice and lime juice hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a sprig of thyme."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["herbal", "smoky", "tropical"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{"text": "Thyme sprig"}],
+  "look": {"color": "#cbd38c", "body": "cloudy", "garnish": "herb"},
+  "riffOn": "last-word"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "lodge-negroni",
+  "description": "Scotch in place of gin, with coffee liqueur sharing the sweet side with vermouth. Bitter, roasted and warming; a Negroni for a cold night by the fire.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Stir the Scotch, Campari, sweet vermouth and coffee liqueur with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the glass.",
+    "Hold a strip of orange peel over the drink and squeeze it through a lit match to flame the oils, or simply express it. Drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "coffee", "rich"],
+  "era": "contemporary",
+  "occasions": ["after-dinner", "winter-warmer"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Flamed orange peel", "ingredient": "orange" }],
+  "look": { "color": "#5a1f15", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "negroni"
+}

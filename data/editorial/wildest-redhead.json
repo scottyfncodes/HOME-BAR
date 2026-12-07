@@ -1,0 +1,26 @@
+{
+  "id": "wildest-redhead",
+  "description": "A Scotch sour with honey, lemon and a little allspice dram, finished with cherry liqueur. Malty, spiced and lightly fruity; a sour for colder months.",
+  "steps": [
+    "Shake the Scotch, lemon juice, honey syrup, allspice dram and cherry liqueur hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with fresh ice and serve without a garnish."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "fruity",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#c4673a",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

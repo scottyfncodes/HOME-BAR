@@ -1,0 +1,38 @@
+{
+  "id": "calvados-tonic",
+  "description": "Apple brandy in place of gin under tonic: the quinine dries out the orchard fruit and leaves a crisp, faintly bitter long drink. Easy to make, and good before dinner in the autumn.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the Calvados, then top with the tonic water.",
+    "Stir once, gently, so the tonic keeps its bubbles.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "refreshing",
+    "fruity",
+    "dry"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#efe3c4",
+    "body": "clear",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  },
+  "riffOn": "gin-tonic"
+}

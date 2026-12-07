@@ -1,0 +1,32 @@
+{
+  "id": "yellow",
+  "name": "Yellow",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/yellow/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "2 lemon twists (discarded)"
+}

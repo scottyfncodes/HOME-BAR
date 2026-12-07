@@ -1,0 +1,42 @@
+{
+  "id": "white-negroni-sbagliato",
+  "description": "Suze and blanc vermouth lengthened with Prosecco: pale gold, floral, gently bitter and low in alcohol. A good spritz for an outdoor lunch.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the Suze and blanc vermouth and stir briefly to chill.",
+    "Top with the Prosecco and stir once, gently.",
+    "Garnish with a slice of cucumber and an orange twist."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "floral",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo",
+    "brunch"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Cucumber slice",
+      "ingredient": "cucumber"
+    },
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#efe2a4",
+    "body": "clear",
+    "garnish": "cucumber"
+  },
+  "riffOn": "negroni-sbagliato"
+}

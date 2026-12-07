@@ -1,0 +1,32 @@
+{
+  "id": "valkyrie",
+  "name": "Valkyrie",
+  "source": {
+    "name": "cocktailvirgin.blogspot.com",
+    "url": "https://cocktailvirgin.blogspot.com/2012/06/valkyrie.html?m=1"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Twist a grapefruit peel over the top and discard"
+}

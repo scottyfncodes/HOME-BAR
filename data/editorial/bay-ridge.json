@@ -1,0 +1,28 @@
+{
+  "id": "bay-ridge",
+  "description": "Rye with dry vermouth and Bénédictine, plus a spoon of brandy and two kinds of bitters. Dry, honeyed and herbal, one more Brooklyn neighborhood for the stirred-rye shelf.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, dry vermouth, Bénédictine, brandy, Angostura bitters and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "boozy",
+    "herbal",
+    "spiced"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#b87a34",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "riffOn": "brooklyn"
+}

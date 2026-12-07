@@ -1,0 +1,30 @@
+{
+  "id": "chocolate-martica",
+  "description": "Funky Jamaican rum and cognac share the base, sweet vermouth and maraschino sweeten it, and chocolate bitters tie it off. Round, dark and gently fruity, for after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Jamaican rum, cognac, sweet vermouth, maraschino and chocolate bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "rich",
+    "boozy",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#6a2a17",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

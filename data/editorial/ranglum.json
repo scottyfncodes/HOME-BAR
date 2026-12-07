@@ -1,0 +1,20 @@
+{
+  "id": "ranglum",
+  "description": "Dark rum with a splash of overproof, falernum and a little lime. Rich, spiced and only lightly sour, it tastes of clove, molasses and ginger: a sipping drink more than a refresher.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the dark rum, overproof rum, falernum and lime juice hard with ice for 10 to 12 seconds; start with the smaller measure of lime and add more to taste.",
+    "Strain into the glass over the fresh ice.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["spiced", "rich", "boozy"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#8a4e24", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" }
+}

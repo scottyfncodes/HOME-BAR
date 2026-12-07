@@ -1,0 +1,42 @@
+{
+  "id": "haymaker",
+  "description": "Rye, espresso and coffee liqueur rounded out with almond orgeat, then crowned with salted whipped cream. A nutty, after-dinner cousin of the Espresso Martini.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rye, espresso, coffee liqueur and orgeat hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with a spoonful of whipped cream, a pinch of sea salt and a dusting of instant coffee."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": [
+    "coffee",
+    "nutty",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Whipped cream"
+    },
+    {
+      "text": "Pinch of sea salt"
+    },
+    {
+      "text": "Dusting of instant coffee"
+    }
+  ],
+  "look": {
+    "color": "#3b2416",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "caffe-shakerato",
+  "description": "A double espresso shaken hard over ice until it turns cold and wears a fine, tight foam. Intense, barely sweet and served up like a cocktail: Italy's summer coffee.",
+  "steps": [
+    "Chill a martini glass.",
+    "Fill a shaker with ice cubes and add the simple syrup, if you like.",
+    "Pull the double espresso and pour it, still hot, straight over the ice.",
+    "Shake hard for 15 to 20 seconds, until the coffee is frothy.",
+    "Strain into the chilled glass, leaving the ice behind."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": [
+    "coffee",
+    "bitter",
+    "rich"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#4a2e1c",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Nobody knows who first made one. It is generally put down to Italian bartenders in the 1990s, who borrowed the hard shake of aperitivo culture for espresso; the word itself, English shake with an Italian ending, had appeared in print in 1966 for a shaken cocktail. It spread from northern cities to Rome and the south in the 2000s.",
+    "source": "https://en.wikipedia.org/wiki/Caff%C3%A8_shakerato"
+  }
+}

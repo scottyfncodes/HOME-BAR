@@ -1,0 +1,35 @@
+{
+  "id": "hoodwinked",
+  "description": "Plenty of mezcal tamed by pineapple, with Aperol adding orange and a gentle bitterness. Smoky, juicy and more refreshing than its strength suggests.",
+  "steps": [
+    "Shake the mezcal, Aperol, lemon juice, pineapple juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a pineapple slice, dusted with harissa spice if you like, and a couple of pineapple fronds."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "smoky",
+    "tropical",
+    "bitter"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Pineapple slice",
+      "ingredient": "pineapple"
+    },
+    {
+      "text": "Pineapple fronds"
+    }
+  ],
+  "look": {
+    "color": "#e8843c",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  }
+}

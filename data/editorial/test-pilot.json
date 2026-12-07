@@ -1,0 +1,23 @@
+{
+  "id": "test-pilot",
+  "description": "Two rums, lime and falernum, with orange liqueur for roundness and the faintest trace of anise from the Pernod. Strong and dry for a tiki drink, and better for it.",
+  "steps": [
+    "Measure the Jamaican rum, white rum, Cointreau, Pernod, lime juice, falernum and bitters into a shaker.",
+    "Add a scoop of crushed ice and shake hard for 10 to 12 seconds.",
+    "Pour everything, ice included, into a double rocks glass and top up with more crushed ice if needed."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "spiced", "boozy"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": { "color": "#c98a3c", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "A Donn Beach drink, and Jeff Berry dates this version to about 1941. Beach kept changing his recipes and rival bars made their own, some under the name Jet Pilot, so many versions survive. Trader Vic's 1972 guide swaps the lime for lemon and leaves out the Pernod and bitters.",
+    "source": "https://en.wikipedia.org/wiki/Test_pilot_(cocktail)"
+  }
+}

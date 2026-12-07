@@ -1,0 +1,27 @@
+{
+  "id": "camerons-kick",
+  "description": "Scotch and Irish whiskey side by side, cut with lemon and sweetened with orgeat so the almond smooths the edges of both. Nutty, bright and easy to like.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Scotch, Irish whiskey, lemon juice and orgeat hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "nutty",
+    "bright",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e0c48c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

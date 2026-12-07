@@ -1,0 +1,32 @@
+{
+  "id": "haymaker",
+  "name": "Haymaker",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/haymaker-espresso-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "espresso",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Whipped cream, sea salt, instant coffee powder"
+}

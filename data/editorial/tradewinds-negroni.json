@@ -1,0 +1,37 @@
+{
+  "id": "tradewinds-negroni",
+  "description": "The bitter here is Angostura, poured by the three-quarter ounce rather than dashed, with sweet vermouth and Cointreau. Deep, clove-spiced and sweet, it is meant as a sipper.",
+  "steps": [
+    "Stir the sweet vermouth, Cointreau and Angostura bitters with ice for 20 to 30 seconds. The full measure of Angostura is intended.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "spiced",
+    "bitter",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#561a12",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  },
+  "riffOn": "negroni"
+}

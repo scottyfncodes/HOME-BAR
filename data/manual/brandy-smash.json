@@ -1,0 +1,34 @@
+{
+  "id": "brandy-smash",
+  "name": "Brandy Smash",
+  "source": {
+    "name": "Harry MacElhone, Harry of Ciro's ABC of Mixing Cocktails (1923)",
+    "url": "https://archive.org/details/corrected-ocr-1923-macelhone-abc-of-mixing-cocktails"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "water",
+      "unit": "splash"
+    },
+    {
+      "ingredient": "mint",
+      "unit": "text",
+      "label": "A few sprigs"
+    }
+  ],
+  "garnishText": "Decorate with fruits in season.",
+  "corrections": [
+    "MacElhone gives '1 glass' of brandy; taken as 60 ml, the customary wineglass of 2 fl oz."
+  ]
+}

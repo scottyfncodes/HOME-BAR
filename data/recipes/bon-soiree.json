@@ -1,0 +1,37 @@
+{
+  "id": "bon-soiree",
+  "name": "Bon Soirée",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/bon-soiree-spicy-margarita/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "hot-sauce",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Tajín rim"
+}

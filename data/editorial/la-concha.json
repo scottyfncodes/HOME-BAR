@@ -1,0 +1,20 @@
+{
+  "id": "la-concha",
+  "description": "Pineapple and white rum lightened with coconut water, and a spoonful of fino sherry for a dry, salty edge. Tropical without the weight, and easy to drink on a warm evening.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the white rum, pineapple juice, coconut water, fino sherry, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Garnish with two pineapple leaves tucked in at the side."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "fruity", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Two pineapple leaves", "ingredient": "pineapple" }],
+  "look": { "color": "#f0dda2", "body": "cloudy", "garnish": "pineapple" }
+}

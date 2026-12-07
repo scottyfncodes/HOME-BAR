@@ -1,0 +1,46 @@
+{
+  "id": "beuser-angus-special",
+  "name": "Beuser & Angus Special",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/beuser-angus-special/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 52.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 2.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-flower-water",
+      "amount": 5,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a lime wedge.",
+  "corrections": [
+    "The dataset gives the egg white as \"1 part\"; entered as one egg white."
+  ]
+}

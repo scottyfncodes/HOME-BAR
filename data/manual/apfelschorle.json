@@ -1,0 +1,28 @@
+{
+  "id": "apfelschorle",
+  "name": "Apfelschorle",
+  "aka": [
+    "Apfelsaftschorle"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Apfelschorle"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "apple-juice",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 100,
+      "unit": "ml",
+      "as": "Sparkling mineral water"
+    }
+  ],
+  "corrections": [
+    "Wikipedia gives commercial Apfelschorle as 50 to 60 percent juice; taken here as equal parts, scaled to one glass."
+  ]
+}

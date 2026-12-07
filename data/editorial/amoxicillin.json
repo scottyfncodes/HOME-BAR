@@ -1,0 +1,34 @@
+{
+  "id": "amoxicillin",
+  "description": "A cousin of the Penicillin: Scotch, lemon and ginger syrup, with yellow Chartreuse standing in for the honey and smoke. Softer and more herbal, with a gentle ginger warmth.",
+  "steps": [
+    "Shake the Scotch, yellow Chartreuse, ginger syrup and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "herbal",
+    "spiced",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon wheel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#e0b552",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  },
+  "riffOn": "penicillin"
+}

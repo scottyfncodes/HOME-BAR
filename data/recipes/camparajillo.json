@@ -1,0 +1,42 @@
+{
+  "id": "camparajillo",
+  "name": "Camparajillo",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/camparajillo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "licor-43",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Single espresso bean"
+}

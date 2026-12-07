@@ -1,0 +1,30 @@
+{
+  "id": "xanthia",
+  "description": "Gin, cherry brandy and yellow Chartreuse in equal thirds. Dark cherry and soft honeyed herbs, with the gin keeping it from turning syrupy. A good nightcap.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, cherry liqueur and yellow Chartreuse with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "duo",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#9a2f2a",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "salmoncito",
+  "description": "A gin and tonic blushed pink with a little Campari and grapefruit. Dry, quinine-bitter and very easy to drink on a warm afternoon.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the gin, Campari and grapefruit juice.",
+    "Top with the tonic water and stir gently, once.",
+    "Express a grapefruit twist over the glass and discard it, then garnish with a grapefruit wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bitter", "dry"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Grapefruit wedge", "ingredient": "grapefruit" }],
+  "look": { "color": "#f2a596", "body": "clear", "garnish": "citrus-wedge", "citrus": "grapefruit" },
+  "riffOn": "gin-tonic"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pear-martini",
+  "name": "Pear Martini",
+  "source": {
+    "name": "Haus Alpenz",
+    "url": "https://alpenz.com/recipe-xIXbVwK4kA.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "pear-brandy",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a lemon peel."
+}

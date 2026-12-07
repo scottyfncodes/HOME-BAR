@@ -1,0 +1,27 @@
+{
+  "id": "enzo",
+  "name": "Enzo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/enzo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "fernet",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange peel or half-slice"
+}

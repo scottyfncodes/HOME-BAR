@@ -1,0 +1,22 @@
+{
+  "id": "pina-verde",
+  "description": "A Piña Colada with green Chartreuse as the spirit. Pineapple and coconut keep it creamy and tropical, while the Chartreuse adds a strong herbal backbone and plenty of punch.",
+  "steps": [
+    "Fill a highball glass with crushed ice.",
+    "Shake the green Chartreuse, pineapple juice, cream of coconut and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain over the crushed ice and top up with more ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "herbal", "creamy"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#dcdc9a", "body": "opaque", "garnish": "mint" },
+  "riffOn": "pina-colada"
+}

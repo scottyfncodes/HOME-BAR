@@ -1,0 +1,24 @@
+{
+  "id": "somaek",
+  "description": "Cold lager with a measure of soju dropped into it: a little stronger than beer, a little smoother than soju, and the default round at a Korean barbecue table.",
+  "steps": [
+    "Chill the soju, the beer and a tall glass.",
+    "Pour the soju into the glass.",
+    "Pour in the cold beer and give it a gentle stir. Drink it while it still has its head."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "dry"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": { "color": "#e8c35a", "body": "clear", "head": true, "garnish": "none" },
+  "history": {
+    "text": "The name joins the first syllables of soju and maekju, the Korean word for beer. The ratio is a matter of taste and argument; three parts soju to seven parts lager is the split most often suggested.",
+    "source": "https://en.wikipedia.org/wiki/Somaek"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bluebird-eggnog",
+  "description": "A single-serve eggnog of cream, a whole egg, white rum and a little apple brandy. Lighter on the spirit than most, it is rich and custardy with a hint of orchard fruit.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the cream, white rum, simple syrup, apple brandy and the whole egg without ice first (a dry shake) for about 15 seconds.",
+    "Add ice and shake again, hard, for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "flip",
+  "flavors": [
+    "creamy",
+    "rich",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner",
+    "party"
+  ],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": {
+    "color": "#f1e4c0",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  }
+}

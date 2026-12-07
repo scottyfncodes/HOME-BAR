@@ -1,0 +1,24 @@
+{
+  "id": "telekinesis",
+  "description": "Blanco tequila with Campari, sweet vermouth and yellow Chartreuse. Agave and honeyed herbs over a bitter base, softer and sweeter than a straight tequila Negroni.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the tequila, Campari, sweet vermouth and yellow Chartreuse with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist or a basil leaf."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["herbal", "bitter", "sweet"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Basil leaf", "ingredient": "basil" }
+  ],
+  "look": { "color": "#b5492a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

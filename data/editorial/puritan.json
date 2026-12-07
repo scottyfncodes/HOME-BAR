@@ -1,0 +1,21 @@
+{
+  "id": "puritan",
+  "description": "A dry gin martini with a bar spoon's worth of yellow Chartreuse, which brings honey, saffron and herbs. Crisp and pale, with just enough sweetness to round it off.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, yellow Chartreuse and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "herbal", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#efe9b8", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" }
+}

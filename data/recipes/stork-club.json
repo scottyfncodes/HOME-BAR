@@ -1,0 +1,37 @@
+{
+  "id": "stork-club",
+  "name": "Stork Club",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/stork-club"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Orange Twist"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "corpse-reviver-1",
+  "description": "Two brandies, grape and apple, rounded with sweet vermouth. Mellow, fruity and a good deal stronger than it tastes, it sits somewhere between a Manhattan and a nightcap.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the brandy, apple brandy and sweet vermouth with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "manhattan",
+  "flavors": [
+    "fruity",
+    "boozy",
+    "rich"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#8e3f1f",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Corpse revivers are a family of drinks named, tongue in cheek, as cures for a hangover; the phrase appears in Punch as early as 1861. This one became widely known through Harry Craddock's Savoy Cocktail Book of 1930, which advised taking it before 11 a.m. or whenever steam and energy are needed. Trader Vic later printed the same ingredients.",
+    "source": "https://en.wikipedia.org/wiki/Corpse_reviver"
+  }
+}

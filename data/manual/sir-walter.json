@@ -1,0 +1,37 @@
+{
+  "id": "sir-walter",
+  "name": "Sir Walter",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 1,
+      "unit": "tsp",
+      "as": "Curaçao"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ]
+}

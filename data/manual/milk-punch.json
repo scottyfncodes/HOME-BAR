@@ -1,0 +1,38 @@
+{
+  "id": "milk-punch",
+  "name": "Milk Punch",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "whiskey",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Whisky",
+      "subs": [
+        {
+          "use": "rum",
+          "note": "Craddock gives whisky or rum."
+        }
+      ]
+    },
+    {
+      "ingredient": "milk",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1.5,
+      "unit": "tsp",
+      "as": "Powdered sugar"
+    }
+  ],
+  "garnishText": "Grate a little nutmeg on top.",
+  "corrections": [
+    "This is Craddock's Milk Punch No. 2. His '1 glass' each of milk and whisky are taken as 60 ml, the customary wineglass of 2 fl oz; ½ tablespoon of sugar is entered as 1½ tsp."
+  ]
+}

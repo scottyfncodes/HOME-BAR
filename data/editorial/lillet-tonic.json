@@ -1,0 +1,48 @@
+{
+  "id": "lillet-tonic",
+  "description": "Lillet Blanc and tonic over ice, with cucumber, strawberry and mint: orange peel, honeyed wine and a dry quinine edge. A low, summery aperitif that takes a minute.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the Lillet Blanc, then top with the tonic water.",
+    "Stir once, gently.",
+    "Garnish with a slice of cucumber, a strawberry and a few mint leaves."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "fruity",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Cucumber slice",
+      "ingredient": "cucumber"
+    },
+    {
+      "text": "A strawberry",
+      "ingredient": "strawberry"
+    },
+    {
+      "text": "Mint leaves",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#f1dc8f",
+    "body": "clear",
+    "garnish": "cucumber"
+  },
+  "history": {
+    "text": "Lillet is a quinine-tinged aromatized wine from Podensac, near Bordeaux, where the Lillet brothers founded their firm in 1872. In France it is usually taken on ice with a slice of orange; in Germany, Austria and Switzerland it is more often lengthened with tonic as the Lillet Vive.",
+    "source": "https://en.wikipedia.org/wiki/Lillet"
+  }
+}

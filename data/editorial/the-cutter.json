@@ -1,0 +1,20 @@
+{
+  "id": "the-cutter",
+  "description": "Whiskey and lemon with Campari and Amaro Montenegro in place of most of the sugar. Bitter orange and herbs over a sour backbone; a good one before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the whiskey, Campari, Amaro Montenegro, lemon juice, simple syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bitter", "bright", "herbal"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {"color": "#c4452f", "body": "cloudy", "garnish": "none"}
+}

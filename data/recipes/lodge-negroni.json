@@ -1,0 +1,32 @@
+{
+  "id": "lodge-negroni",
+  "name": "Lodge Negroni",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/lodge-negroni/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Flamed orange peel"
+}

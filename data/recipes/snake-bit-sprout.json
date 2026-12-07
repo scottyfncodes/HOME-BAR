@@ -1,0 +1,37 @@
+{
+  "id": "snake-bit-sprout",
+  "name": "Snake Bit Sprout",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/snake-bit-sprout-chamomile-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-cider",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Dried chamomile flowers (optional)"
+}

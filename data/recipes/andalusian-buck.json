@@ -1,0 +1,37 @@
+{
+  "id": "andalusian-buck",
+  "name": "Andalusian Buck",
+  "source": {
+    "name": "Jeffrey Morgenthaler",
+    "url": "https://jeffreymorgenthaler.com/andalusian-buck/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lime wheel."
+}

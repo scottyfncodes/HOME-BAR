@@ -1,0 +1,22 @@
+{
+  "id": "beton",
+  "name": "Beton",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/beton/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tonic-water",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "becherovka",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lemon slice"
+}

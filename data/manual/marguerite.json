@@ -1,0 +1,28 @@
+{
+  "id": "marguerite",
+  "name": "Marguerite",
+  "source": {
+    "name": "Hugo R. Ensslin, Recipes for Mixed Drinks (1917)",
+    "url": "https://archive.org/details/corrected-ocr-1917-ensslin-recipes-for-mixed-drinks"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "1 piece Orange Peel"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "planters-punch",
+  "name": "Planter’s Punch",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/planters-punch/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cane sugar syrup"
+    }
+  ],
+  "garnishText": "Garnish with orange zest.",
+  "corrections": [
+    "Set to the IBA specification: 45 ml Jamaican rum, 15 ml lime and 30 ml cane sugar (the IBA's \"sugar cane juice\"). The dataset's Angostura bitters are not in it."
+  ]
+}

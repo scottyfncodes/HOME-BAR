@@ -1,0 +1,20 @@
+{
+  "id": "marseilles-rhum",
+  "description": "Four equal parts in the manner of the Last Word: grassy rhum agricole, green Chartreuse, Bénédictine and lime. Herbal and honeyed, with enough sour to keep it sharp.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rhum agricole, Bénédictine, green Chartreuse and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["herbal", "bright", "sweet"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#c8c27a", "body": "cloudy", "garnish": "none" },
+  "riffOn": "last-word"
+}

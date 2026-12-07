@@ -1,0 +1,41 @@
+{
+  "id": "the-brave",
+  "description": "Mezcal and tequila with Averna and a dash of curaçao, served without ice. Smoky, bittersweet and warming, a drink to nurse at the end of the night.",
+  "steps": [
+    "Stir the mezcal, tequila, Averna and orange curaçao with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass with no ice.",
+    "Flame a strip of orange peel over the glass: hold a lit match near the skin side and squeeze so the oils catch.",
+    "Finish with a dash of Angostura bitters on top."
+  ],
+  "glass": "rocks",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Flamed orange peel",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Angostura bitters on top",
+      "ingredient": "angostura-bitters"
+    }
+  ],
+  "look": {
+    "color": "#6b3318",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

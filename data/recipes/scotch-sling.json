@@ -1,0 +1,42 @@
+{
+  "id": "scotch-sling",
+  "name": "Scotch Sling",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/improved-scotch-sling/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "islay-scotch",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon peel"
+}

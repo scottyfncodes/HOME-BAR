@@ -1,0 +1,24 @@
+{
+  "id": "the-old-man-and-the-sea",
+  "description": "A long, salted take on the Hemingway Daiquiri: white rum, grapefruit and lime stretched with coconut water. Tart and thirst-quenching, with the salt making the fruit taste brighter.",
+  "steps": [
+    "Moisten half the rim of a highball glass with a grapefruit wedge, dip it in salt, then fill the glass with ice.",
+    "Shake the white rum, grapefruit juice, coconut water, lime juice and the pinch of salt hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Garnish with a grapefruit wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "refreshing", "savory"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Salt rim", "ingredient": "salt" },
+    { "text": "Grapefruit wedge", "ingredient": "grapefruit" }
+  ],
+  "look": { "color": "#efe3cf", "body": "cloudy", "garnish": "salt-rim" },
+  "riffOn": "hemingway-daiquiri"
+}

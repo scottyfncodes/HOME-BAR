@@ -1,0 +1,26 @@
+{
+  "id": "sin-cyn",
+  "name": "Sin Cyn",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/sin-cyn/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

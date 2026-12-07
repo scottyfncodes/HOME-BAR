@@ -1,0 +1,21 @@
+{
+  "id": "stones-throw",
+  "description": "Gin and Cynar in equal measure, shaken with orange curaçao, lemon and fresh mint. Bitter and green up front, then bright and citrusy; a sour for people who like amaro.",
+  "steps": [
+    "Chill a coupe.",
+    "Put the mint leaves in a shaker with the gin, Cynar, orange curaçao and lemon juice.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bitter", "minty", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#8c5a26", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lemon" }
+}

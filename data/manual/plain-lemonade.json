@@ -1,0 +1,38 @@
+{
+  "id": "plain-lemonade",
+  "name": "Plain Lemonade",
+  "source": {
+    "name": "Hugo R. Ensslin, Recipes for Mixed Drinks, 2nd ed. (1917)",
+    "url": "https://archive.org/details/corrected-ocr-1917-ensslin-recipes-for-mixed-drinks"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "lime",
+      "amount": 0.5,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 6,
+      "unit": "tsp",
+      "as": "Powdered sugar"
+    },
+    {
+      "ingredient": "water",
+      "unit": "top",
+      "as": "Still spring or filtered water"
+    }
+  ],
+  "garnishText": "Decorate with slices of orange, pineapple and some cherries; serve with straws.",
+  "corrections": [
+    "2 tablespoonfuls of powdered sugar written as 6 tsp."
+  ]
+}

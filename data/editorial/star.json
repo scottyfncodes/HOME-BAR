@@ -1,0 +1,38 @@
+{
+  "id": "star",
+  "description": "Apple brandy in a Manhattan's clothes: sweet vermouth, bitters and a barspoon of syrup. The fruit of the brandy shows through the spice, and it makes a good autumn evening drink.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the apple brandy, sweet vermouth, simple syrup and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "fruity",
+    "boozy",
+    "spiced"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#9a4a26",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "Craddock's Savoy Cocktail Book of 1930 prints two Star Cocktails. The second is nothing more than equal parts applejack or Calvados and Italian vermouth, shaken and strained; the first adds gin, both vermouths and a little grapefruit juice.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

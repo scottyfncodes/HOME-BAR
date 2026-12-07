@@ -1,0 +1,34 @@
+{
+  "id": "black-velvet",
+  "description": "Stout and Champagne in equal parts: dark, dry and creamy, with the wine lifting the roast of the beer. Good with oysters, or on a grey day that needs some ceremony.",
+  "steps": [
+    "Chill the stout, the Champagne and a flute.",
+    "Pour the Champagne into the flute until it is half full.",
+    "Pour the stout slowly over the back of an upturned spoon so it settles on top. Stir gently if you prefer it mixed."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "layered",
+  "family": "sparkling",
+  "flavors": [
+    "dry",
+    "rich",
+    "bitter"
+  ],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 2,
+  "garnish": [],
+  "look": {
+    "color": "#2a1a12",
+    "body": "opaque",
+    "head": true,
+    "accent": "#e8d9a0",
+    "accentAt": "bottom",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "It is said to have been first mixed in 1861 by a bartender at Brooks's Club in London, in mourning for Prince Albert, Queen Victoria's consort: the black was meant to recall mourners' armbands, on the principle that even the Champagne should be in mourning.",
+    "source": "https://en.wikipedia.org/wiki/Black_Velvet_(cocktail)"
+  }
+}

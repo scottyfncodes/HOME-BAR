@@ -1,0 +1,39 @@
+{
+  "id": "sloe-gin-fizz",
+  "name": "Sloe Gin Fizz",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fizz_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "sloe-gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole",
+      "optional": true
+    }
+  ],
+  "garnishText": "Grapefruit slice, maraschino cherry"
+}

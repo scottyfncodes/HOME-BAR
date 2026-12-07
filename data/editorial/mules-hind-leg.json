@@ -1,0 +1,30 @@
+{
+  "id": "mules-hind-leg",
+  "description": "Gin, applejack, Bénédictine, apricot brandy and maple syrup in equal fifths. Sweet and herbal, tasting of baked apple and honey, with more kick than the sugar lets on.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, Bénédictine, applejack, maple syrup and apricot brandy hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": [
+    "sweet",
+    "herbal",
+    "fruity"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#b8772e",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

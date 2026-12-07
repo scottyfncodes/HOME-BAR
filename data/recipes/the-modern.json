@@ -1,0 +1,45 @@
+{
+  "id": "the-modern",
+  "name": "The Modern",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/the-modern"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "lemon-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sloe-gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon twist, lime twist, and cocktail cherries",
+  "corrections": [
+    "The source's 4 g of sugar is given as 1 teaspoon."
+  ]
+}

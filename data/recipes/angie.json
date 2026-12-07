@@ -1,0 +1,32 @@
+{
+  "id": "angie",
+  "name": "Angie",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/angie-a-passion-fruit-gin-sour/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Matcha powder and dehydrated lime wheel"
+}

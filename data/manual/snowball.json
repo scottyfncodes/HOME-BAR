@@ -1,0 +1,30 @@
+{
+  "id": "snowball",
+  "name": "Snowball",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Snowball_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "advocaat",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "unit": "text",
+      "label": "A squeeze of fresh lime"
+    },
+    {
+      "ingredient": "lemon-lime-soda",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Carbonated lemonade"
+    }
+  ],
+  "corrections": [
+    "The article gives advocaat and lemonade in approximately equal parts, taken as 60 ml each."
+  ]
+}

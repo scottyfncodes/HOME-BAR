@@ -1,0 +1,21 @@
+{
+  "id": "old-salt",
+  "description": "Tequila and plenty of grapefruit juice, rounded with a little lime and sugar and seasoned with saline. Long, tart and savory at the edges, for a hot afternoon.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the tequila, simple syrup, lime juice, saline solution and grapefruit juice.",
+    "Stir until cold.",
+    "Garnish with a large grapefruit wedge sprinkled with salt, set on top."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bright", "savory"],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Salted grapefruit wedge", "ingredient": "grapefruit" }],
+  "look": { "color": "#f2b49a", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "grapefruit" },
+  "riffOn": "paloma"
+}

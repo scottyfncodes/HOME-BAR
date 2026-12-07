@@ -1,0 +1,34 @@
+{
+  "id": "negus",
+  "description": "Port lengthened with hot water and a little sugar: warming, fruity and mild, for a cold night when a toddy would be too much.",
+  "steps": [
+    "Warm a small heatproof glass or mug with hot water, then empty it.",
+    "Put the sugar in the glass and pour in the port.",
+    "Add hot water until the glass is about one-third full, stirring until the sugar dissolves."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": [
+    "fruity",
+    "sweet",
+    "rich"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "winter-warmer"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#7a2a30",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "According to Edmond Malone, the drink was invented early in the 18th century by Colonel Francis Negus, a British courtier who died in 1732. It turns up throughout English fiction: Jane Austen serves it at a ball in Mansfield Park, Jane Eyre drinks it on arriving at Thornfield Hall, and Dickens mentions it in several novels.",
+    "source": "https://en.wikipedia.org/wiki/Negus_(drink)"
+  }
+}

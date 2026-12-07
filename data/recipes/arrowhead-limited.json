@@ -1,0 +1,33 @@
+{
+  "id": "arrowhead-limited",
+  "name": "Arrowhead Limited",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/arrowhead-limited/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "beer",
+      "amount": 90,
+      "max": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "grapefruit slices"
+}

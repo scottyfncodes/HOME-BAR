@@ -1,0 +1,30 @@
+{
+  "id": "shandy",
+  "name": "Shandy",
+  "aka": [
+    "Radler",
+    "Panaché"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shandy"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "beer",
+      "amount": 280,
+      "unit": "ml",
+      "as": "Lager or bitter"
+    },
+    {
+      "ingredient": "lemon-lime-soda",
+      "amount": 280,
+      "unit": "ml",
+      "as": "Lemonade (carbonated)"
+    }
+  ],
+  "corrections": [
+    "The article's equal parts beer and lemonade, scaled to one pint glass."
+  ]
+}

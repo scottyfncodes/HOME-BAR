@@ -1,0 +1,19 @@
+{
+  "id": "snake-eyes",
+  "description": "Mezcal lengthened with coconut water, a little lime and sugar, and a single spoon of banana liqueur. Light, salty-rimmed and smoky, it drinks like a cool afternoon on the beach.",
+  "steps": [
+    "Wet half the outside rim of a rocks glass with a little of the lime juice and dip it in salt.",
+    "Shake the mezcal, coconut water, lime juice, simple syrup and crème de banane hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over fresh ice."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "tropical", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{"text": "Salt rim"}],
+  "look": {"color": "#e7e3cf", "body": "cloudy", "garnish": "salt-rim"}
+}

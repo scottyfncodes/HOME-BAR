@@ -1,0 +1,38 @@
+{
+  "id": "insanely-good-gin-tonic",
+  "description": "A Gin and Tonic with more going on: a measure of Suze for earthy gentian bitterness, a squeeze of lime and a dash of Angostura. Still crisp, just deeper.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the gin, Suze, lime juice and Angostura bitters.",
+    "Top with the tonic water and stir gently once.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "bitter",
+    "refreshing",
+    "herbal"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Lime wheel",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#efe3b4",
+    "body": "translucent",
+    "garnish": "citrus-wheel",
+    "citrus": "lime"
+  },
+  "riffOn": "gin-tonic"
+}

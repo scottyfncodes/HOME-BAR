@@ -1,0 +1,37 @@
+{
+  "id": "second-serve",
+  "name": "Second Serve",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/second-serve/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Fino sherry"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "half orange wheel"
+}

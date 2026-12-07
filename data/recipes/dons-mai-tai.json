@@ -1,0 +1,53 @@
+{
+  "id": "dons-mai-tai",
+  "name": "Don’s Mai Tai",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/dons-mai-tai/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "brandied cherry, lime wedge, fresh mint"
+}

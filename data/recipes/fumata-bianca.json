@@ -1,0 +1,31 @@
+{
+  "id": "fumata-bianca",
+  "name": "Fumata Bianca",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/fumata-bianca/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "grapefruit twist"
+}

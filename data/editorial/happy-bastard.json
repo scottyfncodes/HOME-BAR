@@ -1,0 +1,20 @@
+{
+  "id": "happy-bastard",
+  "description": "Gin and brandy share the base, with ginger syrup for heat, a touch of elderflower and lemon, all lengthened with tonic. Spicy and bright, with a dry, faintly bitter finish.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the gin, brandy, elderflower liqueur, ginger syrup and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice and top with the tonic water.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": ["spiced", "floral", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#ece2b8", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lemon" }
+}

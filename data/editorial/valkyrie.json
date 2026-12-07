@@ -1,0 +1,21 @@
+{
+  "id": "valkyrie",
+  "description": "A big measure of rye with two amari, Montenegro and Cynar, and a touch of elderflower. Spicy and bittersweet, with a faint floral note and grapefruit oil on the nose.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, Amaro Montenegro, Cynar and elderflower liqueur with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of grapefruit peel over the top to release its oils, then discard it."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "bitter", "floral"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#8a4722", "body": "translucent", "garnish": "none" }
+}

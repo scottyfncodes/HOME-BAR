@@ -1,0 +1,25 @@
+{
+  "id": "bushwacker",
+  "description": "Something like a chocolate piña colada: dark rum, coffee liqueur and dark crème de cacao blended with cream of coconut and milk. A frozen dessert you drink through a straw.",
+  "steps": [
+    "Put the dark rum, coffee liqueur, dark crème de cacao, cream of coconut and milk in a blender with about a cup of ice.",
+    "Blend until smooth.",
+    "Pour into a hurricane glass.",
+    "Garnish with a cherry, and a spoonful of whipped cream if you like."
+  ],
+  "glass": "hurricane",
+  "ice": "blended",
+  "method": "blended",
+  "family": "cream",
+  "flavors": ["creamy", "coffee", "sweet", "tropical"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner", "party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Maraschino cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#9a7456", "body": "opaque", "garnish": "cherry" },
+  "history": {
+    "text": "First made in the spring of 1975 at the Ship's Store and Sapphire Pub in Sapphire Village, St. Thomas, in the US Virgin Islands. The original is said to have used vodka with a splash of triple sec. A modified version reached Pensacola, Florida, in 1977, and Pensacola Beach has held a Bushwacker festival since 1986.",
+    "source": "https://en.wikipedia.org/wiki/Bushwacker_(cocktail)"
+  }
+}

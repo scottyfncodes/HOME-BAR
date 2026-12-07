@@ -1,0 +1,37 @@
+{
+  "id": "princeton",
+  "description": "Old Tom gin with port and orange bitters: a little sweet, a little jammy, and warmer than it looks. A good use for the last of the port on a cold evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Old Tom gin, port and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a strip of lemon peel over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "rich",
+    "fruity",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon peel, squeezed over the top",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#7d2531",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

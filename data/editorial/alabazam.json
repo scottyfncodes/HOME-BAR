@@ -1,0 +1,27 @@
+{
+  "id": "alabazam",
+  "description": "Cognac, orange liqueur and lemon with a startling quarter ounce of Angostura. The bitters are not an accent here but a main ingredient, so it drinks spiced, dry and warming.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the cognac, orange liqueur, lemon juice, simple syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "spiced",
+    "bitter",
+    "bright"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#a8502c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "millionaire",
+  "name": "Millionaire",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Jamaica rum"
+    },
+    {
+      "ingredient": "sloe-gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Apricot brandy"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ]
+}

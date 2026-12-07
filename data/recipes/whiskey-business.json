@@ -1,0 +1,37 @@
+{
+  "id": "whiskey-business",
+  "name": "Whiskey Business",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/whiskey-business/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ancho-reyes",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cinnamon-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon wheel dusted in ancho chile powder"
+}

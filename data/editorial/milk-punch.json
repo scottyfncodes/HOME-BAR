@@ -1,0 +1,40 @@
+{
+  "id": "milk-punch",
+  "description": "Whiskey and cold milk shaken with a little sugar and dusted with nutmeg. Creamy, mellow and stronger than it looks; traditional at Christmas in the American South.",
+  "steps": [
+    "Shake the whiskey, milk and sugar hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass.",
+    "Grate a little nutmeg on top."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": [
+    "creamy",
+    "boozy",
+    "spiced"
+  ],
+  "era": "classic",
+  "occasions": [
+    "brunch",
+    "winter-warmer"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Grated nutmeg",
+      "ingredient": "nutmeg"
+    }
+  ],
+  "look": {
+    "color": "#eee2c6",
+    "body": "opaque",
+    "garnish": "nutmeg"
+  },
+  "history": {
+    "text": "Milk punch was first recorded in William Sacheverell's 1688 account of the Scottish isle of Iona, and the earliest known recipe is in a 1711 cookbook. Early versions curdled the milk and strained it off, which made the punch keep well in bottles; in 1838 Queen Victoria granted a royal warrant to a maker of it.",
+    "source": "https://en.wikipedia.org/wiki/Milk_punch"
+  }
+}

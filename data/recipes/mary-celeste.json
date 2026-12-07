@@ -1,0 +1,32 @@
+{
+  "id": "mary-celeste",
+  "name": "Mary Celeste",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/mary-celeste-mezcal-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Dehydrated lemon wheel"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "the-quill",
+  "name": "The Quill",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/the-quill/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "Orange peel"
+}

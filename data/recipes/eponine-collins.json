@@ -1,0 +1,42 @@
+{
+  "id": "eponine-collins",
+  "name": "Eponine Collins",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/eponine-collins/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "cucumber slices, basil leaves"
+}

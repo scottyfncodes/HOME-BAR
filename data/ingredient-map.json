@@ -63,6 +63,28 @@
     "id": "triple-sec",
     "as": "Grand Marnier"
   },
-  "pelinkovac": null,
-  "peach-syrup": null
+  "pelinkovac": "pelinkovac",
+  "peach-syrup": null,
+  "fino": {
+    "id": "fino-sherry",
+    "as": "Fino sherry"
+  },
+  "manzanilla-sherry": {
+    "id": "fino-sherry",
+    "as": "Manzanilla sherry"
+  },
+  "gentian-liqueur": {
+    "id": "suze",
+    "as": "Gentian liqueur"
+  },
+  "blended-scotch-whisky": "scotch",
+  "cold-brew-coffee": {
+    "id": "coffee",
+    "as": "Cold brew coffee"
+  },
+  "ting": {
+    "id": "grapefruit-soda",
+    "as": "Ting"
+  },
+  "midori": "melon-liqueur"
 }

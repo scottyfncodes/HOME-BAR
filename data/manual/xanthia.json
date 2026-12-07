@@ -1,0 +1,28 @@
+{
+  "id": "xanthia",
+  "name": "Xanthia",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Dry gin"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cherry brandy"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

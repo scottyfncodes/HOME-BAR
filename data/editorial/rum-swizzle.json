@@ -1,0 +1,28 @@
+{
+  "id": "rum-swizzle",
+  "description": "Black and gold rum loosened with pineapple, orange and lemon, sweetened with falernum and given a dash of Angostura. Fruity and easy, and stronger than it tastes, which is the whole reputation.",
+  "steps": [
+    "Put the dark rum, gold rum, lemon juice, pineapple juice, orange juice, falernum and Angostura bitters in a shaker with a scoop of crushed ice.",
+    "Shake hard until a frothy head forms, about 15 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": ["fruity", "tropical", "spiced"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Orange slice", "ingredient": "orange" },
+    { "text": "Cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#d9893a", "body": "cloudy", "head": true, "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "Often called Bermuda's national drink, and every bartender on the island has a version. One of the older printed recipes is in the 1941 Old Mr. Boston bartender's guide. The swizzle stick, a product launched in 1933, is said to have taken its name from this drink.",
+    "source": "https://en.wikipedia.org/wiki/Rum_swizzle"
+  }
+}

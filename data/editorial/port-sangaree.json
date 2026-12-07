@@ -1,0 +1,36 @@
+{
+  "id": "port-sangaree",
+  "description": "Port shaken with a spoonful of sugar and poured over ice under a dusting of nutmeg. Rich, plummy and low in alcohol, it makes a gentle end to a meal.",
+  "steps": [
+    "Stir the sugar into the port in a shaker until it dissolves.",
+    "Fill a rocks glass two-thirds full of ice, tip the ice into the shaker and shake for about 10 seconds.",
+    "Pour everything, ice and all, back into the rocks glass.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": [
+    "fruity",
+    "rich",
+    "spiced"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Grated nutmeg",
+      "ingredient": "nutmeg"
+    }
+  ],
+  "look": {
+    "color": "#6e1b2b",
+    "body": "translucent",
+    "garnish": "nutmeg"
+  }
+}

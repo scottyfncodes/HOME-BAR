@@ -1,0 +1,31 @@
+{
+  "id": "marseilles-rhum",
+  "name": "Marseilles Rhum",
+  "source": {
+    "name": "Food & Wine",
+    "url": "https://www.foodandwine.com/marseilles-rhum-cocktail-recipe-11763040"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

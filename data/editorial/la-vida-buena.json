@@ -1,0 +1,36 @@
+{
+  "id": "la-vida-buena",
+  "description": "Mezcal, sweet vermouth and Aperol stirred together: a softer, more orange-scented relative of the Negroni, with smoke where the gin would be.",
+  "steps": [
+    "Stir the mezcal, sweet vermouth, Aperol and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Express an orange peel over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange peel",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#b0442a",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

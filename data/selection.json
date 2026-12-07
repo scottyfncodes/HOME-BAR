@@ -1838,6 +1838,496 @@
       "corrections": [
         "Donn's Mix written out as its parts: two of grapefruit juice to one of cinnamon syrup."
       ]
+    },
+    "212": {},
+    "after-all-imperial": {},
+    "alabazam": {},
+    "amaro-highball": {},
+    "amen-corner": {},
+    "amoxicillin": {},
+    "ancho-problem": {},
+    "andalusian-buck": {},
+    "angie": {},
+    "appetizer-a-litalienne": {},
+    "apricot-and-coffee-highball": {},
+    "archangel": {},
+    "arrowhead-limited": {},
+    "artichoke-hold": {},
+    "assunta": {},
+    "baby-turtle": {},
+    "backlash-tonic": {},
+    "backsliding-presbyterian": {},
+    "banana-daiquiri": {},
+    "bay-ridge": {},
+    "beton": {},
+    "betty-carter": {},
+    "beuser-angus-special": {
+      "lines": [
+        {
+          "ingredient": "green-chartreuse",
+          "amount": 52.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "maraschino",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 1,
+          "unit": "count",
+          "label": "whole"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 2.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-flower-water",
+          "amount": 5,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "The dataset gives the egg white as \"1 part\"; entered as one egg white."
+      ]
+    },
+    "blinker": {},
+    "bloom-no-5": {},
+    "bluebird-eggnog": {},
+    "bon-soiree": {},
+    "boothby": {},
+    "boozy-shakerato": {},
+    "bourbon-lift": {},
+    "bourbon-stone-sour": {},
+    "bywater": {},
+    "campbeltown": {},
+    "caribbean-ember": {},
+    "caribbean-parachute": {},
+    "ce-soir": {},
+    "chauncey": {},
+    "chocolate-martica": {},
+    "coffee-cigarettes": {},
+    "conference-cocktail": {},
+    "countermand": {},
+    "cynar-flip": {},
+    "daiquiri-4": {},
+    "day-o-fashioned": {},
+    "death-flip": {},
+    "debbie-dont": {},
+    "diki-diki": {},
+    "dons-mai-tai": {},
+    "dreamy-dorini-smoking-martini": {},
+    "drunk-uncle": {},
+    "eel-bars-marianito": {},
+    "electric-current-fizz": {},
+    "english-garden": {},
+    "fiore-di-francia": {},
+    "flannel-shirt": {},
+    "french-gimlet": {},
+    "french-pearl": {},
+    "fumata-bianca": {},
+    "getaway-car": {},
+    "gin-blossom": {},
+    "gin-daisy-new-school": {
+      "id": "gin-daisy",
+      "name": "Gin Daisy"
+    },
+    "gin-pahit": {},
+    "good-christian-pear": {},
+    "greta-garbo": {},
+    "halekulani": {},
+    "jagerita": {},
+    "keoke-coffee": {},
+    "kingston-club": {},
+    "la-vida-buena": {},
+    "limoncello-spritz": {},
+    "lone-ranger": {},
+    "metexa": {
+      "lines": [
+        {
+          "ingredient": "cocchi-americano",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "tequila-blanco",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "swedish-punsch",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "The grapefruit peel is the garnish, not a measured line."
+      ]
+    },
+    "navel-duties": {},
+    "norwegian-paralysis": {},
+    "obituary": {},
+    "pina-verde": {},
+    "planters-punch": {
+      "lines": [
+        {
+          "ingredient": "jamaican-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 30,
+          "unit": "ml",
+          "as": "Cane sugar syrup"
+        }
+      ],
+      "corrections": [
+        "Set to the IBA specification: 45 ml Jamaican rum, 15 ml lime and 30 ml cane sugar (the IBA's \"sugar cane juice\"). The dataset's Angostura bitters are not in it."
+      ]
+    },
+    "poets-dream": {},
+    "port-light": {
+      "source": {
+        "name": "Jeff Berry, Beachbum Berry's Grog Log (cited by Bar Assistant)",
+        "url": "https://github.com/bar-assistant/data"
+      }
+    },
+    "puritan": {},
+    "queens-park-hotel-super-cocktail": {},
+    "ranglum": {},
+    "rapscallion": {},
+    "refajo": {},
+    "rib-tickler": {},
+    "sakura-martini": {},
+    "sauvignon-blanc-punch": {},
+    "sawyer": {},
+    "star": {},
+    "stork-club": {},
+    "strawberry-daiquiri": {},
+    "tequila-matador": {},
+    "the-brave": {},
+    "the-modern": {
+      "lines": [
+        {
+          "ingredient": "lemon-juice",
+          "amount": 7.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 1,
+          "unit": "tsp"
+        },
+        {
+          "ingredient": "scotch",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sloe-gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "absinthe",
+          "amount": 1,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "orange-bitters",
+          "amount": 1,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "The source's 4 g of sugar is given as 1 teaspoon."
+      ]
+    },
+    "the-wardays": {},
+    "turf-club": {},
+    "white-negroni-sbagliato": {},
+    "wildest-redhead": {},
+    "wisconsin-old-fashioned": {},
+    "wray-and-ting": {},
+    "calvados-tonic": {},
+    "camparajillo": {},
+    "eponine-collins": {},
+    "guillotine": {},
+    "haymaker": {},
+    "hot-oaxacan-penicillin": {},
+    "love-murder": {},
+    "mary-celeste": {},
+    "montenegro-spritz": {},
+    "mosquito": {},
+    "parisian-dispatch": {},
+    "remember-the-alimony": {},
+    "second-serve": {},
+    "the-end-of-the-road": {},
+    "tradewinds-negroni": {},
+    "whiskey-business": {},
+    "heart-of-stone": {},
+    "hoodwinked": {},
+    "im-on-fire": {},
+    "insanely-good-gin-tonic": {},
+    "jungle-cruise": {},
+    "lust-for-life": {},
+    "more-supreme": {},
+    "pinky-gonzales": {},
+    "scorched-earth": {},
+    "smoke-follows-beauty": {
+      "lines": [
+        {
+          "ingredient": "mezcal",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 22.5,
+          "unit": "ml",
+          "as": "Cointreau"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "agave-syrup",
+          "amount": 7.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cucumber",
+          "amount": 3,
+          "unit": "count",
+          "label": "slices"
+        },
+        {
+          "ingredient": "cilantro",
+          "amount": 2,
+          "unit": "count",
+          "label": "sprigs"
+        },
+        {
+          "ingredient": "chilli",
+          "amount": 1,
+          "unit": "count",
+          "label": "slice"
+        }
+      ]
+    },
+    "spanish-monk": {},
+    "squeaky-wheel": {},
+    "teton-tanya": {},
+    "tigers-claw": {},
+    "yellow": {},
+    "st-regis-julep": {},
+    "the-turnbuckle": {},
+    "lena": {},
+    "island-time": {},
+    "ghost-coast": {},
+    "tobacco-road": {},
+    "enzo": {},
+    "j-tonys-kold-brew-americano": {},
+    "padua-paloma": {},
+    "salmoncito": {},
+    "maria-mole": {},
+    "the-quill": {},
+    "comte-de-sureau": {},
+    "e-tonico": {},
+    "strukani-pelin": {},
+    "sin-cyn": {},
+    "valkyrie": {},
+    "stones-throw": {},
+    "roman-holiday": {},
+    "betty-is-back": {},
+    "risorgimento-ditalia": {},
+    "endless-summer": {},
+    "lodge-negroni": {},
+    "telekinesis": {},
+    "oaxaca-negroni": {},
+    "mexican-razor-blade": {},
+    "old-salt": {},
+    "rabbit-szn": {},
+    "prado": {},
+    "puebla-york": {},
+    "field-trip": {},
+    "ultima-palabra": {},
+    "snake-eyes": {},
+    "barbacoa": {},
+    "kentucky-flyer": {},
+    "ken-burns-effect": {},
+    "the-mahatma": {},
+    "mr-brown": {},
+    "the-perfect-bqe": {},
+    "whiskey-smash": {},
+    "society-street": {},
+    "ol-poets-smoke": {},
+    "scotch-sling": {},
+    "rusty-ringo": {},
+    "the-cutter": {},
+    "hell-or-high-water": {},
+    "highland-diver": {},
+    "pineapple-daiquiri": {},
+    "old-haitian": {},
+    "spindrift": {
+      "source": {
+        "name": "Jeff Berry, Beachbum Berry (cited by Bar Assistant)",
+        "url": "https://github.com/bar-assistant/data"
+      }
+    },
+    "scorpion-bowl": {
+      "source": {
+        "name": "Trader Vic (cited by Bar Assistant)",
+        "url": "https://github.com/bar-assistant/data"
+      }
+    },
+    "the-old-man-and-the-sea": {},
+    "ti-punch-highball": {
+      "lines": [
+        {
+          "ingredient": "rhum-agricole",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "demerara-syrup",
+          "amount": 0.75,
+          "unit": "barspoon"
+        },
+        {
+          "ingredient": "coconut-water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "tonic-water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime",
+          "amount": 1,
+          "unit": "count",
+          "label": "coin of peel with a little flesh"
+        }
+      ],
+      "corrections": [
+        "The lime is a half-dollar-sized coin of peel with some flesh on it, entered as one piece."
+      ]
+    },
+    "la-concha": {},
+    "koffie-van-brunt": {},
+    "palmetto-no-2": {},
+    "marseilles-rhum": {},
+    "cable-car": {},
+    "thunderbird": {},
+    "green-eyes": {},
+    "mickey-finn": {},
+    "savoy-special-1": {},
+    "prince-charles-dont-surf": {},
+    "monks-respite": {},
+    "saisonniere": {},
+    "pear-martini": {},
+    "ric-pear-blanc": {},
+    "eggnog": {
+      "lines": [
+        {
+          "ingredient": "egg",
+          "amount": 1,
+          "unit": "count"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 9,
+          "unit": "tsp"
+        },
+        {
+          "ingredient": "bourbon",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cognac",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "dark-rum",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "milk",
+          "amount": 85,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cream",
+          "amount": 85,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "salt",
+          "amount": 1,
+          "unit": "pinch"
+        }
+      ],
+      "corrections": [
+        "Max Overstrom-Coleman's recipe is a twelve-egg batch; entered here at one twelfth so it scales like every other recipe. 450 g of sugar becomes 9 teaspoons (about 37 g), 1 litre each of milk and cream becomes 85 ml, and half a barspoon of salt becomes a pinch."
+      ]
+    },
+    "snake-bit-sprout": {},
+    "happy-bastard": {},
+    "reading-nook": {
+      "lines": [
+        {
+          "ingredient": "cherry-juice",
+          "amount": 45,
+          "unit": "ml",
+          "as": "Tart cherry juice"
+        },
+        {
+          "ingredient": "espresso",
+          "amount": 1,
+          "unit": "count",
+          "label": "double shot"
+        },
+        {
+          "ingredient": "orgeat",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "saline",
+          "amount": 5,
+          "unit": "drop"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 1,
+          "unit": "count",
+          "label": "whole"
+        }
+      ],
+      "corrections": [
+        "The dataset lists one shot of espresso with the note \"double espresso\"; entered as one double shot."
+      ]
     }
   }
 }

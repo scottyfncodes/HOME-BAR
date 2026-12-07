@@ -1,0 +1,21 @@
+{
+  "id": "pear-martini",
+  "description": "Half pear brandy, half dry vermouth: a light, aromatic stir that smells of ripe pear and tastes almost bone dry. A gentle aperitif in the shape of a Martini.",
+  "steps": [
+    "Chill a Nick and Nora glass.",
+    "Stir the pear brandy, dry vermouth and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Express a lemon twist over the drink and drop it in."
+  ],
+  "glass": "nick-and-nora",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "fruity", "herbal"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f1ecd2", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

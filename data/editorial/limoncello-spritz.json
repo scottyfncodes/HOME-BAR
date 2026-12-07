@@ -1,0 +1,22 @@
+{
+  "id": "limoncello-spritz",
+  "description": "Sweet lemon liqueur stretched with Prosecco and a little soda. Sunny, candied and very easy to drink, it suits a warm afternoon when you want something lighter than a full cocktail.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the limoncello, then the Prosecco.",
+    "Add the soda water and stir gently, once or twice, so the bubbles survive.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["sweet", "bright", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo", "brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon slice", "ingredient": "lemon" }],
+  "look": { "color": "#f1e27a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "riffOn": "aperol-spritz"
+}

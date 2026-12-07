@@ -1,0 +1,28 @@
+{
+  "id": "montenegro-spritz",
+  "name": "Montenegro Spritz",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/colletti-royale"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Prosecco"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Sprig of sage, half of an orange wheel, dehydrated grapefruit wheel"
+}

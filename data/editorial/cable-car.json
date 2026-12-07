@@ -1,0 +1,20 @@
+{
+  "id": "cable-car",
+  "description": "A Sidecar on dark rum, served behind a cinnamon-sugar rim. Orange and lemon up front, caramel from the rum underneath, and a little spice on every sip.",
+  "steps": [
+    "Mix sugar with a pinch of ground cinnamon on a saucer. Moisten the rim of a coupe with lemon, dip it in the mixture and chill the glass.",
+    "Shake the dark rum, Cointreau, lemon juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the rimmed coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["spiced", "bright", "fruity"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Cinnamon and sugar rim", "ingredient": "cinnamon" }],
+  "look": { "color": "#d9a85a", "body": "cloudy", "garnish": "sugar-rim" },
+  "riffOn": "sidecar"
+}

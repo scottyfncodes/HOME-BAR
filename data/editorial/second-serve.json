@@ -1,0 +1,37 @@
+{
+  "id": "second-serve",
+  "description": "Amaro Montenegro and fino sherry made long and fizzy with lime and soda. Light on alcohol, gently bitter and a little saline, it suits a warm afternoon or the start of a long meal.",
+  "steps": [
+    "Shake the Amaro Montenegro, fino sherry, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with half an orange wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "refreshing",
+    "bitter",
+    "bright"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Half an orange wheel",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#e6c07a",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
+}

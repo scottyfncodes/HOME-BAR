@@ -1,0 +1,36 @@
+{
+  "id": "beuser-angus-special",
+  "description": "A generous pour of green Chartreuse made into a sour with lime, maraschino and egg white, scented with orange flower water. Intensely herbal, silky and stronger than it looks.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the green Chartreuse, lime juice, maraschino, egg white, simple syrup and orange flower water without ice first (a dry shake) for about 15 seconds.",
+    "Add ice and shake again, hard, for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "herbal",
+    "floral",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Lime wedge",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#cfd68e",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "citrus-wedge",
+    "citrus": "lime"
+  }
+}

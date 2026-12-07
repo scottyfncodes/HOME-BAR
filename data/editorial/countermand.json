@@ -1,0 +1,36 @@
+{
+  "id": "countermand",
+  "description": "Mostly blanc vermouth, with a little gin and a dash each of maraschino and absinthe. Light, floral and faintly anise, it drinks like a gentle reverse Martini before dinner.",
+  "steps": [
+    "Chill a Nick and Nora glass.",
+    "Stir the blanc vermouth, gin, maraschino and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Express a strip of lemon peel over the top and discard it."
+  ],
+  "glass": "nick-and-nora",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "floral",
+    "herbal",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon peel, expressed and discarded",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#ece2bd",
+    "body": "clear",
+    "garnish": "none"
+  }
+}

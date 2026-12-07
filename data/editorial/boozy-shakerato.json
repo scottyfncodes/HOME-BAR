@@ -1,0 +1,36 @@
+{
+  "id": "boozy-shakerato",
+  "description": "Espresso and limoncello shaken hard with a little syrup until frothy. Bitter coffee meets sweet lemon, a pick-me-up and a digestif in one cold glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Pull a fresh shot of espresso.",
+    "Shake the espresso, limoncello and simple syrup very hard with plenty of ice for about 15 seconds, until a thick foam forms.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": [
+    "coffee",
+    "bright",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#4a2c1a",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  },
+  "history": {
+    "text": "It builds on the Italian caffè shakerato, espresso shaken with ice and sugar until frothy and traditionally served without alcohol. A version with liqueur shaken in is called a shakerato corretto, 'corrected' in the same sense as a caffè corretto.",
+    "source": "https://en.wikipedia.org/wiki/Caff%C3%A8_shakerato"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "more-supreme",
+  "description": "A daiquiri built on grassy rhum agricole and demerara, with a quarter ounce of Campari for a bitter blush. Cracked black pepper on top adds a dry, spicy edge.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rhum agricole, lime juice, demerara syrup and Campari hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Finish with a little freshly cracked black pepper."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "bitter", "spiced"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Freshly cracked black pepper", "ingredient": "black-pepper" }],
+  "look": { "color": "#e9a88a", "body": "cloudy", "garnish": "none" },
+  "riffOn": "daiquiri"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "the-brave",
+  "name": "The Brave",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/the-brave-a-split-base-agave-spirits-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "averna",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 7.5,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    }
+  ],
+  "garnishText": "Angostura bitters, flamed orange peel"
+}

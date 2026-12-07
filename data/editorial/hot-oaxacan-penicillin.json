@@ -1,0 +1,38 @@
+{
+  "id": "hot-oaxacan-penicillin",
+  "description": "The Penicillin's idea served hot: reposado tequila and a little mezcal with ginger and honey, loosened with hot water. Smoky steam and gentle spice for a cold night.",
+  "steps": [
+    "Warm a heatproof mug with hot water, then empty it.",
+    "Pour in the reposado tequila, mezcal, ginger syrup and honey syrup.",
+    "Top with the hot water, just off the boil, and stir.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": [
+    "spiced",
+    "smoky",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "winter-warmer"
+  ],
+  "difficulty": 1,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Lemon wheel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#d6a65a",
+    "body": "translucent",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  },
+  "riffOn": "penicillin"
+}

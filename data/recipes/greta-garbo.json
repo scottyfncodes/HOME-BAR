@@ -1,0 +1,36 @@
+{
+  "id": "greta-garbo",
+  "name": "Greta Garbo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/greta-garbo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ]
+}

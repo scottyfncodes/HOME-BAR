@@ -1,0 +1,21 @@
+{
+  "id": "prince-charles-dont-surf",
+  "description": "A gin sour sweetened with orgeat, then lengthened with cold beer. Almond, lemon and malt meet in a long, foamy glass that drinks like a dressed-up shandy.",
+  "steps": [
+    "Chill a highball glass.",
+    "Shake the gin, orgeat, lemon juice and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass.",
+    "Top slowly with the cold beer, letting the foam settle as you pour.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": ["bright", "nutty", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#e2b25a", "body": "cloudy", "head": true, "garnish": "citrus-wheel", "citrus": "lemon" }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ti-punch-highball",
+  "name": "Ti’ Punch Highball",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/ti-punch-highball/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 0.75,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "coconut-water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime",
+      "amount": 1,
+      "unit": "count",
+      "label": "coin of peel with a little flesh"
+    }
+  ],
+  "corrections": [
+    "The lime is a half-dollar-sized coin of peel with some flesh on it, entered as one piece."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "merry-widow",
+  "description": "Half gin, half dry vermouth, with a few dashes each of absinthe, Bénédictine and Angostura. Soft, dry and aromatic, more herb garden than Martini.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, absinthe, Angostura bitters and Bénédictine with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of lemon peel over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "herbal",
+    "dry",
+    "floral"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#e8dcae",
+    "body": "clear",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

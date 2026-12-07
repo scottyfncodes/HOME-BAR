@@ -1,0 +1,37 @@
+{
+  "id": "apricot-and-coffee-highball",
+  "name": "Apricot and Coffee Highball",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/apricot-and-coffee-highball/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "islay-scotch",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 105,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon peel"
+}

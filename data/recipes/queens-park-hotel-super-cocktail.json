@@ -1,0 +1,37 @@
+{
+  "id": "queens-park-hotel-super-cocktail",
+  "name": "Queen's Park Hotel Super Cocktail",
+  "source": {
+    "name": "cocktailexplorer.co",
+    "url": "https://www.cocktailexplorer.co/cocktails/queens-park-hotel-super-cocktail/anders-erickson/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lime zest"
+}

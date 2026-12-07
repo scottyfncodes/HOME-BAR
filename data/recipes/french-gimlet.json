@@ -1,0 +1,27 @@
+{
+  "id": "french-gimlet",
+  "name": "French Gimlet",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/st-germain-elderflower-french-gimlet/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lime wheel"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fourth-degree",
+  "description": "Gin with both vermouths in equal measure and four dashes of absinthe, which add a cool anise edge to an otherwise soft, winey drink.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, sweet vermouth and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "herbal",
+    "dry",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#c8813f",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

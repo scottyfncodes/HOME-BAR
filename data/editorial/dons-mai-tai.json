@@ -1,0 +1,45 @@
+{
+  "id": "dons-mai-tai",
+  "description": "A Mai Tai that leans on Jamaican rum with grapefruit, lime, curaçao and falernum, sharpened by absinthe and Angostura. Tart, spiced and properly tropical.",
+  "steps": [
+    "Fill a rocks glass with crushed ice.",
+    "Shake the Jamaican rum, grapefruit juice, orange curaçao, lime juice, falernum, simple syrup, absinthe and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain over the crushed ice and add more ice to mound it above the rim.",
+    "Garnish with a brandied cherry, a lime wedge and a sprig of mint."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": [
+    "tropical",
+    "spiced",
+    "bright"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Brandied cherry",
+      "ingredient": "cocktail-cherry"
+    },
+    {
+      "text": "Lime wedge",
+      "ingredient": "lime"
+    },
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#d49a4e",
+    "body": "cloudy",
+    "garnish": "mint"
+  },
+  "riffOn": "mai-tai"
+}

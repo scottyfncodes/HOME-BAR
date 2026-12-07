@@ -1,0 +1,33 @@
+{
+  "id": "pinky-gonzales",
+  "name": "Pinky Gonzales",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/pinky-gonzales/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "mint bouquet"
+}

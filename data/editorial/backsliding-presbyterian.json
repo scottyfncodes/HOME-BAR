@@ -1,0 +1,34 @@
+{
+  "id": "backsliding-presbyterian",
+  "description": "Bourbon, lime and ginger syrup lengthened with soda, with a little Campari for bite. Spicy and refreshing, a whiskey highball with more going on.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the bourbon, Campari, ginger syrup and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass and top with the soda water.",
+    "Garnish with an orange wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": [
+    "spiced",
+    "bitter",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange wedge",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#d9804a",
+    "body": "cloudy",
+    "garnish": "citrus-wedge",
+    "citrus": "orange"
+  }
+}

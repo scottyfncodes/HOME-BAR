@@ -1,0 +1,33 @@
+{
+  "id": "mexican-razor-blade",
+  "name": "Mexican Razor Blade",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/mexican-razor-blade/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 2,
+      "unit": "count",
+      "label": "slices"
+    }
+  ],
+  "garnishText": "cucumber slice and piquín chile, cayenne or other powdered chile"
+}

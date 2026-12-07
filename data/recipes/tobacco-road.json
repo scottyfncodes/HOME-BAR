@@ -1,0 +1,33 @@
+{
+  "id": "tobacco-road",
+  "name": "Tobacco Road",
+  "source": {
+    "name": "Serious Eats",
+    "url": "https://www.seriouseats.com/mezcal-drink-recipes-beginners-cocktails-with-mezcal"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Fino sherry"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Grapefruit Twist and Salt"
+}

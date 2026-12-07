@@ -1,0 +1,21 @@
+{
+  "id": "sakura-martini",
+  "description": "Mostly sake, with gin for structure and a few drops of maraschino. Soft, clean and faintly floral, much gentler than a classic martini and lovely with food.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sake, gin and maraschino liqueur with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Float a salted cherry blossom on top, if you have one."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "floral"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Salted cherry blossom" }],
+  "look": { "color": "#f1efe2", "body": "clear", "garnish": "none" }
+}

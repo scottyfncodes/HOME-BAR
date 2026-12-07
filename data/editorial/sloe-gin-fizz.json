@@ -1,0 +1,41 @@
+{
+  "id": "sloe-gin-fizz",
+  "description": "Sloe gin and grapefruit juice lengthened with soda: plummy, tart and a deep pinkish purple. Lower in alcohol than most fizzes and easy to drink on a warm afternoon.",
+  "steps": [
+    "Shake the sloe gin, grapefruit juice and simple syrup hard with ice for 10 to 12 seconds. If you like, add the egg white and shake without ice first (a dry shake) for about 15 seconds before adding ice.",
+    "Strain into a highball glass filled with ice.",
+    "Top with the soda water.",
+    "Garnish with a grapefruit slice and a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": [
+    "fruity",
+    "refreshing",
+    "bright"
+  ],
+  "era": "classic",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Grapefruit slice",
+      "ingredient": "grapefruit"
+    },
+    {
+      "text": "Cherry",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#c0466a",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "grapefruit"
+  }
+}

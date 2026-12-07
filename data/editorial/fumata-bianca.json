@@ -1,0 +1,37 @@
+{
+  "id": "fumata-bianca",
+  "description": "A pale, low-strength highball of blanc vermouth and Suze, gently bitter and sweet, with a thread of mezcal smoke under the soda. Made for the hour before dinner.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the blanc vermouth, Suze and mezcal and give them a short stir.",
+    "Top with the soda water and stir once more, gently.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "smoky",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#eee4b6",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

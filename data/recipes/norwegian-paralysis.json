@@ -1,0 +1,42 @@
+{
+  "id": "norwegian-paralysis",
+  "name": "Norwegian Paralysis",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/norwegian-paralysis"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "aquavit",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with skewered cherry, sprig of mint and an orange twist."
+}

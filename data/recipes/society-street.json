@@ -1,0 +1,37 @@
+{
+  "id": "society-street",
+  "name": "Society Street",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/society-street-a-charleston-inspired-manhattan-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "peach-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon twist"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "savoy-special-1",
+  "description": "A dry gin and vermouth cocktail blushed pink with grenadine and scented with absinthe. Crisp and aromatic, with only a trace of sweetness to round the edges.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, grenadine and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express an orange twist over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "herbal", "fruity"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#f0c6bc", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Harry Craddock printed it in The Savoy Cocktail Book (1930) as the Savoy Hotel Special Cocktail No. 1: two thirds dry gin to one third French vermouth, with two dashes of grenadine and one of absinthe, shaken and finished with lemon peel. This version is a little more generous with the grenadine and absinthe and uses orange.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

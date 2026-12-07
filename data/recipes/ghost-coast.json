@@ -1,0 +1,47 @@
+{
+  "id": "ghost-coast",
+  "name": "Ghost Coast",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/ghost-coast-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-banane",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "eucalyptus leaf and/or banana chip for garnish"
+}

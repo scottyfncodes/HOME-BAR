@@ -1,0 +1,43 @@
+{
+  "id": "tom-and-jerry",
+  "name": "Tom and Jerry",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 3,
+      "unit": "tsp",
+      "as": "Powdered sugar"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Jamaica rum"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "water",
+      "unit": "top",
+      "as": "Boiling water"
+    }
+  ],
+  "garnishText": "Grate nutmeg on top.",
+  "corrections": [
+    "Craddock gives ½ glass each of Jamaica rum and brandy; taken as 30 ml each, reading a glass as 60 ml, the customary wineglass of 2 fl oz. His tablespoon of sugar is entered as 3 tsp."
+  ]
+}

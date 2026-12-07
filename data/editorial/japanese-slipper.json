@@ -1,0 +1,25 @@
+{
+  "id": "japanese-slipper",
+  "description": "Equal parts melon liqueur, Cointreau and lemon juice, shaken. Sweet honeydew up front, sharp lemon behind it, and an unmistakable green in the glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Add the melon liqueur, Cointreau and lemon juice to a shaker.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a slice of honeydew melon."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["fruity", "sweet", "bright"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Honeydew melon slice" }],
+  "look": { "color": "#b5d04a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Credited to the French bartender Jean-Paul Bourguignon at Mietta's Restaurant in Melbourne in 1984. Given a bottle of Midori by a Suntory sales representative, he added Cointreau and lemon juice to cut its sweetness. The drink caught on and spread across Australia.",
+    "source": "https://en.wikipedia.org/wiki/Japanese_slipper"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "blinker",
+  "description": "Rye shaken with a lot of grapefruit juice and a measure of grenadine. Tart, fruity and pink, it lets the whiskey show through without much of a fight.",
+  "steps": [
+    "Shake the rye, grapefruit juice and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "bright",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#e2705c",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "fiore-di-francia",
+  "description": "Scotch softened by elderflower liqueur and pulled back toward bitter by Cynar. Floral on the nose, earthy at the finish; a quiet sipper for after supper.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, elderflower liqueur, Cynar and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "floral",
+    "bitter",
+    "herbal"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#a8682c",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

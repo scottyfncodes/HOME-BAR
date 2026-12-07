@@ -1,0 +1,42 @@
+{
+  "id": "tom-and-jerry",
+  "description": "Beaten egg and sugar whisked into a light batter, then loosened with Jamaica rum, brandy and boiling water. Hot, frothy and sweet, a Christmas drink worth the whisking.",
+  "steps": [
+    "Warm a mug with hot water, then empty it.",
+    "Separate the egg. Whisk the white until it holds stiff peaks, and beat the yolk with the sugar in another bowl.",
+    "Fold the yolk into the white to make a light batter and spoon it into the warm mug.",
+    "Add the Jamaica rum and brandy, then fill the mug with boiling water, stirring as you pour.",
+    "Grate a little nutmeg on top."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "flip",
+  "flavors": [
+    "creamy",
+    "sweet",
+    "spiced"
+  ],
+  "era": "classic",
+  "occasions": [
+    "winter-warmer"
+  ],
+  "difficulty": 3,
+  "minutes": 10,
+  "garnish": [
+    {
+      "text": "Grated nutmeg",
+      "ingredient": "nutmeg"
+    }
+  ],
+  "look": {
+    "color": "#e8d2a4",
+    "body": "opaque",
+    "head": true,
+    "garnish": "nutmeg"
+  },
+  "history": {
+    "text": "Frequently, though not definitively, credited to Pierce Egan, whose 1821 book Life in London followed Jerry Hawthorn and his friend Corinthian Tom. It became a traditional Christmas drink in the United States, and President Warren G. Harding served it at an annual Christmas party for his closest friends.",
+    "source": "https://en.wikipedia.org/wiki/Tom_and_Jerry_(drink)"
+  }
+}

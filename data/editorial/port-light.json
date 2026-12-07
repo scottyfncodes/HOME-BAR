@@ -1,0 +1,20 @@
+{
+  "id": "port-light",
+  "description": "Bourbon soured with lemon and sweetened with passion fruit syrup and grenadine. Tart, fruity and stronger than it tastes, it shows how well whiskey works in a tiki drink.",
+  "steps": [
+    "Fill a rocks glass with crushed ice.",
+    "Shake the bourbon, lemon juice, passion fruit syrup and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain over the crushed ice.",
+    "Garnish with a sprig of mint."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["fruity", "tropical", "bright"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#e08a4a", "body": "cloudy", "garnish": "mint" }
+}

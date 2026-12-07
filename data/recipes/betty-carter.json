@@ -1,0 +1,32 @@
+{
+  "id": "betty-carter",
+  "name": "Betty Carter",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/betty-carter"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pedro-ximenez",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-nonino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with an orange twist and a sprig of mint."
+}

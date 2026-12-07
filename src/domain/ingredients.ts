@@ -113,8 +113,12 @@ const defs: IngredientDef[] = [
   { id: 'cognac', name: 'Cognac', category: 'spirits', parent: 'brandy', hint: 'French grape brandy; VS or VSOP', abv: 40, starter: true },
   { id: 'apple-brandy', name: 'Apple brandy', category: 'spirits', aliases: ['calvados', 'applejack'], hint: 'Calvados or American apple brandy', base: 'brandy', abv: 40 },
   { id: 'pisco', name: 'Pisco', category: 'spirits', hint: 'Unaged grape brandy from Peru or Chile', base: 'brandy', abv: 42 },
+  { id: 'grappa', name: 'Grappa', category: 'spirits', hint: 'Italian brandy distilled from grape pomace', base: 'brandy', abv: 40 },
+  { id: 'pear-brandy', name: 'Pear brandy', category: 'spirits', aliases: ['poire williams', 'williams pear brandy', 'pear eau de vie'], hint: 'Clear pear eau de vie', base: 'brandy', abv: 40 },
 
   { id: 'absinthe', name: 'Absinthe', category: 'spirits', hint: 'High-proof anise and wormwood spirit', base: 'liqueur', abv: 60 },
+  { id: 'aquavit', name: 'Aquavit', category: 'spirits', aliases: ['akvavit', 'akevitt'], hint: 'Scandinavian spirit flavored with caraway or dill', abv: 41 },
+  { id: 'soju', name: 'Soju', category: 'spirits', hint: 'Light Korean spirit, usually in green bottles', abv: 17 },
 
   // ───────────────────────────── Liqueurs ─────────────────────────────
   { id: 'triple-sec', name: 'Triple sec', category: 'liqueurs', aliases: ['orange liqueur', 'cointreau', 'orange curaçao', 'curacao', 'dry curaçao', 'grand marnier'], hint: 'Any orange liqueur: Cointreau, curaçao, Grand Marnier', abv: 38, starter: true },
@@ -154,6 +158,16 @@ const defs: IngredientDef[] = [
   { id: 'pimms', name: "Pimm's No. 1", category: 'liqueurs', aliases: ['pimms'], abv: 25 },
   { id: 'pastis', name: 'Pastis', category: 'liqueurs', aliases: ['pernod', 'ricard', 'anise liqueur'], abv: 40 },
   { id: 'amer-picon', name: 'Amer Picon', category: 'liqueurs', aliases: ['picon', 'china-china'], hint: 'French bitter orange aperitif', abv: 18 },
+  { id: 'amaro-montenegro', name: 'Amaro Montenegro', category: 'liqueurs', aliases: ['montenegro'], hint: 'Light, floral, orange-peel amaro', abv: 23 },
+  { id: 'jagermeister', name: 'Jägermeister', category: 'liqueurs', aliases: ['jagermeister', 'jäger'], hint: 'German herbal liqueur', abv: 35 },
+  { id: 'becherovka', name: 'Becherovka', category: 'liqueurs', hint: 'Czech herbal bitter with cinnamon and clove', abv: 38 },
+  { id: 'pelinkovac', name: 'Pelinkovac', category: 'liqueurs', hint: 'Croatian wormwood liqueur, bitter and herbal', abv: 28 },
+  { id: 'sloe-gin', name: 'Sloe gin', category: 'liqueurs', hint: 'Gin steeped with sloe berries: red, tart and sweet', abv: 26 },
+  { id: 'swedish-punsch', name: 'Swedish punsch', category: 'liqueurs', aliases: ['punsch', 'arrack punsch'], hint: 'Arrack liqueur with tea and spice', abv: 26 },
+  { id: 'creme-de-banane', name: 'Crème de banane', category: 'liqueurs', aliases: ['banana liqueur', 'creme de banane'], abv: 20 },
+  { id: 'ancho-reyes', name: 'Ancho chile liqueur', category: 'liqueurs', aliases: ['ancho reyes'], hint: 'Smoky, sweet poblano chile liqueur', abv: 40 },
+  { id: 'melon-liqueur', name: 'Melon liqueur', category: 'liqueurs', aliases: ['midori'], hint: 'Bright green and sweet', abv: 20 },
+  { id: 'advocaat', name: 'Advocaat', category: 'liqueurs', aliases: ['egg liqueur', 'eierlikör', 'zabov', 'vov'], hint: 'Thick egg and brandy liqueur', abv: 17 },
 
   // ─────────────────────── Vermouths and fortified wines ───────────────────────
   { id: 'sweet-vermouth', name: 'Sweet vermouth', category: 'fortified', aliases: ['red vermouth', 'rosso vermouth', 'italian vermouth'], abv: 16, base: 'wine', starter: true },
@@ -163,6 +177,8 @@ const defs: IngredientDef[] = [
   { id: 'cocchi-americano', name: 'Cocchi Americano', category: 'fortified', abv: 16.5, base: 'wine' },
   { id: 'fino-sherry', name: 'Dry sherry', category: 'fortified', aliases: ['fino sherry', 'manzanilla', 'fino', 'amontillado'], hint: 'Fino, manzanilla or amontillado', abv: 15, base: 'wine' },
   { id: 'port', name: 'Port', category: 'fortified', aliases: ['ruby port', 'tawny port'], abv: 20, base: 'wine' },
+  { id: 'pedro-ximenez', name: 'Pedro Ximénez sherry', category: 'fortified', aliases: ['px sherry', 'px'], hint: 'Dark, raisin-sweet sherry', abv: 17, base: 'wine' },
+  { id: 'ginger-wine', name: 'Green ginger wine', category: 'fortified', aliases: ['ginger wine', "stone's ginger wine"], hint: 'Fortified wine with ginger', abv: 13.5, base: 'wine' },
 
   // ───────────────────────────── Bitters ─────────────────────────────
   { id: 'angostura-bitters', name: 'Angostura bitters', category: 'bitters', aliases: ['aromatic bitters'], abv: 44.7, starter: true },
@@ -181,7 +197,11 @@ const defs: IngredientDef[] = [
   { id: 'sparkling-wine', name: 'Sparkling wine', category: 'mixers', aliases: ['champagne', 'prosecco', 'cava', 'crémant', 'bubbly'], hint: 'Champagne, prosecco, cava: any dry fizz', abv: 12, base: 'wine', carbonated: true, starter: true },
   { id: 'white-wine', name: 'Dry white wine', category: 'mixers', abv: 12, base: 'wine' },
   { id: 'red-wine', name: 'Red wine', category: 'mixers', abv: 13, base: 'wine' },
+  { id: 'rose-wine', name: 'Rosé wine', category: 'mixers', aliases: ['rosé', 'rose wine'], abv: 12, base: 'wine' },
+  { id: 'sake', name: 'Sake', category: 'mixers', aliases: ['nihonshu'], hint: 'Japanese rice wine', abv: 15, base: 'wine' },
   { id: 'beer', name: 'Lager beer', category: 'mixers', aliases: ['beer', 'mexican lager'], abv: 4.5, base: 'wine', carbonated: true },
+  { id: 'stout', name: 'Stout', category: 'mixers', aliases: ['guinness', 'porter'], hint: 'Dark, roasty beer', abv: 4.2, base: 'wine', carbonated: true },
+  { id: 'hard-cider', name: 'Cider', category: 'mixers', aliases: ['hard cider', 'dry cider'], hint: 'Alcoholic apple cider', abv: 5, base: 'wine', carbonated: true },
   { id: 'coffee', name: 'Coffee', category: 'mixers', hint: 'Freshly brewed, hot', staple: true },
   { id: 'espresso', name: 'Espresso', category: 'mixers', hint: 'Or very strong fresh coffee' },
   { id: 'tea', name: 'Black tea', category: 'mixers', staple: true },
@@ -204,6 +224,7 @@ const defs: IngredientDef[] = [
   { id: 'elderflower-cordial', name: 'Elderflower cordial', category: 'syrups', aliases: ['elderflower syrup'] },
   { id: 'lime-cordial', name: 'Lime cordial', category: 'syrups', aliases: ["rose's lime", 'lime juice cordial'], hint: 'Sweetened lime, in a bottle' },
   { id: 'cream-of-coconut', name: 'Cream of coconut', category: 'syrups', aliases: ['coco lopez', 'coconut cream'], hint: 'Sweetened; not coconut milk' },
+  { id: 'chamomile-cordial', name: 'Chamomile cordial', category: 'syrups', aliases: ['chamomile syrup'] },
 
   // ───────────────────────── Fruits and juices ─────────────────────────
   { id: 'lemon', name: 'Lemons', category: 'juices', aliases: ['lemon'], starter: true },
@@ -218,9 +239,13 @@ const defs: IngredientDef[] = [
   { id: 'grapefruit-juice', name: 'Grapefruit juice', category: 'juices', from: { all: ['grapefruit'], how: 'Squeeze it fresh.' } },
   { id: 'pineapple-juice', name: 'Pineapple juice', category: 'juices' },
   { id: 'cranberry-juice', name: 'Cranberry juice', category: 'juices' },
+  { id: 'cherry-juice', name: 'Tart cherry juice', category: 'juices', aliases: ['cherry juice', 'sour cherry juice'] },
   { id: 'tomato-juice', name: 'Tomato juice', category: 'juices' },
   { id: 'clamato', name: 'Clamato', category: 'juices', hint: 'Tomato and clam juice' },
   { id: 'apple-juice', name: 'Apple juice', category: 'juices' },
+  { id: 'apple-cider', name: 'Fresh apple cider', category: 'juices', aliases: ['sweet cider', 'unfiltered apple juice'], hint: 'Cloudy, unfiltered apple juice; not alcoholic' },
+  { id: 'coconut-water', name: 'Coconut water', category: 'juices' },
+  { id: 'banana', name: 'Bananas', category: 'juices', aliases: ['banana'] },
   { id: 'carrot-juice', name: 'Carrot juice', category: 'juices' },
   { id: 'peach-puree', name: 'White peach purée', category: 'juices', aliases: ['peach puree'] },
   { id: 'mango-puree', name: 'Mango purée', category: 'juices', aliases: ['mango puree'] },
@@ -259,6 +284,7 @@ const defs: IngredientDef[] = [
   { id: 'aquafaba', name: 'Aquafaba', category: 'other', hint: 'The liquid from a tin of chickpeas' },
   { id: 'cream', name: 'Cream', category: 'other', aliases: ['heavy cream', 'double cream', 'single cream'] },
   { id: 'milk', name: 'Milk', category: 'other', staple: true },
+  { id: 'coconut-milk', name: 'Coconut milk', category: 'other', hint: 'Unsweetened, from a tin' },
   { id: 'worcestershire', name: 'Worcestershire sauce', category: 'other' },
   { id: 'hot-sauce', name: 'Hot sauce', category: 'other', aliases: ['tabasco'] },
   { id: 'soy-sauce', name: 'Soy sauce', category: 'other' },

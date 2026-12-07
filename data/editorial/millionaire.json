@@ -1,0 +1,27 @@
+{
+  "id": "millionaire",
+  "description": "Jamaica rum, sloe gin and apricot brandy in equal parts, sharpened with the juice of a whole lime. Tart and plummy, with the funk of the rum running underneath.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Jamaica rum, sloe gin, apricot brandy, lime juice and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "fruity",
+    "bright",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#b5433c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tradewinds-negroni",
+  "name": "Tradewinds Negroni",
+  "source": {
+    "name": "Serious Eats",
+    "url": "https://www.seriouseats.com/tradewinds-angostura-negroni-sweet-vermouth-cinnamon-cocktail"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange peel"
+}

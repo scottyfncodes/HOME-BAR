@@ -1,0 +1,23 @@
+{
+  "id": "saisonniere",
+  "description": "Pear brandy carries this vodka sour, demerara syrup gives it a brown-sugar warmth and lemon keeps it lively. An autumn drink, at its best when pears are in season.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the vodka, pear brandy, lemon juice and demerara syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a sage leaf and a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "bright", "rich"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Sage leaf" },
+    { "text": "Lemon twist", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#efd8a0", "body": "cloudy", "garnish": "herb" }
+}

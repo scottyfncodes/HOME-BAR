@@ -1,0 +1,20 @@
+{
+  "id": "sauvignon-blanc-punch",
+  "description": "Crisp white wine with Aperol, grapefruit and lemon, topped with soda. Tart, lightly bitter and low in alcohol, it is easy to scale up into a bowl for a crowd.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the white wine, Aperol, grapefruit juice, lemon juice and simple syrup and stir until cold.",
+    "Top with the soda water and stir once, gently."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "punch",
+  "flavors": ["bright", "bitter", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["party", "aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#f2c47a", "body": "cloudy", "garnish": "none" }
+}

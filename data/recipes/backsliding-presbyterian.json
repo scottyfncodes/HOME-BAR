@@ -1,0 +1,36 @@
+{
+  "id": "backsliding-presbyterian",
+  "name": "Backsliding Presbyterian",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/backsliding-presbyterian/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Orange Wedge"
+}

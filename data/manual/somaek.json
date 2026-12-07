@@ -1,0 +1,25 @@
+{
+  "id": "somaek",
+  "name": "Somaek",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Somaek"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "soju",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "beer",
+      "amount": 140,
+      "unit": "ml",
+      "as": "Lager"
+    }
+  ],
+  "corrections": [
+    "Wikipedia gives no fixed measure, only the widely suggested ratio of three parts soju to seven parts beer; scaled here to one 200 ml glass."
+  ]
+}

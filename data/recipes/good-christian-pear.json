@@ -1,0 +1,32 @@
+{
+  "id": "good-christian-pear",
+  "name": "Good Christian Pear",
+  "source": {
+    "name": "Haus Alpenz",
+    "url": "https://alpenz.com/recipe-RsPGn5chya.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "pear-brandy",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a pear slice or lemon wheel."
+}

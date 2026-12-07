@@ -1,0 +1,25 @@
+{
+  "id": "koffie-van-brunt",
+  "description": "Dark rum and cherry liqueur in a long, sweetened coffee under a cool layer of cream, finished with orange zest and cinnamon. Fruitier than Irish Coffee, and just as good on a cold night.",
+  "steps": [
+    "Warm a heatproof mug with hot water, then empty it.",
+    "Add the dark rum, cherry liqueur and simple syrup, then pour in the water, just off the boil, and the espresso, and stir.",
+    "Whip the cream lightly, just until it thickens but still pours.",
+    "Pour the cream slowly over the back of a spoon so that it floats on the coffee.",
+    "Grate a little orange zest over the cream and dust it with cinnamon."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": ["coffee", "creamy", "fruity"],
+  "era": "contemporary",
+  "occasions": ["after-dinner", "winter-warmer"],
+  "difficulty": 2,
+  "minutes": 6,
+  "garnish": [
+    { "text": "Orange zest", "ingredient": "orange" },
+    { "text": "Ground cinnamon", "ingredient": "cinnamon" }
+  ],
+  "look": { "color": "#4a2e1e", "body": "opaque", "head": true, "garnish": "citrus-twist", "citrus": "orange" }
+}

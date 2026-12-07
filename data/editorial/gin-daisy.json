@@ -1,0 +1,34 @@
+{
+  "id": "gin-daisy",
+  "description": "An old-school Daisy: gin and lemon sweetened with grenadine, poured over ice and lengthened with a little soda. Pink, tart and light, a drink for a warm porch.",
+  "steps": [
+    "Shake the gin, lemon juice, grenadine and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with crushed ice.",
+    "Top with the soda water.",
+    "Garnish with an orange slice."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "bright",
+    "fruity",
+    "refreshing"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Orange slice",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#f0a3a0",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
+}

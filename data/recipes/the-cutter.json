@@ -1,0 +1,41 @@
+{
+  "id": "the-cutter",
+  "name": "The Cutter",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/the-cutter/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "whiskey",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-montenegro",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ]
+}

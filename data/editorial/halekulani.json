@@ -1,0 +1,33 @@
+{
+  "id": "halekulani",
+  "description": "Bourbon taken to the islands with orange, lemon and pineapple juices, demerara and a little grenadine. Fruity and bright, but the whiskey and bitters keep a spine in it.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, demerara syrup, grenadine, orange juice, lemon juice, Angostura bitters and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a pineapple wedge."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "tropical",
+    "spiced"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Pineapple wedge",
+      "ingredient": "pineapple"
+    }
+  ],
+  "look": {
+    "color": "#df923e",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "merry-widow",
+  "name": "Merry Widow",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Dry gin"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 45,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Twist lemon peel on top."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "kentucky-flyer",
+  "description": "Rye, maraschino and a little lemon. The cherry liqueur does more than sweeten: it adds a nutty, floral note that softens the rye's spice without hiding it.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rye whiskey, maraschino liqueur and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with two brandied cherries and a mint sprig on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["boozy", "nutty", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {"text": "Brandied cherries", "ingredient": "cocktail-cherry"},
+    {"text": "Mint sprig", "ingredient": "mint"}
+  ],
+  "look": {"color": "#e4c682", "body": "cloudy", "garnish": "cherry"}
+}

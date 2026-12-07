@@ -1,0 +1,41 @@
+{
+  "id": "beton",
+  "description": "Becherovka and tonic: the Czech herbal liqueur's cinnamon and clove notes opened up by bitter quinine. Simple, cool and a good way to try a bottle you are not sure about.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the Becherovka.",
+    "Add the tonic water and stir once, gently.",
+    "Garnish with a slice of lemon."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "herbal",
+    "spiced",
+    "refreshing"
+  ],
+  "era": "classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [
+    {
+      "text": "Lemon slice",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#e6dca2",
+    "body": "clear",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "Beton means concrete in Czech and many other languages. The drink is said to have been created for Expo 67 in Montreal, as a refreshment served in the Czech pavilion. Becherovka itself is a herbal bitters made in Karlovy Vary and first sold in 1807.",
+    "source": "https://en.wikipedia.org/wiki/Becherovka"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pineapple-daiquiri",
+  "description": "A Daiquiri with pineapple juice alongside the lime. Softer and fruitier than the original, with a light froth from the shake; for anyone who finds the classic too tart.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, pineapple juice, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["tropical", "bright", "refreshing"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {"color": "#f0e2a4", "body": "cloudy", "garnish": "none"},
+  "riffOn": "daiquiri"
+}

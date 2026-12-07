@@ -1,0 +1,35 @@
+{
+  "id": "boothby",
+  "description": "A rye Manhattan with orange bitters, finished with a splash of sparkling wine. The bubbles lift the vermouth and make a rich drink feel festive.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, sweet vermouth, orange bitters and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with the sparkling wine.",
+    "Garnish with a cherry on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "boozy",
+    "herbal",
+    "bright"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Cocktail cherry on a pick",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#a65a2a",
+    "body": "translucent",
+    "garnish": "cherry"
+  },
+  "riffOn": "manhattan"
+}

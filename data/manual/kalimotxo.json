@@ -1,0 +1,27 @@
+{
+  "id": "kalimotxo",
+  "name": "Kalimotxo",
+  "aka": [
+    "Calimocho"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kalimotxo"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "red-wine",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "The article's one part red wine to one part cola, scaled to one tall glass."
+  ]
+}

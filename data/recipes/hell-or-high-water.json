@@ -1,0 +1,47 @@
+{
+  "id": "hell-or-high-water",
+  "name": "Hell or High Water",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/hell-or-high-water-irish-whiskey-sour/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "peach-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange twist"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "wray-and-ting",
+  "name": "Wray and Ting",
+  "source": {
+    "name": "drinkinghobby.com",
+    "url": "https://drinkinghobby.com/wray-and-ting-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-soda",
+      "amount": 120,
+      "max": 150,
+      "unit": "ml",
+      "as": "Ting"
+    }
+  ]
+}

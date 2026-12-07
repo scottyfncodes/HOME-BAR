@@ -1,0 +1,37 @@
+{
+  "id": "ce-soir",
+  "description": "Cognac stirred with artichoke-based Cynar and honeyed yellow Chartreuse. Dark, bittersweet and gently herbal, with lemon oil to lift it; a nightcap in all but name.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the cognac, Cynar, yellow Chartreuse, Angostura bitters and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express a strip of lemon peel over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "rich"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Expressed lemon peel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#7b3e1c",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

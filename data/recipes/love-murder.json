@@ -1,0 +1,36 @@
+{
+  "id": "love-murder",
+  "name": "Love & Murder",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/love-murder-cocktail-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 5,
+      "unit": "drop"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sauvignon-blanc-punch",
+  "name": "Sauvignon Blanc Punch",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/nz-sauvignon-blanc-punch/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-wine",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "widows-kiss",
+  "name": "Widow's Kiss",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "apple-brandy",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Calvados or apple brandy"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Chartreuse",
+      "subs": [
+        {
+          "use": "yellow-chartreuse",
+          "note": "Craddock does not say which Chartreuse; yellow is the gentler choice."
+        }
+      ]
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "corrections": [
+    "Craddock measures in liqueur glasses (1 of apple brandy, ½ each of Chartreuse and Bénédictine); entered in the same proportions."
+  ]
+}

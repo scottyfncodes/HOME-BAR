@@ -1,0 +1,36 @@
+{
+  "id": "rudesheimer-kaffee",
+  "name": "Rüdesheimer Kaffee",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/R%C3%BCdesheimer_Kaffee"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 40,
+      "unit": "ml",
+      "as": "Asbach Uralt brandy"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 3,
+      "unit": "count",
+      "label": "cubes"
+    },
+    {
+      "ingredient": "coffee",
+      "amount": 125,
+      "unit": "ml",
+      "note": "hot and black"
+    },
+    {
+      "ingredient": "cream",
+      "unit": "float",
+      "as": "Whipped cream",
+      "note": "whipped thick and sweetened with vanilla sugar"
+    }
+  ],
+  "garnishText": "Dark chocolate shavings for sprinkling"
+}

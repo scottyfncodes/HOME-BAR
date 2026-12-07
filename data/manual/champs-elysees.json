@@ -1,0 +1,47 @@
+{
+  "id": "champs-elysees",
+  "name": "Champs-Élysées",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Chartreuse",
+      "subs": [
+        {
+          "use": "yellow-chartreuse",
+          "note": "Craddock does not say which Chartreuse; yellow makes a softer, sweeter drink."
+        }
+      ]
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Sweetened lemon juice"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "unit": "text",
+      "label": "A little, to sweeten the lemon juice"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "corrections": [
+    "Craddock's recipe serves six: 3 glasses of cognac, 1 of Chartreuse and 1½ of sweetened lemon juice with 1 dash of Angostura. Scaled to one drink in the same proportions, keeping the single dash."
+  ]
+}

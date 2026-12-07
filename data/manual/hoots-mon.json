@@ -1,0 +1,29 @@
+{
+  "id": "hoots-mon",
+  "name": "Hoots Mon",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Scotch whisky"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Kina Lillet"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e-tonico",
+  "description": "Two gins, dry vermouth and a little Campari, lengthened with tonic and sharpened with a drop of saline. Crisp, dry and lightly bitter, like a very grown-up gin and tonic.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the gin, navy strength gin, dry vermouth, Campari and the drop of saline solution.",
+    "Top with the tonic water and stir gently, once.",
+    "Garnish with a bay leaf."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["dry", "bitter", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Bay leaf" }],
+  "look": { "color": "#f3c7b6", "body": "clear", "garnish": "herb" }
+}

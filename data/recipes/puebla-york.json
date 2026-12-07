@@ -1,0 +1,37 @@
+{
+  "id": "puebla-york",
+  "name": "Puebla York",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/puebla-york-from-mixteca/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cassis",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 0.5,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "3 brandy cherries on a pick"
+}

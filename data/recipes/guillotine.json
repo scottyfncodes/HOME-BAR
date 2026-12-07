@@ -1,0 +1,26 @@
+{
+  "id": "guillotine",
+  "name": "Guillotine",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/guillotine/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

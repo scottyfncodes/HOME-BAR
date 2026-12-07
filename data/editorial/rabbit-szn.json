@@ -1,0 +1,20 @@
+{
+  "id": "rabbit-szn",
+  "description": "Tequila, lime and ginger syrup with a little sweet vermouth, lengthened with soda. Spicy and tart with a soft, wine-like depth; a long drink for spring.",
+  "steps": [
+    "Shake the tequila, lime juice, ginger syrup and sweet vermouth hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with ice.",
+    "Top with the soda water.",
+    "Garnish with a sprig of mint."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": ["spiced", "refreshing", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#d6a463", "body": "cloudy", "garnish": "mint" }
+}

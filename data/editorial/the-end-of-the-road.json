@@ -1,0 +1,27 @@
+{
+  "id": "the-end-of-the-road",
+  "description": "Equal parts Islay Scotch, Campari and green Chartreuse: peat, bitter orange and a hot rush of herbs. Loud, strong and not for the timid.",
+  "steps": [
+    "Stir the Islay Scotch, Campari and green Chartreuse with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube and serve without a garnish."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "herbal",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#8a3420",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

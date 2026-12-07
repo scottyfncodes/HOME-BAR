@@ -1,0 +1,25 @@
+{
+  "id": "navel-duties",
+  "description": "Two shots of espresso shaken with orange juice, lime and orgeat, then lengthened with soda. Coffee, citrus and almond with no alcohol at all: a bright pick-me-up for a warm morning.",
+  "steps": [
+    "Pull the two shots of espresso and let them cool for a minute.",
+    "Shake the espresso, orgeat, orange juice and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with ice.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with a mint sprig and an orange slice."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": ["coffee", "bright", "nutty", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Orange slice", "ingredient": "orange" }
+  ],
+  "look": { "color": "#8a5a36", "body": "cloudy", "head": true, "garnish": "mint" }
+}

@@ -49,10 +49,12 @@ export const SUBSTITUTIONS: readonly SubstitutionRule[] = [
   rule('creme-de-mure', 'raspberry-liqueur', 'Raspberry in place of blackberry.'),
   rule('raspberry-liqueur', 'creme-de-cassis', 'Blackcurrant is darker and a little sharper.'),
   rule('elderflower-liqueur', 'elderflower-cordial', 'Cordial is sweeter and has no alcohol.'),
+  rule('amaro-montenegro', 'amaro-nonino', 'Nonino is the closest: light, orangey and bittersweet.'),
   // Aromatised wines
   rule('lillet-blanc', 'cocchi-americano', 'Cocchi Americano is a touch more bitter.'),
   rule('lillet-blanc', 'blanc-vermouth', 'Blanc vermouth is sweeter and more herbal.'),
   rule('cocchi-americano', 'lillet-blanc', 'Lillet is softer and less bitter.'),
+  rule('rose-wine', 'white-wine', 'A dry white does the same job without the berry color.'),
   rule('dry-vermouth', 'blanc-vermouth', 'Blanc vermouth is sweeter; the drink softens.'),
   rule('blanc-vermouth', 'dry-vermouth', 'Dry vermouth makes it leaner and less sweet.'),
   // Bitters
@@ -76,6 +78,7 @@ export const SUBSTITUTIONS: readonly SubstitutionRule[] = [
   rule('lemon-lime-soda', ['lemon-juice', 'simple-syrup', 'soda-water'], 'Lemon juice and syrup, lengthened with soda water.'),
   rule('espresso', 'coffee', 'Very strong fresh coffee; expect less crema.'),
   rule('clamato', 'tomato-juice', 'Plain tomato juice is less briny.'),
+  rule('apple-cider', 'apple-juice', 'Clear apple juice is thinner and a little sweeter.'),
   rule('celery-salt', 'salt', 'Plain salt; you lose the celery note.'),
   rule('egg-white', 'aquafaba', 'The same foam, with no egg.'),
   rule('aquafaba', 'egg-white', 'Egg white gives the same foam.'),

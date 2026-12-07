@@ -1,0 +1,32 @@
+{
+  "id": "mosquito",
+  "name": "Mosquito",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/mosquito/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "candied ginger"
+}

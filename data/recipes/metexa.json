@@ -1,0 +1,30 @@
+{
+  "id": "metexa",
+  "name": "Metexa",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/metexa/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cocchi-americano",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "swedish-punsch",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a grapefruit twist.",
+  "corrections": [
+    "The grapefruit peel is the garnish, not a measured line."
+  ]
+}

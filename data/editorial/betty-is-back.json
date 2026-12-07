@@ -1,0 +1,21 @@
+{
+  "id": "betty-is-back",
+  "description": "Champagne with a little Aperol, a touch of elderflower and a drop of lemon. Dry and lightly bitter, faintly floral, and very easy to pour for a celebration.",
+  "steps": [
+    "Chill a flute.",
+    "Pour the Aperol, elderflower liqueur and lemon juice into the flute.",
+    "Top slowly with the Champagne and stir once, gently.",
+    "Garnish with a cocktail cherry."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["dry", "bright", "floral"],
+  "era": "contemporary",
+  "occasions": ["aperitivo", "party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#f2b07a", "body": "translucent", "garnish": "cherry" }
+}

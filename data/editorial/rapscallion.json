@@ -1,0 +1,21 @@
+{
+  "id": "rapscallion",
+  "description": "Scotch stirred with sweet Pedro Ximénez sherry and a whisper of pastis. Dark, raisiny and warming, with a faint anise lift: a quiet drink for after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, Pedro Ximénez sherry and pastis with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express a strip of lemon peel over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "sweet", "boozy"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon peel", "ingredient": "lemon" }],
+  "look": { "color": "#6a3418", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}
