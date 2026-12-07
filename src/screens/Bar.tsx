@@ -61,8 +61,7 @@ export function Bar() {
 
       <label className="searchbox">
         <Icon name="search" size={20} />
-        <span className="vh">Search ingredients</span>
-        <input type="search" value={text} onChange={(e) => setText(e.target.value)} placeholder="Search ingredients to add" autoComplete="off" enterKeyHint="search" />
+        <input type="search" aria-label="Search ingredients" value={text} onChange={(e) => setText(e.target.value)} placeholder="Search ingredients to add" autoComplete="off" enterKeyHint="search" />
       </label>
 
       {tokens.length > 0 ? (

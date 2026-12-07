@@ -30,8 +30,7 @@ export function Explore() {
 
       <label className="searchbox">
         <Icon name="search" size={20} />
-        <span className="vh">Search the library</span>
-        <input type="search" value={text} onChange={(e) => set('q', e.target.value || undefined)} placeholder="Name, ingredient, style, glass…" autoComplete="off" enterKeyHint="search" />
+        <input type="search" aria-label="Search the library" value={text} onChange={(e) => set('q', e.target.value || undefined)} placeholder="Name, ingredient, style, glass…" autoComplete="off" enterKeyHint="search" />
       </label>
 
       <FilterBar pool={LIBRARY} filters={filters} keys={KEYS} />
