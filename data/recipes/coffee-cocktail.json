@@ -1,0 +1,33 @@
+{
+  "id": "coffee-cocktail",
+  "name": "Coffee Cocktail",
+  "source": {
+    "name": "The Grouchy Bartender",
+    "url": "https://www.grouchy-bartender.com/cocktails/coffee-cocktail"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "port",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Garnish with some freshly grated nutmeg."
+}

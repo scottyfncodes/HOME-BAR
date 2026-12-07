@@ -1,0 +1,44 @@
+{
+  "id": "brandy-crusta",
+  "name": "Brandy Crusta",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/brandy-crusta/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 52.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 1,
+      "unit": "barspoon",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Rub a slice of orange (or lemon) around the rim of the glass and dip it in pulverized white sugar, so that the sugar will adhere to the edge of the glass. Carefully curling place the orange/lemon peel around the inside of the glass."
+}

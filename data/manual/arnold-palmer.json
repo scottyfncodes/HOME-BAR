@@ -1,0 +1,25 @@
+{
+  "id": "arnold-palmer",
+  "name": "Arnold Palmer",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Arnold_Palmer_(drink)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "tea",
+      "amount": 180,
+      "unit": "ml",
+      "as": "Unsweetened iced tea"
+    },
+    {
+      "ingredient": "lemonade",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "Palmer's own three parts tea to one part lemonade, scaled to one tall glass."
+  ]
+}

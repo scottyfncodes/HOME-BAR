@@ -1,0 +1,33 @@
+{
+  "id": "breakfast-martini",
+  "name": "Breakfast Martini",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/breakfast-martini/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "marmalade",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    }
+  ],
+  "garnishText": "orange peel"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "black-manhattan",
+  "name": "Black Manhattan",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/black-manhattan/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "averna",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "cherry"
+}

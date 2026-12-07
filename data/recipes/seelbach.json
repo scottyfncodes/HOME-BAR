@@ -1,0 +1,39 @@
+{
+  "id": "seelbach",
+  "name": "Seelbach",
+  "source": {
+    "name": "Serious Eats",
+    "url": "https://www.seriouseats.com/seelbach-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 5,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 5,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Champagne"
+    }
+  ],
+  "garnishText": "Orange twist"
+}

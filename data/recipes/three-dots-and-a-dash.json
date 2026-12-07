@@ -1,0 +1,53 @@
+{
+  "id": "three-dots-and-a-dash",
+  "name": "Three Dots and a Dash",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/three-dots-and-a-dash/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aged-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "allspice-dram",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "pineapple leaves, pineapple spear, an orchid and three brandied cherries"
+}

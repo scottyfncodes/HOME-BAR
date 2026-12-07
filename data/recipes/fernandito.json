@@ -1,0 +1,24 @@
+{
+  "id": "fernandito",
+  "name": "Fernandito",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/fernandito/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "fernet",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "unit": "top"
+    }
+  ],
+  "corrections": [
+    "Cola is a top-up in the IBA recipe (imported as 120 ml)."
+  ]
+}

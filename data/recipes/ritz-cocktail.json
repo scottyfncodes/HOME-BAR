@@ -1,0 +1,40 @@
+{
+  "id": "ritz-cocktail",
+  "name": "Ritz Cocktail",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/ritz-cocktail/?utm_source=Tasting+Notes&utm_campaign=0195568f8d-2024-11-27-ROTW-Clausmopolitan_COPY_01&utm_medium=email&utm_term=0_34951449a6-0195568f8d-114967543&mc_cid=0195568f8d&mc_eid=5c8172abd7"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 60,
+      "max": 90,
+      "unit": "ml",
+      "as": "Champagne"
+    }
+  ],
+  "garnishText": "Orange zest"
+}

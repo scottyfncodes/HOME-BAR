@@ -1,0 +1,21 @@
+{
+  "id": "whisky-highball",
+  "name": "Whisky Highball",
+  "source": {
+    "name": "Cocktail Club",
+    "url": "https://cocktailclub.com/cocktails/whisky-highball-2"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 120,
+      "unit": "top"
+    }
+  ]
+}

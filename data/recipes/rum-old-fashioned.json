@@ -1,0 +1,27 @@
+{
+  "id": "rum-old-fashioned",
+  "name": "Rum Old Fashioned",
+  "source": {
+    "name": "Diplomático",
+    "url": "https://rondiplomatico.com/cocktail-list/old-fashioned/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Orange peel"
+}

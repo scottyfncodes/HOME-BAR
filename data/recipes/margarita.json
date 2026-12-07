@@ -1,0 +1,31 @@
+{
+  "id": "margarita",
+  "name": "Margarita",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/margarita/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "tequila",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Half salt rim (Optional)",
+  "corrections": [
+    "Measures corrected to the IBA's 50 / 20 / 15 ml (imported as 60 / 22.5 / 22.5 with optional agave syrup)."
+  ]
+}

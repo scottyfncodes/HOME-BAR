@@ -1,0 +1,40 @@
+{
+  "id": "sherry-cobbler",
+  "name": "Sherry Cobbler",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sherry_cobbler"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "fino-sherry",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Amontillado sherry"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "orange",
+      "amount": 0.5,
+      "unit": "count",
+      "label": "wheel",
+      "as": "Orange"
+    },
+    {
+      "ingredient": "lemon",
+      "amount": 0.5,
+      "unit": "count",
+      "label": "wheel",
+      "as": "Lemon"
+    }
+  ],
+  "garnishText": "Fresh berries, lemon zest, orange zest.",
+  "corrections": [
+    "Wikipedia splits the sherry as 45 ml amontillado and 45 ml palo cortado; entered as 90 ml of dry sherry."
+  ]
+}

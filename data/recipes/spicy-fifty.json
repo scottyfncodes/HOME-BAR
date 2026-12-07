@@ -1,0 +1,54 @@
+{
+  "id": "spicy-fifty",
+  "name": "Spicy Fifty",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/spicy-fifty/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "vanilla-vodka",
+      "amount": 50,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "vodka",
+          "note": "Plain vodka works; the drink loses its vanilla note."
+        }
+      ]
+    },
+    {
+      "ingredient": "elderflower-cordial",
+      "amount": 15,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "elderflower-liqueur",
+          "note": "A little stronger and less sweet than the cordial."
+        }
+      ]
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chilli",
+      "amount": 2,
+      "unit": "count",
+      "label": "thin slices"
+    }
+  ],
+  "garnishText": "Garnish with a red chilli pepper",
+  "corrections": [
+    "Vanilla vodka and elderflower cordial restored from the IBA recipe (imported as plain vodka and elderflower liqueur)."
+  ]
+}

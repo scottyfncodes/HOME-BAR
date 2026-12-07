@@ -1,0 +1,28 @@
+{
+  "id": "hanky-panky",
+  "name": "Hanky Panky",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/hanky-panky/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fernet",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange zest."
+}

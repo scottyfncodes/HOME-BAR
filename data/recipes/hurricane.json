@@ -1,0 +1,26 @@
+{
+  "id": "hurricane",
+  "name": "Hurricane",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/hurricane-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-syrup",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ]
+}

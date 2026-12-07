@@ -1,0 +1,27 @@
+{
+  "id": "rob-roy",
+  "name": "Rob Roy",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rob_Roy_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 25,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Two maraschino cherries on a skewer, or a lemon twist."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "floradora",
+  "name": "Floradora",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/fiery-ginger-syrup-recipes/products/floradora"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "raspberry-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 90,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime wedge or fresh raspberries"
+}

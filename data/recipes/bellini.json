@@ -1,0 +1,24 @@
+{
+  "id": "bellini",
+  "name": "Bellini",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/bellini/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 100,
+      "unit": "ml",
+      "as": "Prosecco"
+    },
+    {
+      "ingredient": "peach-puree",
+      "amount": 50,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "N/A"
+}

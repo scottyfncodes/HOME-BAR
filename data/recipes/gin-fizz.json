@@ -1,0 +1,35 @@
+{
+  "id": "gin-fizz",
+  "name": "Gin Fizz",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/gin-fizz/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with a lemon slice, optional lemon zest.",
+  "corrections": [
+    "Measures corrected to the IBA's 45 / 30 / 10 ml (imported as 60 / 30 / 15)."
+  ]
+}

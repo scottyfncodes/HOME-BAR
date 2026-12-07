@@ -1,0 +1,23 @@
+{
+  "id": "rusty-nail",
+  "name": "Rusty Nail",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/rusty-nail/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "drambuie",
+      "amount": 25,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with lemon zest."
+}

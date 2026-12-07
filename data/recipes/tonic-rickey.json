@@ -1,0 +1,37 @@
+{
+  "id": "tonic-rickey",
+  "name": "Tonic Rickey",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/tonic-rickey-cocktail-recipe-7091318"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Bitters"
+}

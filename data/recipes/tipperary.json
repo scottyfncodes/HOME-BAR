@@ -1,0 +1,33 @@
+{
+  "id": "tipperary",
+  "name": "Tipperary",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/tipperary/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a slice of orange."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "alaska",
+  "name": "Alaska",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/alaska-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "shirley-temple",
+  "name": "Shirley Temple",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Shirley_Temple_(drink)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "ginger-ale",
+      "unit": "top"
+    },
+    {
+      "ingredient": "grenadine",
+      "unit": "splash"
+    }
+  ],
+  "garnishText": "Maraschino cherry."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "queens-park-swizzle",
+  "name": "Queens Park Swizzle",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/queens-park-swizzle-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 5,
+      "unit": "count",
+      "label": "sprigs"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "mint sprig for garnish"
+}

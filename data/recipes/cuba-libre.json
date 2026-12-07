@@ -1,0 +1,28 @@
+{
+  "id": "cuba-libre",
+  "name": "Cuba Libre",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/cuba-libre/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with lime wedge."
+}

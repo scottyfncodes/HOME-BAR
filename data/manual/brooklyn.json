@@ -1,0 +1,38 @@
+{
+  "id": "brooklyn",
+  "name": "Brooklyn",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Brooklyn_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amer-picon",
+      "amount": 7.5,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "angostura-bitters",
+          "note": "A few dashes of Angostura, the long-standing workaround when there is no Picon."
+        }
+      ]
+    }
+  ],
+  "garnishText": "A cherry."
+}

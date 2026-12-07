@@ -1,0 +1,28 @@
+{
+  "id": "campari-spritz",
+  "name": "Campari Spritz",
+  "source": {
+    "name": "Bar Assistant open recipe data",
+    "url": "https://github.com/bar-assistant/data"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Prosecco"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange wheel"
+}

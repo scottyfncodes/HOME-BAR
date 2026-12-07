@@ -1,0 +1,28 @@
+{
+  "id": "french-martini",
+  "name": "French Martini",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/french-martini/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "raspberry-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Squeeze oil from lemon peel onto the drink."
+}

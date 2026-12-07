@@ -1,0 +1,28 @@
+{
+  "id": "pina-colada",
+  "name": "Piña Colada",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/pina-colada/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream-of-coconut",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 50,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a slice of pineapple with a cocktail cherry."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "sazerac",
+  "name": "Sazerac",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/sazerac/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 50,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "rye-whiskey",
+          "note": "Rye is the modern New Orleans standard."
+        }
+      ]
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 10,
+      "unit": "ml",
+      "note": "To rinse the glass."
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "count",
+      "label": "cube"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with lemon zest.",
+  "corrections": [
+    "Restored to the IBA recipe, which is built on Cognac; the imported version used rye, kept here as the stand-in."
+  ]
+}

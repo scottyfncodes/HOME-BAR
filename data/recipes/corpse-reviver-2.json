@@ -1,0 +1,39 @@
+{
+  "id": "corpse-reviver-2",
+  "name": "Corpse Reviver No. 2",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/corpse-reviver-2/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with orange zest"
+}

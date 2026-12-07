@@ -1,0 +1,36 @@
+{
+  "id": "bloody-caesar",
+  "name": "Bloody Caesar",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/bloody-caesar/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "clamato",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "worcestershire",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "hot-sauce",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "horseradish",
+      "amount": 1,
+      "unit": "barspoon"
+    }
+  ]
+}

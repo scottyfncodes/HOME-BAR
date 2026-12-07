@@ -1,0 +1,31 @@
+{
+  "id": "manhattan",
+  "name": "Manhattan",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/manhattan/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a cocktail cherry.",
+  "corrections": [
+    "Measures corrected to the IBA's 50 ml, 20 ml and one dash (imported as 60, 30 and two)."
+  ]
+}

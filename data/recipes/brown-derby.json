@@ -1,0 +1,32 @@
+{
+  "id": "brown-derby",
+  "name": "Brown Derby",
+  "source": {
+    "name": "Bar Assistant open recipe data",
+    "url": "https://github.com/bar-assistant/data"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Grapefruit twist"
+}

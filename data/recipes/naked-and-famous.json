@@ -1,0 +1,32 @@
+{
+  "id": "naked-and-famous",
+  "name": "Naked and Famous",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/naked-and-famous/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

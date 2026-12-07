@@ -1,0 +1,28 @@
+{
+  "id": "tequila-sunrise",
+  "name": "Tequila Sunrise",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/tequila-sunrise/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with half orange slice or an orange zest"
+}

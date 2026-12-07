@@ -1,0 +1,27 @@
+{
+  "id": "absinthe-frappe",
+  "name": "Absinthe Frappé",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/absinthe-frappe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "absinthe",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Fresh mint"
+}

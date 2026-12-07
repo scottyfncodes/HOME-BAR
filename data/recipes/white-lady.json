@@ -1,0 +1,30 @@
+{
+  "id": "white-lady",
+  "name": "White Lady",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/white-lady/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "Measures corrected to the IBA's 40 / 30 / 20 ml."
+  ]
+}

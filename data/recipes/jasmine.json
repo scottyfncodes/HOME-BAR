@@ -1,0 +1,33 @@
+{
+  "id": "jasmine",
+  "name": "Jasmine",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/jasmine/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 7.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lemon twist"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "oaxaca-old-fashioned",
+  "name": "Oaxaca Old Fashioned",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/oaxaca-old-fashioned-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "agave-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist"
+}

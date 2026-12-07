@@ -1,0 +1,46 @@
+{
+  "id": "mezcal-mule",
+  "name": "Mezcal Mule",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/mezcal-mule/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-puree",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "agave-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 3,
+      "unit": "count",
+      "label": "slices"
+    }
+  ],
+  "garnishText": "1 slice cucumber, candied ginger and chili powder",
+  "corrections": [
+    "Passion fruit purée, as in Jim Meehan's original (imported as syrup)."
+  ]
+}

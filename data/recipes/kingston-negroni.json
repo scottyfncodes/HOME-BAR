@@ -1,0 +1,27 @@
+{
+  "id": "kingston-negroni",
+  "name": "Kingston Negroni",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/kingston-negroni-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange slice"
+}

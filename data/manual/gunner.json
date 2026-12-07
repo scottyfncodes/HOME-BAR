@@ -1,0 +1,34 @@
+{
+  "id": "gunner",
+  "name": "Gunner",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Gunner_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "ginger-beer",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-ale",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "lime-cordial",
+      "unit": "splash",
+      "optional": true
+    }
+  ],
+  "corrections": [
+    "Wikipedia gives equal parts ginger beer and ginger ale; set here at 120 ml each."
+  ]
+}

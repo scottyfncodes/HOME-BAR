@@ -1,0 +1,38 @@
+{
+  "id": "pink-lady",
+  "name": "Pink Lady",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/pink-lady"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 30,
+      "unit": "ml",
+      "note": "One egg white."
+    }
+  ],
+  "garnishText": "brandied cherry"
+}

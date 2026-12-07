@@ -1,0 +1,38 @@
+{
+  "id": "amaretto-sour",
+  "name": "Amaretto Sour",
+  "source": {
+    "name": "Jeffrey Morgenthaler",
+    "url": "https://jeffreymorgenthaler.com/i-make-the-best-amaretto-sour-in-the-world/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "amaretto",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "bourbon",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "garnishText": "Garnish with lemon peel and brandied cherries."
+}

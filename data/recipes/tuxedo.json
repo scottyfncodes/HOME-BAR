@@ -1,0 +1,41 @@
+{
+  "id": "tuxedo",
+  "name": "Tuxedo",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/tuxedo/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "old-tom-gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 0.5,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 0.25,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with cherry and lemon zest",
+  "corrections": [
+    "Corrected to the IBA recipe: Old Tom gin, half a bar spoon of maraschino and a quarter of absinthe (imported as teaspoons)."
+  ]
+}

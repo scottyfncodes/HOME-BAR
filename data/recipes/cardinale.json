@@ -1,0 +1,26 @@
+{
+  "id": "cardinale",
+  "name": "Cardinale",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/cardinale-negroni/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

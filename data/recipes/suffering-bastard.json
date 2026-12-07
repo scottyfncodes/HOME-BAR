@@ -1,0 +1,37 @@
+{
+  "id": "suffering-bastard",
+  "name": "Suffering Bastard",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/suffering-bastard/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with mint springs and optionally an orange slice as well."
+}

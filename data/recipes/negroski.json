@@ -1,0 +1,27 @@
+{
+  "id": "negroski",
+  "name": "Negroski",
+  "source": {
+    "name": "Difford's Guide",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/1325/milano"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange slice"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aperol-spritz",
+  "name": "Aperol Spritz",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/spritz/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Prosecco"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "splash"
+    }
+  ],
+  "garnishText": "Garnish with a slice of orange.",
+  "corrections": [
+    "Soda water is a splash in the IBA recipe (imported as 30 ml)."
+  ]
+}

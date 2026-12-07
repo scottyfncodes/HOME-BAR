@@ -1,0 +1,33 @@
+{
+  "id": "porto-flip",
+  "name": "Porto Flip",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/porto-flip/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "port",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count",
+      "label": "yolk",
+      "as": "Egg"
+    }
+  ],
+  "garnishText": "Sprinkle with ground nutmeg.",
+  "corrections": [
+    "Port restored from the IBA recipe (imported as red wine)."
+  ]
+}

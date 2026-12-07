@@ -1,0 +1,33 @@
+{
+  "id": "mary-pickford",
+  "name": "Mary Pickford",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/mary-pickford/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Persian dried rose bud"
+}

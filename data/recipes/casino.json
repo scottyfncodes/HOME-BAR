@@ -1,0 +1,33 @@
+{
+  "id": "casino",
+  "name": "Casino",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/casino/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "old-tom-gin",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with lemon zest and a maraschino cherry."
+}

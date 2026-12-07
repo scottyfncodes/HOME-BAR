@@ -1,0 +1,24 @@
+{
+  "id": "death-in-the-afternoon",
+  "name": "Death in the Afternoon",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Death_in_the_Afternoon_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "absinthe",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "unit": "top",
+      "as": "Champagne"
+    }
+  ],
+  "corrections": [
+    "Hemingway's instruction is 'one jigger of absinthe'; a jigger is taken as 45 ml."
+  ]
+}

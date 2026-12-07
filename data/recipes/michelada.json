@@ -1,0 +1,40 @@
+{
+  "id": "michelada",
+  "name": "Michelada",
+  "source": {
+    "name": "The Spruce Eats",
+    "url": "https://www.thespruceeats.com/michelada-mexican-beer-cocktail-2342595"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "beer",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "hot-sauce",
+      "amount": 1,
+      "max": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "soy-sauce",
+      "amount": 1,
+      "max": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "worcestershire",
+      "amount": 1,
+      "max": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Salt the rim of a chilled beer mug by rubbing it with a lime wedge and dipping rim in the coarse salt. Save the lime wedge to squeeze over and drop into finished drink."
+}

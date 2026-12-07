@@ -1,0 +1,25 @@
+{
+  "id": "black-russian",
+  "name": "Black Russian",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/black-russian/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "Measures corrected to the IBA's 50 ml and 20 ml (imported as 60 and 30)."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bramble",
+  "name": "Bramble",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/bramble/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 25,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 12.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-mure",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish optionally with a lemon slice and blackberries."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "vodka-tonic",
+  "name": "Vodka Tonic",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Vodka_tonic"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 100,
+      "unit": "top"
+    }
+  ],
+  "garnishText": "A wedge of lime or lemon.",
+  "corrections": [
+    "Wikipedia gives one part vodka to one to three of tonic; set here at 1:2."
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "fancy-free",
+  "name": "Fancy Free",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/fancy-free/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "tinto-de-verano",
+  "name": "Tinto de Verano",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Tinto_de_verano"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "red-wine",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-lime-soda",
+      "amount": 120,
+      "unit": "ml",
+      "as": "Lemon soda"
+    }
+  ],
+  "garnishText": "Lemon slice.",
+  "corrections": [
+    "Wikipedia gives proportions rather than volumes; scaled here to one serving."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "illegal",
+  "name": "Illegal",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/illegal/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "white-rum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "corrections": [
+    "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+  ]
+}

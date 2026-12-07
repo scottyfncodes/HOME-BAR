@@ -1,0 +1,32 @@
+{
+  "id": "lemon-lime-and-bitters",
+  "name": "Lemon, Lime and Bitters",
+  "aka": [
+    "LLB"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lemon,_lime_and_bitters"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 4,
+      "unit": "dash",
+      "max": 5
+    },
+    {
+      "ingredient": "lime-cordial",
+      "amount": 15,
+      "unit": "ml",
+      "max": 30
+    },
+    {
+      "ingredient": "lemon-lime-soda",
+      "unit": "top",
+      "as": "Clear lemonade"
+    }
+  ],
+  "garnishText": "A slice of lemon or lime."
+}

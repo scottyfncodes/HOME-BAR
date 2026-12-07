@@ -1,0 +1,39 @@
+{
+  "id": "juliet-romeo",
+  "name": "Juliet & Romeo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/juliet-romeo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 3,
+      "unit": "count",
+      "label": "slices"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 1,
+      "unit": "count",
+      "label": "sprigs"
+    }
+  ],
+  "garnishText": "mint leaf, 1 dash of rosewater, 3 dashes of Angostura bitters."
+}

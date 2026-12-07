@@ -1,0 +1,27 @@
+{
+  "id": "adonis",
+  "name": "Adonis",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Adonis_(cocktail)"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "fino-sherry",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Orange zest and peel"
+}

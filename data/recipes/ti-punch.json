@@ -1,0 +1,30 @@
+{
+  "id": "ti-punch",
+  "name": "Ti’ Punch",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/ti-punch"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rhum-agricole",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime",
+      "unit": "text",
+      "label": "A coin-sized slice",
+      "as": "Lime"
+    }
+  ],
+  "corrections": [
+    "The lime is a small disc cut from the side of the fruit, not a whole lime as imported."
+  ]
+}

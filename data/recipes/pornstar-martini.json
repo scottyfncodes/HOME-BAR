@@ -1,0 +1,53 @@
+{
+  "id": "pornstar-martini",
+  "name": "Pornstar Martini",
+  "aka": [
+    "Passion Fruit Martini"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Porn_star_martini"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vanilla-vodka",
+      "amount": 40,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "vodka",
+          "note": "Plain vodka works; the vanilla sugar carries the note."
+        }
+      ]
+    },
+    {
+      "ingredient": "passion-fruit-liqueur",
+      "amount": 10,
+      "unit": "ml",
+      "as": "Passoã"
+    },
+    {
+      "ingredient": "passion-fruit-puree",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 2,
+      "unit": "barspoon",
+      "as": "Vanilla sugar"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "unit": "text",
+      "label": "A shot glass on the side",
+      "as": "Champagne",
+      "optional": true
+    }
+  ],
+  "garnishText": "Half a passion fruit on top",
+  "corrections": [
+    "Replaced with the recipe on Wikipedia: the imported version had no passion fruit purée."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "sunflower",
+  "name": "Sunflower",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/sunflower-gin-elderflower-cocktail-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "unit": "rinse"
+    }
+  ],
+  "garnishText": "Garnish with a lemon twist"
+}

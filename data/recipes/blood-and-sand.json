@@ -1,0 +1,32 @@
+{
+  "id": "blood-and-sand",
+  "name": "Blood and Sand",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/blood-and-sand-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange peel"
+}

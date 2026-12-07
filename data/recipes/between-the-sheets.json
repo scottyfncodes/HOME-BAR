@@ -1,0 +1,32 @@
+{
+  "id": "between-the-sheets",
+  "name": "Between the Sheets",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/between-the-sheets/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ]
+}

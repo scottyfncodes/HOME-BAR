@@ -1,0 +1,31 @@
+{
+  "id": "nuclear-daiquiri",
+  "name": "Nuclear Daiquiri",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/nuclear-daiquiri/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "overproof-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ]
+}

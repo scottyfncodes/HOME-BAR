@@ -1,0 +1,39 @@
+{
+  "id": "hemingway-daiquiri",
+  "name": "Hemingway Daiquiri",
+  "aka": [
+    "Hemingway Special",
+    "Papa Doble"
+  ],
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/hemingway-special/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "White rum restored (imported as dark rum)."
+  ]
+}

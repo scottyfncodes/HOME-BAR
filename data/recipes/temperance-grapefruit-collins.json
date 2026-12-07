@@ -1,0 +1,31 @@
+{
+  "id": "temperance-grapefruit-collins",
+  "name": "Temperance Grapefruit Collins",
+  "source": {
+    "name": "Bar Pretending",
+    "url": "https://barpretending.com/spirit-free/temperance-grapefruit-collins"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with a half-wheel of grapefruit."
+}

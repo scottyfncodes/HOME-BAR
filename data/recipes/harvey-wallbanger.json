@@ -1,0 +1,27 @@
+{
+  "id": "harvey-wallbanger",
+  "name": "Harvey Wallbanger",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Harvey_Wallbanger"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "galliano",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "long curl of orange peel"
+}

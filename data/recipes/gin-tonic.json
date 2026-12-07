@@ -1,0 +1,25 @@
+{
+  "id": "gin-tonic",
+  "name": "Gin and Tonic",
+  "aka": [
+    "G&T"
+  ],
+  "source": {
+    "name": "A Couple Cooks",
+    "url": "https://www.acouplecooks.com/best-gin-and-tonic/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Any of the following to spice your cocktail: Lime, lemon, cucumber, mint, orange peel, juniper berries, blood orange slice, rosemary"
+}

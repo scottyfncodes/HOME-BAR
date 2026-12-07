@@ -1,0 +1,22 @@
+{
+  "id": "kir",
+  "name": "KIR",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/kir/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "white-wine",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cassis",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ]
+}

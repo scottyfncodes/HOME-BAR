@@ -1,0 +1,39 @@
+{
+  "id": "cosmopolitan",
+  "name": "Cosmopolitan",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/cosmopolitan/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 40,
+      "unit": "ml",
+      "as": "Citron vodka",
+      "note": "The IBA specifies citron vodka; plain vodka is just as common."
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cranberry-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon twist.",
+  "corrections": [
+    "Citron vodka restored from the IBA recipe (imported as plain vodka)."
+  ]
+}

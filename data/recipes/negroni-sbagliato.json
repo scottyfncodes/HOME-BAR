@@ -1,0 +1,28 @@
+{
+  "id": "negroni-sbagliato",
+  "name": "Negroni Sbagliato",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/negroni-sbagliato/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Prosecco"
+    }
+  ],
+  "garnishText": "Orange wheel"
+}

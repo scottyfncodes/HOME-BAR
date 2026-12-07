@@ -1,0 +1,26 @@
+{
+  "id": "batanga",
+  "name": "Batanga",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/la-batanga-from-ghost-donkey/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Citrus salt"
+}

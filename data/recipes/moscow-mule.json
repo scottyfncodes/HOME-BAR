@@ -1,0 +1,31 @@
+{
+  "id": "moscow-mule",
+  "name": "Moscow Mule",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/moscow-mule/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lime slice",
+  "corrections": [
+    "Measures corrected to the IBA's 45 ml vodka and 10 ml lime juice (imported as 60 and 22.5)."
+  ]
+}

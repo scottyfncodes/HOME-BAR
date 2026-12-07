@@ -1,0 +1,33 @@
+{
+  "id": "sex-on-the-beach",
+  "name": "Sex on the Beach",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/sex-on-the-beach/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "peach-liqueur",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cranberry-juice",
+      "amount": 40,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a half orange slice."
+}

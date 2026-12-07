@@ -1,0 +1,68 @@
+{
+  "_about": "Bar Assistant ingredient id -> Home Bar ingredient id. Ids that are identical in both need no entry. An object {id, as} keeps the source's more specific name on the line. null drops the line (ice is not an ingredient here).",
+  "light-rum": "white-rum",
+  "brown-rum": "aged-rum",
+  "bourbon-whiskey": "bourbon",
+  "cask-proof-whiskey": "bourbon",
+  "scotch-whiskey": "scotch",
+  "islay-scotch-whiskey": "islay-scotch",
+  "angostura-aromatic-bitters": "angostura-bitters",
+  "angostura-cocoa-bitters": "chocolate-bitters",
+  "mole-bitters": "chocolate-bitters",
+  "st-germain": "elderflower-liqueur",
+  "cherry-heering": "cherry-liqueur",
+  "chambord": "raspberry-liqueur",
+  "apricot-brandy": "apricot-liqueur",
+  "baileys-irish-cream": "irish-cream",
+  "passoa": "passion-fruit-liqueur",
+  "pimms-1": "pimms",
+  "pernod": "pastis",
+  "fernet-branca": "fernet",
+  "amaro-averna": "averna",
+  "vermouth-bianco": "blanc-vermouth",
+  "cocchi-aperitivo-americano": "cocchi-americano",
+  "sherry": "fino-sherry",
+  "tawny-port": "port",
+  "club-soda": "soda-water",
+  "tonic": "tonic-water",
+  "lemon-soda": "lemon-lime-soda",
+  "grenadine-syrup": "grenadine",
+  "orgeat-syrup": "orgeat",
+  "passionfruit-syrup": "passion-fruit-syrup",
+  "tabasco": "hot-sauce",
+  "worcestershire-sauce": "worcestershire",
+  "pepper": "black-pepper",
+  "chilli-pepper": "chilli",
+  "saline-solution": "saline",
+  "apple-cider-vinegar": "cider-vinegar",
+  "white-peach-puree": "peach-puree",
+  "clamato-juice": "clamato",
+  "vodka-citron": "citron-vodka",
+  "dry-curacao": {
+    "id": "triple-sec",
+    "as": "Orange curaçao"
+  },
+  "crushed-ice": null,
+  "champagne": {
+    "id": "sparkling-wine",
+    "as": "Champagne"
+  },
+  "prosecco": {
+    "id": "sparkling-wine",
+    "as": "Prosecco"
+  },
+  "cointreau": {
+    "id": "triple-sec",
+    "as": "Cointreau"
+  },
+  "orange-curacao": {
+    "id": "triple-sec",
+    "as": "Orange curaçao"
+  },
+  "grand-marnier": {
+    "id": "triple-sec",
+    "as": "Grand Marnier"
+  },
+  "pelinkovac": null,
+  "peach-syrup": null
+}

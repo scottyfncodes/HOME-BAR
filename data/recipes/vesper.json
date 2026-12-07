@@ -1,0 +1,28 @@
+{
+  "id": "vesper",
+  "name": "Vesper",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/vesper/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "vodka",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon zest"
+}

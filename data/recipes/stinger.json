@@ -1,0 +1,23 @@
+{
+  "id": "stinger",
+  "name": "Stinger",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/stinger/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-menthe",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Optional mint leave."
+}

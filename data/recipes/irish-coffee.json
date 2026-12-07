@@ -1,0 +1,32 @@
+{
+  "id": "irish-coffee",
+  "name": "Irish Coffee",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/irish-coffee/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ]
+}

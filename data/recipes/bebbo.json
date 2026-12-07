@@ -1,0 +1,32 @@
+{
+  "id": "bebbo",
+  "name": "Bebbo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/bebbo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Angostura bitters"
+}

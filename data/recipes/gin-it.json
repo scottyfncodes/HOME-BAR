@@ -1,0 +1,27 @@
+{
+  "id": "gin-it",
+  "name": "Gin and It",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/gin-it/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon twist"
+}

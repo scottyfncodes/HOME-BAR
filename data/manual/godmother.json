@@ -1,0 +1,21 @@
+{
+  "id": "godmother",
+  "name": "Godmother",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Godfather_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 35,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaretto",
+      "amount": 35,
+      "unit": "ml"
+    }
+  ]
+}

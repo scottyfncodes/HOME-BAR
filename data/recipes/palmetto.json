@@ -1,0 +1,27 @@
+{
+  "id": "palmetto",
+  "name": "Palmetto",
+  "source": {
+    "name": "Haus Alpenz",
+    "url": "https://alpenz.com/recipe-B5xMGa5Nyp.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with orange peel."
+}

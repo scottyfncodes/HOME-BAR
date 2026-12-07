@@ -1,0 +1,38 @@
+{
+  "id": "skeleton-key",
+  "name": "Skeleton Key",
+  "source": {
+    "name": "A Couple Cooks",
+    "url": "https://www.acouplecooks.com/skeleton-key-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "amount": 90,
+      "max": 150,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 6,
+      "max": 8,
+      "unit": "dash"
+    }
+  ]
+}

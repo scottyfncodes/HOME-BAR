@@ -1,0 +1,27 @@
+{
+  "id": "old-pal",
+  "name": "Old Pal",
+  "source": {
+    "name": "A Couple Cooks",
+    "url": "https://www.acouplecooks.com/old-pal-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon Peel"
+}

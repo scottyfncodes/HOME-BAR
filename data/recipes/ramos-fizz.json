@@ -1,0 +1,60 @@
+{
+  "id": "ramos-fizz",
+  "name": "Ramos Fizz",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/ramos-fizz/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 30,
+      "unit": "ml",
+      "note": "One egg white."
+    },
+    {
+      "ingredient": "orange-flower-water",
+      "amount": 3,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "amount": 2,
+      "unit": "drop"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "corrections": [
+    "Corrected to the IBA recipe: 30 ml syrup, 60 ml cream, three dashes of orange flower water and two drops of vanilla."
+  ]
+}

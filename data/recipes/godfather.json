@@ -1,0 +1,22 @@
+{
+  "id": "godfather",
+  "name": "Godfather",
+  "source": {
+    "name": "A Couple Cooks",
+    "url": "https://www.acouplecooks.com/godfather-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaretto",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon peel."
+}

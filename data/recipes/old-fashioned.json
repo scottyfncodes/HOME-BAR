@@ -1,0 +1,37 @@
+{
+  "id": "old-fashioned",
+  "name": "Old Fashioned",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/old-fashioned/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "whiskey",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Bourbon or rye"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "count",
+      "label": "cube"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "water",
+      "unit": "splash"
+    }
+  ],
+  "garnishText": "Garnish with an orange slice or zest, and a cocktail cherry.",
+  "corrections": [
+    "Corrected to the IBA recipe: 45 ml whiskey, a sugar cube and a little water (imported as 60 ml with syrup and optional orange bitters)."
+  ]
+}

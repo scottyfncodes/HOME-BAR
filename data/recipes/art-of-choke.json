@@ -1,0 +1,43 @@
+{
+  "id": "art-of-choke",
+  "name": "Art of Choke",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/art-of-choke"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 1,
+      "unit": "count",
+      "label": "sprigs"
+    }
+  ],
+  "garnishText": "Mint sprig"
+}

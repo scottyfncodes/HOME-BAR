@@ -1,0 +1,32 @@
+{
+  "id": "horses-neck",
+  "name": "Horse’s Neck",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/horses-neck/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 40,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-ale",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash",
+      "optional": true
+    }
+  ],
+  "garnishText": "Garnish with a rind of one lemon spiral.",
+  "corrections": [
+    "Ginger ale restored from the IBA recipe (imported as ginger beer); the bitters are optional."
+  ]
+}

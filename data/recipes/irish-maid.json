@@ -1,0 +1,38 @@
+{
+  "id": "irish-maid",
+  "name": "Irish Maid",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/irish-maid/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 2,
+      "unit": "count",
+      "label": "slices"
+    }
+  ],
+  "garnishText": "Garnish with a cucumber slice."
+}

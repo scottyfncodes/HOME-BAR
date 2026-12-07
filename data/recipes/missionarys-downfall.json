@@ -1,0 +1,43 @@
+{
+  "id": "missionarys-downfall",
+  "name": "Missionary’s Downfall",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/scotty-schuders-missionarys-downfall/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 15,
+      "unit": "count",
+      "label": "leaves"
+    },
+    {
+      "ingredient": "peach-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "pineapple wedge, bouquet of fresh mint, powdered sugar and an orchid"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "mango-mule",
+  "name": "Mango Mule",
+  "source": {
+    "name": "Against All Grain",
+    "url": "http://againstallgrain.com/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "ginger-beer",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 5,
+      "unit": "count",
+      "label": "slices"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mango-puree",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lime slices"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "left-hand",
+  "name": "Left Hand",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/left-hand/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a maraschino cherry"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "rabo-de-galo",
+  "name": "Rabo de Galo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/rabo-de-galo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cachaca",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime twist"
+}
