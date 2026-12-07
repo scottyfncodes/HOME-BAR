@@ -2,7 +2,8 @@ import { describe, expect, it } from 'vitest';
 import { batchPlan } from '../src/domain/batching.ts';
 import { estimateStrength } from '../src/domain/strength.ts';
 import { formatMeasure, formatVolume } from '../src/domain/units.ts';
-import { arnoldPalmer, boulevardier, frenchSeventyFive, negroni, whiskeySour } from './fixtures.ts';
+import type { Line } from '../src/domain/schema.ts';
+import { arnoldPalmer, boulevardier, drink, frenchSeventyFive, negroni, whiskeySour } from './fixtures.ts';
 
 describe('volumes', () => {
   it.each([
@@ -83,6 +84,28 @@ describe('batching', () => {
     expect(plan.ahead).toEqual(['gin', 'lemon-juice', 'simple-syrup']);
     expect(plan.notes.join(' ')).toMatch(/last moment/);
     expect(plan.notes.join(' ')).toMatch(/citrus fades/i);
+  });
+
+  it('keeps counted things in the glass, and only calls herbs and fruit muddled', () => {
+    const oldFashioned = drink('old-fashioned', [{ ingredient: 'bourbon', amount: 60, unit: 'ml' }, { ingredient: 'sugar', amount: 1, unit: 'count', label: 'cube' }], { method: 'built', ice: 'cubes' });
+    const plan = batchPlan(oldFashioned, 5)!;
+    expect(plan.perGlass).toEqual(['sugar']);
+    expect(plan.notes.join(' ')).not.toMatch(/muddle/i);
+    const flip = drink('flip', [{ ingredient: 'brandy', amount: 45, unit: 'ml' }, { ingredient: 'egg', amount: 1, unit: 'count', label: 'whole' }]);
+    const notes = batchPlan(flip, 4)!.notes.join(' ');
+    expect(notes).toMatch(/Whole egg does not batch/);
+    expect(notes).not.toMatch(/muddle|or leave it out/i);
+  });
+
+  it('puts count labels in the right number', () => {
+    const cube: Line = { ingredient: 'sugar', amount: 1, unit: 'count', label: 'cube' };
+    const sprigs: Line = { ingredient: 'mint', amount: 1, unit: 'count', label: 'sprigs' };
+    const leaves: Line = { ingredient: 'mint', amount: 6, unit: 'count', label: 'leaves' };
+    expect(formatMeasure(cube, 'oz', 5)).toBe('5 cubes');
+    expect(formatMeasure(sprigs, 'oz')).toBe('1 sprig');
+    expect(formatMeasure(leaves, 'oz')).toBe('6 leaves');
+    expect(formatMeasure({ ...leaves, amount: 1 }, 'oz')).toBe('1 leaf');
+    expect(formatMeasure({ ingredient: 'egg', amount: 2, unit: 'count', label: 'whole' }, 'oz')).toBe('2 whole');
   });
 
   it('ignores optional lines', () => {

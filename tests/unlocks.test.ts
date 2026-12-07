@@ -25,10 +25,11 @@ describe('Expand Your Bar', () => {
     expect(find(suggestPurchases(['white-rum', 'sugar'], LIBRARY), 'lime')?.unlocks).toEqual(['daiquiri']);
   });
 
-  it('recommends the usual bottle of a family, and credits rarer kinds only with what they add', () => {
+  it('reports the true count for every kind, and says what a rarer kind adds beyond the usual bottle', () => {
     const list = suggestPurchases(['campari', 'sweet-vermouth', 'dry-vermouth', 'orange-bitters'], LIBRARY);
-    expect(find(list, 'london-dry-gin')?.unlocks).toEqual(['negroni']);
-    expect(find(list, 'old-tom-gin')?.unlocks).toEqual(['tuxedo']);
+    expect(find(list, 'london-dry-gin')).toMatchObject({ unlocks: ['negroni'], adds: 1 });
+    expect(find(list, 'old-tom-gin')).toMatchObject({ unlocks: ['negroni', 'tuxedo'], adds: 1 });
+    expect(find(list, 'navy-strength-gin')).toMatchObject({ unlocks: ['negroni'], adds: 0 });
   });
 
   it('leaves out what is already owned and what no recipe uses', () => {

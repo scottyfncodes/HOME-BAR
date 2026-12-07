@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { CATEGORIES, INGREDIENTS, type IngredientDef } from '../domain/ingredients.ts';
 import { LIBRARY } from '../data/library.ts';
 import { createMatcher } from '../domain/matching.ts';
-import { dispatch } from '../store/app.ts';
+import { dispatch, store } from '../store/app.ts';
 import { actions } from '../store/store.ts';
 import { Mark } from '../ui/Brand.tsx';
 import { Icon } from '../ui/Icon.tsx';
@@ -46,6 +46,7 @@ export function Welcome() {
       <header className="welcome__head">
         <p className="welcome__brand"><Mark /><span>Home <em>Bar</em></span></p>
         <h1 data-ready="">What is on your shelf?</h1>
+        {store.rejected() !== null && <p className="note note--warn">What this browser had saved for Home Bar could not be read. A copy has been kept; you can save it as a file from About once you are in.</p>}
         <p className="lead">Tick what you have and Home Bar shows the cocktails you can pour tonight. Near enough is fine; you can change it any time.</p>
         <button type="button" className="btn btn--quiet" aria-pressed={usualOn} onClick={tickUsual}>
           <Icon name={usualOn ? 'check' : 'plus'} size={20} />Tick the usual bottles

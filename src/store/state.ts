@@ -3,7 +3,10 @@
  * It lives in the browser (see store.ts). There is no account and no server.
  */
 import { z } from 'zod';
-import { CATEGORIES, hasIngredient } from '../domain/ingredients.ts';
+import { CATEGORIES, hasIngredient, ingredient, isStockable } from '../domain/ingredients.ts';
+
+// The site's content policy forbids eval; without this zod probes for it on every load.
+z.config({ jitless: true });
 
 const categoryIds = CATEGORIES.map((c) => c.id) as [string, ...string[]];
 
@@ -39,11 +42,11 @@ export function initialState(units: AppState['units'] = 'oz'): AppState {
   return { version: 1, onboarded: false, bar: [], custom: [], shopping: [], units, favorites: [], wantToTry: [], made: [], notes: {}, adjustments: {} };
 }
 
-/** Parse stored or imported data. Unknown ingredient ids are dropped rather than trusted. */
+/** Parse stored or imported data. Ids that are not something a shelf can hold are dropped rather than trusted. */
 export function parseState(raw: unknown): AppState {
   const state = stateSchema.parse(raw);
   const custom = new Map(state.custom.map((c) => [c.id, c]));
-  const known = (id: string) => hasIngredient(id) || custom.has(id);
+  const known = (id: string) => (hasIngredient(id) ? isStockable(ingredient(id)) : custom.has(id));
   return {
     ...state,
     custom: state.custom.map((c) => (c.countsAs && !hasIngredient(c.countsAs) ? { ...c, countsAs: undefined } : c)),

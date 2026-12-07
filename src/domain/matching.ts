@@ -42,7 +42,8 @@ export interface CocktailMatch {
 
 export interface Matcher {
   have(id: string): Have | null;
-  line(line: Line, recipe: Cocktail): LineMatch;
+  /** `taken` holds bottles already standing in for another line of the same recipe. */
+  line(line: Line, recipe: Cocktail, taken?: ReadonlySet<string>): LineMatch;
   cocktail(recipe: Cocktail): CocktailMatch;
 }
 
@@ -70,7 +71,7 @@ export function createMatcher(owned: Iterable<string>): Matcher {
     return result;
   }
 
-  function line(l: Line, recipe: Cocktail): LineMatch {
+  function line(l: Line, recipe: Cocktail, taken?: ReadonlySet<string>): LineMatch {
     const got = have(l.ingredient);
     if (got) return { status: 'have', ...got };
     if (!l.strict) {
@@ -79,15 +80,21 @@ export function createMatcher(owned: Iterable<string>): Matcher {
         ...(l.subs ?? []).map((s) => ({ use: [s.use], note: s.note ?? 'Named by the source as a stand-in.' })),
         ...substitutionsFor(l.ingredient),
       ];
-      // Never stand in with something the recipe already calls for: that changes the drink twice over.
-      const option = options.find((o) => o.use.every((u) => have(u) && !elsewhere.has(u)));
+      // Never stand in with something the recipe already calls for, or with a bottle already
+      // standing in for another line: that changes the drink twice over.
+      const option = options.find((o) => o.use.every((u) => have(u) && !elsewhere.has(u) && !taken?.has(u)));
       if (option) return { status: 'swap', using: option.use, note: option.note };
     }
     return { status: 'missing' };
   }
 
   function cocktail(recipe: Cocktail): CocktailMatch {
-    const lines = recipe.lines.map((l) => line(l, recipe));
+    const taken = new Set<string>();
+    const lines = recipe.lines.map((l) => {
+      const m = line(l, recipe, taken);
+      if (m.status === 'swap' && !l.optional) m.using.forEach((u) => taken.add(u));
+      return m;
+    });
     const required = recipe.lines.map((l, i) => ({ l, m: lines[i]! })).filter(({ l }) => !l.optional);
     const missing = required.filter(({ m }) => m.status === 'missing').map(({ l }) => l.ingredient);
     const swaps = required.flatMap(({ l, m }) => (m.status === 'swap' ? [{ want: l.ingredient, using: m.using, note: m.note }] : []));

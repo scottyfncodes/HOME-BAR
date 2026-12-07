@@ -13,6 +13,7 @@ const REJECTED_KEY = 'home-bar/v1.rejected';
 export interface StorageLike {
   getItem(key: string): string | null;
   setItem(key: string, value: string): void;
+  removeItem(key: string): void;
 }
 
 export interface Store {
@@ -23,6 +24,9 @@ export interface Store {
   reload(): void;
   /** False when the browser refused to save (private mode, full disk). The app keeps working in memory. */
   persisted(): boolean;
+  /** Saved data that could not be read and was set aside, as it was found; null when there is none. */
+  rejected(): string | null;
+  discardRejected(): void;
 }
 
 const toggle = (list: string[], id: string) => (list.includes(id) ? list.filter((x) => x !== id) : [...list, id]);
@@ -42,7 +46,8 @@ export function createStore(storage: StorageLike | null, defaultUnits: AppState[
       return parseState(JSON.parse(raw));
     } catch {
       // Unreadable data is set aside, not destroyed, and the app starts clean.
-      try { storage?.setItem(REJECTED_KEY, raw); } catch { /* nothing more to do */ }
+      // An earlier set-aside copy is the older, more likely real one: keep it.
+      try { if (storage?.getItem(REJECTED_KEY) == null) storage?.setItem(REJECTED_KEY, raw); } catch { /* nothing more to do */ }
       return initialState(defaultUnits);
     }
   }
@@ -74,6 +79,12 @@ export function createStore(storage: StorageLike | null, defaultUnits: AppState[
       emit();
     },
     persisted: () => saved && storage !== null,
+    rejected() {
+      try { return storage?.getItem(REJECTED_KEY) ?? null; } catch { return null; }
+    },
+    discardRejected() {
+      try { storage?.removeItem(REJECTED_KEY); } catch { /* nothing more to do */ }
+    },
   };
 }
 

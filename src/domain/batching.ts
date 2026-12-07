@@ -21,6 +21,8 @@ export interface BatchPlan {
 const FRESH_CITRUS = new Set(['lemon-juice', 'lime-juice', 'orange-juice', 'grapefruit-juice']);
 const FOAMERS = new Set(['egg-white', 'aquafaba', 'egg']);
 const DAIRY = new Set(['cream', 'milk']);
+/** Things that are muddled or dropped in whole, and so belong in the glass, fresh. */
+const FRESH = new Set(['herbs', 'juices']);
 
 /** Guidance from four servings up; below that, making them one or two at a time is the better advice. */
 export const BATCH_FROM = 4;
@@ -39,8 +41,10 @@ export function batchPlan(recipe: Cocktail, servings: number): BatchPlan | null 
 
   const fizzy = required.filter((l) => ingredient(l.ingredient).carbonated);
   const foamers = required.filter((l) => FOAMERS.has(l.ingredient));
-  const muddled = required.filter((l) => l.unit === 'count' || l.unit === 'text');
-  const still = required.filter((l) => !fizzy.includes(l) && !foamers.includes(l) && !muddled.includes(l));
+  // Counted and free-text lines (a sugar cube, a salt rim, a sprig) and rinses are done glass by glass.
+  const byGlass = required.filter((l) => !foamers.includes(l) && !fizzy.includes(l) && (l.unit === 'count' || l.unit === 'text' || l.unit === 'rinse'));
+  const muddled = byGlass.filter((l) => l.ingredient !== 'salt' && FRESH.has(ingredient(l.ingredient).category));
+  const still = required.filter((l) => !fizzy.includes(l) && !foamers.includes(l) && !byGlass.includes(l));
 
   const stillMl = still.reduce((sum, l) => sum + lineVolume(l), 0) * servings;
   const hot = recipe.family === 'toddy' || recipe.glass === 'mug';
@@ -50,21 +54,24 @@ export function batchPlan(recipe: Cocktail, servings: number): BatchPlan | null 
   const pourMl = Math.round(((stillMl + waterMl) / servings) / 5) * 5;
 
   if (waterMl > 0) {
-    notes.push(`Stir in ${waterMl} ml of cold water: it stands in for the ice melt of ${recipe.method === 'shaken' ? 'shaking' : 'stirring'}. Chill the batch for at least two hours, then pour without ice in the shaker.`);
+    notes.push(`The cold water stands in for the ice melt of ${recipe.method === 'shaken' ? 'shaking' : 'stirring'}. Chill the batch for at least two hours, then pour without ice in the shaker.`);
   } else if (recipe.method === 'built' || recipe.method === 'swizzled') {
     notes.push('Mix the still ingredients in a jug and keep it cold; the ice in each glass does the diluting.');
   }
   if (hot) notes.push('Keep the batch hot in a pan or a flask rather than reheating it; add the spirit off the heat.');
   if (fizzy.length) notes.push('Anything sparkling goes into each glass at the last moment, never into the batch, or it goes flat.');
   if (still.some((l) => FRESH_CITRUS.has(l.ingredient))) notes.push('Fresh citrus fades: squeeze it the same day and mix the batch no more than four hours ahead.');
-  if (foamers.length) notes.push('Egg white does not batch. Shake each serving with its share of the batch and a fresh white, or leave it out.');
+  if (foamers.length) {
+    const egg = foamers[0]!.ingredient === 'egg' ? (foamers[0]!.label === 'yolk' ? 'egg yolk' : 'whole egg') : ingredient(foamers[0]!.ingredient).name.toLowerCase();
+    notes.push(`${egg[0]!.toUpperCase()}${egg.slice(1)} does not batch. Shake each serving with its share of the batch and fresh ${egg}${egg === 'egg white' || egg === 'aquafaba' ? ', or leave it out' : ''}.`);
+  }
   if (still.some((l) => DAIRY.has(l.ingredient))) notes.push('Cream can split when it sits with citrus or spirit: add it just before serving and shake those servings briefly.');
   if (muddled.length) notes.push('Muddle fresh herbs and fruit in each glass (or in the jug just before serving) so they stay bright.');
   if (recipe.method === 'shaken' && !foamers.length && waterMl > 0) notes.push('For the texture of a shaken drink, give each pour a few seconds in a shaker with one or two ice cubes.');
 
   return {
     ahead: still.map((l) => l.ingredient),
-    perGlass: [...muddled, ...foamers, ...fizzy].map((l) => l.ingredient),
+    perGlass: [...byGlass, ...foamers, ...fizzy].map((l) => l.ingredient),
     waterMl,
     pourMl,
     notes,

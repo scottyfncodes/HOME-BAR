@@ -4,7 +4,7 @@ import { actions, createStore, STORAGE_KEY, type StorageLike } from '../src/stor
 
 function memory(seed: Record<string, string> = {}): StorageLike & { data: Record<string, string> } {
   const data = { ...seed };
-  return { data, getItem: (k) => data[k] ?? null, setItem: (k, v) => { data[k] = v; } };
+  return { data, getItem: (k) => data[k] ?? null, setItem: (k, v) => { data[k] = v; }, removeItem: (k) => { delete data[k]; } };
 }
 
 describe('the store', () => {
@@ -33,13 +33,27 @@ describe('the store', () => {
     const store = createStore(storage);
     expect(store.get()).toEqual(initialState());
     expect(storage.data['home-bar/v1.rejected']).toBe('{"version":7,"bar":"gin"}');
+    expect(store.rejected()).toBe('{"version":7,"bar":"gin"}');
+  });
+
+  it('never overwrites an earlier set-aside copy, and lets it be discarded', () => {
+    const storage = memory({ [STORAGE_KEY]: 'broken again', 'home-bar/v1.rejected': 'the first copy' });
+    const store = createStore(storage);
+    expect(store.rejected()).toBe('the first copy');
+    store.discardRejected();
+    expect(store.rejected()).toBeNull();
   });
 
   it('keeps working in memory when the browser refuses to save', () => {
-    const store = createStore({ getItem: () => null, setItem: () => { throw new Error('QuotaExceeded'); } });
+    const store = createStore({ getItem: () => null, setItem: () => { throw new Error('QuotaExceeded'); }, removeItem: () => {} });
     store.set(actions.toggleBar('campari'));
     expect(store.get().bar).toEqual(['campari']);
     expect(store.persisted()).toBe(false);
+  });
+
+  it('drops ids that are not something a shelf can hold', () => {
+    const s = parseState({ ...initialState(), bar: ['gin', 'lime-juice', 'campari'] });
+    expect(s.bar).toEqual(['campari']);
   });
 
   it('drops ingredient ids it does not know', () => {

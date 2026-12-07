@@ -72,6 +72,14 @@ describe('substitutions', () => {
     const m = createMatcher(['rye-whiskey']).cocktail(both);
     expect(m.lines[0]).toEqual({ status: 'missing' });
   });
+
+  it('will not let one bottle stand in for two lines', () => {
+    const grog = drink('grog', [ml('jamaican-rum', 30), ml('aged-rum', 30), ml('lime-juice', 20)]);
+    const m = createMatcher(['dark-rum', 'lime']).cocktail(grog);
+    expect(m.lines.filter((l) => l.status === 'swap')).toHaveLength(1);
+    expect(m.missing).toHaveLength(1);
+    expect(m.bucket).toBe('almost');
+  });
 });
 
 describe('buckets', () => {

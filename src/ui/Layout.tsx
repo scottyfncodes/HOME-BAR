@@ -32,11 +32,14 @@ export function Layout() {
   const section = sectionOf(location.pathname, (location.state as { from?: string } | null)?.from);
 
   // A new page starts at its top, with focus on the page; Back keeps the browser's restored position.
+  // Only a change of page counts: a search or filter rewriting the query string must not steal focus.
+  const arrivedBy = useRef(type);
+  arrivedBy.current = type;
   useEffect(() => {
-    if (type === 'POP') return;
+    if (arrivedBy.current === 'POP') return;
     window.scrollTo(0, 0);
     main.current?.focus({ preventScroll: true });
-  }, [location.pathname, type]);
+  }, [location.pathname]);
 
   if (welcome) return <main id="main" className="solo"><Outlet /><div id="live" className="vh" role="status" aria-live="polite" /></main>;
 

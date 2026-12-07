@@ -15,6 +15,11 @@ export interface Unlock {
   unlocks: string[];
   /** Drinks left exactly one ingredient short afterwards that are further away today. */
   bringsCloser: string[];
+  /**
+   * How many of those the family's usual bottle would not open on its own. Equal to
+   * `unlocks.length` except for a less usual kind of a family the shelf has none of.
+   */
+  adds: number;
   /** How many library recipes can use it at all: the measure of versatility. */
   usedIn: number;
 }
@@ -49,9 +54,10 @@ function readyIds(owned: Iterable<string>, library: readonly Cocktail[]): { read
 }
 
 /**
- * Ranked suggestions. A family's less usual kinds (Old Tom gin when there is no gin at
- * all) are credited only with what they add beyond the usual bottle, so the advice for
- * an empty shelf is "London dry gin", not the rarest gin that happens to count as one.
+ * Ranked suggestions. `unlocks` is always the true count for that one purchase. A family's
+ * less usual kinds (Old Tom gin when there is no gin at all) also carry `adds`, what they
+ * open beyond the usual bottle, so advice can lead with "London dry gin" rather than the
+ * rarest gin that happens to count as one.
  */
 export function suggestPurchases(owned: Iterable<string>, library: readonly Cocktail[]): Unlock[] {
   const bar = new Set(owned);
@@ -63,20 +69,21 @@ export function suggestPurchases(owned: Iterable<string>, library: readonly Cock
     const usedIn = usesOf(def.id, library).length;
     if (usedIn === 0) continue;
 
-    let baseline = now;
-    let withIt = [...bar, def.id];
+    const after = readyIds([...bar, def.id], library);
+    const unlocks = [...after.ready].filter((id) => !now.ready.has(id));
+    let adds = unlocks.length;
     const family = def.parent ? ingredient(def.parent) : undefined;
     const usual = family?.family ? family.usual : undefined;
     if (usual && usual !== def.id && !bar.has(usual) && !kindsOf(family!.id).some((k) => bar.has(k))) {
-      baseline = readyIds([...bar, usual], library);
-      withIt = [...bar, usual, def.id];
+      const withUsual = readyIds([...bar, usual], library).ready;
+      adds = unlocks.filter((id) => !withUsual.has(id)).length;
     }
 
-    const after = readyIds(withIt, library);
     out.push({
       ingredient: def.id,
-      unlocks: [...after.ready].filter((id) => !baseline.ready.has(id)),
-      bringsCloser: [...after.oneAway].filter((id) => !baseline.oneAway.has(id) && !baseline.ready.has(id)),
+      unlocks,
+      bringsCloser: [...after.oneAway].filter((id) => !now.oneAway.has(id) && !now.ready.has(id)),
+      adds,
       usedIn,
     });
   }
@@ -84,6 +91,7 @@ export function suggestPurchases(owned: Iterable<string>, library: readonly Cock
   return out.sort(
     (a, b) =>
       b.unlocks.length - a.unlocks.length ||
+      b.adds - a.adds ||
       b.bringsCloser.length - a.bringsCloser.length ||
       b.usedIn - a.usedIn ||
       ingredient(a.ingredient).name.localeCompare(ingredient(b.ingredient).name),

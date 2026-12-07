@@ -31,7 +31,7 @@ export function Expand() {
   const [all, setAll] = useState(false);
 
   const suggestions = shelf.suggestions();
-  const unlockers = suggestions.filter((u) => u.unlocks.length > 0);
+  const unlockers = suggestions.filter((u) => u.adds > 0);
   const closer = suggestions.filter((u) => u.unlocks.length === 0 && u.bringsCloser.length > 0).slice(0, 8);
   const versatile = [...suggestions].sort((a, b) => b.usedIn - a.usedIn).slice(0, 10);
   const empty = state.bar.length === 0;

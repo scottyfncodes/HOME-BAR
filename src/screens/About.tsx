@@ -13,6 +13,7 @@ export function About() {
   const file = useRef<HTMLInputElement>(null);
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null);
   const [confirming, setConfirming] = useState(false);
+  const [setAside, setSetAside] = useState(() => store.rejected());
   const iba = LIBRARY.filter((c) => c.iba).length;
 
   const say = (ok: boolean, text: string) => { setMessage({ ok, text }); announce(text); };
@@ -24,6 +25,21 @@ export function About() {
     link.click();
     URL.revokeObjectURL(url);
     say(true, 'Saved a copy of your shelf, lists and notes.');
+  };
+  const saveSetAside = () => {
+    if (setAside === null) return;
+    const url = URL.createObjectURL(new Blob([setAside], { type: 'application/json' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'home-bar-unreadable-copy.json';
+    link.click();
+    URL.revokeObjectURL(url);
+    say(true, 'Saved the unreadable copy as a file.');
+  };
+  const discardSetAside = () => {
+    store.discardRejected();
+    setSetAside(null);
+    say(true, 'The unreadable copy is gone.');
   };
   const importData = async (picked: File | undefined) => {
     if (!picked) return;
@@ -70,6 +86,15 @@ export function About() {
           <p>Your shelf, lists, log and notes are kept on this device only. There is no account, nothing is sent anywhere, and Home Bar works without a connection once it has loaded.</p>
           {!store.persisted() && <p className="note note--warn">This browser is not letting Home Bar save, so changes will be lost when the tab closes.</p>}
         </div>
+        {setAside !== null && (
+          <div className="prose">
+            <p className="note note--warn">What this browser had saved for Home Bar could not be read, so the app started fresh. The unreadable copy has been kept.</p>
+            <p className="actions">
+              <button type="button" className="btn btn--quiet" onClick={saveSetAside}>Save that copy as a file</button>
+              <button type="button" className="btn btn--quiet" onClick={discardSetAside}>Discard it</button>
+            </p>
+          </div>
+        )}
         <p className="actions">
           <button type="button" className="btn btn--quiet" onClick={exportData}>Save a backup</button>
           <button type="button" className="btn btn--quiet" onClick={() => file.current?.click()}>Restore a backup</button>

@@ -42,6 +42,13 @@ export function formatVolume(ml: number, system: UnitSystem): string {
 
 const plural = (n: number, one: string, many: string) => (n > 1 ? many : one);
 
+/** A count label ("sprigs", "cube", "leaves") in the number the amount calls for. */
+function counted(n: number, label: string): string {
+  if (/whole$/.test(label)) return label;
+  const one = label.replace(/leaves$/, 'leaf').replace(/s$/, '');
+  return n > 1 ? one.replace(/leaf$/, 'leave') + 's' : one;
+}
+
 /**
  * The measure column for a line: "1½ oz", "2 dashes", "6 leaves", "Top up".
  * `servings` multiplies everything that can be multiplied.
@@ -60,7 +67,7 @@ export function formatMeasure(line: Line, system: UnitSystem, servings = 1): str
     case 'barspoon': return range((n) => `${fraction(n, HALVES)} ${plural(n, 'bar spoon', 'bar spoons')}`);
     case 'tsp': return range((n) => `${fraction(n, HALVES)} tsp`);
     case 'pinch': return range((n) => `${fraction(n, HALVES)} ${plural(n, 'pinch', 'pinches')}`);
-    case 'count': return range((n) => `${fraction(n, HALVES)}${line.label ? ' ' + line.label : ''}`);
+    case 'count': return range((n) => `${fraction(n, HALVES)}${line.label ? ' ' + counted(n, line.label) : ''}`);
     case 'top': return amount === undefined ? 'Top up' : `Top up, about ${formatVolume(amount, system)}`;
     case 'float': return amount === undefined ? 'Float' : `Float ${formatVolume(amount, system)}`;
     case 'rinse': return 'Rinse';

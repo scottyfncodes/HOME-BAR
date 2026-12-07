@@ -100,7 +100,7 @@ export function Make() {
 
 /** The best next bottles, as a slip tucked into the page. Every number is computed from the shelf. */
 function ExpandSlip({ shelf }: { shelf: Shelf }) {
-  const top = shelf.suggestions().filter((u) => u.unlocks.length > 0).slice(0, 3);
+  const top = shelf.suggestions().filter((u) => u.adds > 0).slice(0, 3);
   if (top.length === 0) return null;
   return (
     <section className="slip">

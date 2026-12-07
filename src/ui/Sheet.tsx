@@ -1,4 +1,4 @@
-import { useEffect, useRef, type ReactNode } from 'react';
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from 'react';
 import { Icon } from './Icon.tsx';
 
 /** A slip of paper over the page: a native modal dialog, so focus and Escape are handled by the browser. */
@@ -10,6 +10,11 @@ export function Sheet({ open, onClose, title, children, footer }: { open: boolea
     if (open && !dialog.open) dialog.showModal();
     if (!open && dialog.open) dialog.close();
   }, [open]);
+  // A sheet removed while open must still close, or the browser never hands focus back.
+  useLayoutEffect(() => {
+    const dialog = ref.current;
+    return () => { if (dialog?.open) dialog.close(); };
+  }, []);
   return (
     <dialog ref={ref} className="sheet" aria-label={title} onClose={onClose} onClick={(e) => { if (e.target === ref.current) onClose(); }}>
       {open && (
