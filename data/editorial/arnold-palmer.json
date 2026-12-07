@@ -1,0 +1,25 @@
+{
+  "id": "arnold-palmer",
+  "description": "Brisk iced tea with just enough lemonade to sweeten and sharpen it. Mixed three to one, the golfer's way, it stays dry and thirst-quenching rather than sugary.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the unsweetened iced tea, then the lemonade.",
+    "Stir briefly to combine.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bright", "dry"],
+  "era": "modern-classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "Named after the American golfer Arnold Palmer, who often ordered it. In a 2012 ESPN documentary he traced the spread of the name to the late 1960s in Palm Springs, California, where a woman who overheard his lunch order asked for that Arnold Palmer drink too. He preferred three parts unsweetened tea to one part lemonade.",
+    "source": "https://en.wikipedia.org/wiki/Arnold_Palmer_(drink)"
+  }
+}

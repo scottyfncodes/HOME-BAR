@@ -1,0 +1,60 @@
+/* Home Bar: The Handbook. Tokens from the approved creative direction (art-direction/). */
+@font-face { font-family: "Fraunces"; src: url("/fonts/fraunces-normal-100-900.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Fraunces"; src: url("/fonts/fraunces-italic-100-900.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Instrument Sans"; src: url("/fonts/instrument-sans-normal-400-700.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  /* Palette: each colour has one job. */
+  --paper: #f4ecdb;      /* the page */
+  --card: #fbf6ea;       /* slips, sheets, fields, the tab bar */
+  --ink: #2b2622;        /* reading text */
+  --muted: #6b6157;      /* supporting text */
+  --ox: #7a1f2b;         /* the count, links, the primary action, the stamp */
+  --ox-deep: #641823;
+  --olive: #56612f;      /* "you have this", alcohol-free */
+  --amber: #b9792a;      /* markers and ratings; never body text */
+  --amber-ink: #85520f;  /* amber when it has to be read */
+  --tint: #eadfc6;       /* plate discs, pressed rows */
+  --rule: rgb(43 38 34 / 16%);
+  --rule-strong: rgb(43 38 34 / 34%);
+  --liquid: #d9952f;
+  --rind: #8a9150;
+  --flesh: #d6d99c;
+
+  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* One type scale. */
+  --t-xs: 12.5px;
+  --t-s: 14px;
+  --t-m: 15px;
+  --t-base: 16px;
+  --t-l: 18px;
+  --t-xl: 21px;
+  --t-2xl: 24px;
+  --t-3xl: 31px;
+  --t-4xl: 40px;
+
+  /* One spacing scale. */
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s7: 32px;
+  --s8: 40px;
+  --s9: 56px;
+
+  --radius: 6px;
+  --gutter: 20px;
+  --tap: 44px;
+  --fast: 120ms;
+  --move: 220ms;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+
+@media (min-width: 1000px) {
+  :root { --gutter: 56px; }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "black-russian",
+  "description": "Vodka and coffee liqueur over ice, and nothing else. Dark, sweet and strong, like cold espresso with intent: a two-bottle drink for the end of the night.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the vodka and coffee liqueur.",
+    "Stir gently for about 10 seconds, until cold."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "duo",
+  "flavors": ["coffee", "sweet", "boozy"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#3a2418", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "First appeared in 1949 and is ascribed to Gustave Tops, a Belgian barman, who created it at the Hotel Metropole in Brussels in honor of Perle Mesta, then the United States ambassador to Luxembourg. The name comes from the vodka, a typically Russian spirit, and the blackness of the coffee liqueur.",
+    "source": "https://en.wikipedia.org/wiki/Black_Russian"
+  }
+}

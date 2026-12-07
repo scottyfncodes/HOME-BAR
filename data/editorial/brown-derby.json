@@ -1,0 +1,25 @@
+{
+  "id": "brown-derby",
+  "description": "Honey bridges bourbon and grapefruit here, and the result is lighter and fresher than whiskey drinks usually are. Tart enough to wake you up at brunch, gentle enough not to make you wince.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, grapefruit juice, honey syrup and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain through a fine strainer into the chilled coupe.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "sweet"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Grapefruit twist", "ingredient": "grapefruit" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "grapefruit" },
+  "history": {
+    "text": "First listed in cocktail books as the De Rigueur, it takes its name from the Brown Derby, a hat-shaped diner in Los Angeles. It was created in 1930 at the Vendôme Club on Sunset Boulevard, which belonged to Billy Wilkerson, founder of The Hollywood Reporter.",
+    "source": "https://en.wikipedia.org/wiki/Brown_Derby_(cocktail)"
+  }
+}

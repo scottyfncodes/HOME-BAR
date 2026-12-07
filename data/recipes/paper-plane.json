@@ -1,0 +1,32 @@
+{
+  "id": "paper-plane",
+  "name": "Paper Plane",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/paper-plane/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaro-nonino",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "arsenic-and-old-lace",
+  "name": "Arsenic and Old Lace",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/arsenic-and-old-lace/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-violette",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "lemon twist"
+}

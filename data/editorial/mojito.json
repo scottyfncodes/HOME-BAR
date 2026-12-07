@@ -1,0 +1,29 @@
+{
+  "id": "mojito",
+  "description": "Rum, lime and a fistful of mint, lengthened with soda into about the coolest thing you can hold on a hot evening. Go easy with the muddler: bruised mint is fragrant, shredded mint is bitter.",
+  "steps": [
+    "Put the mint, sugar and lime juice in a highball glass and press gently with a muddler to bruise the mint and start dissolving the sugar.",
+    "Add a splash of the soda water and fill the glass with ice.",
+    "Pour in the rum and top with the rest of the soda water.",
+    "Stir lightly, lifting the mint up from the bottom.",
+    "Garnish with a sprig of mint and a slice of lime."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "smash",
+  "flavors": ["minty", "refreshing", "bright"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Lime slice", "ingredient": "lime" }
+  ],
+  "look": { "color": "#eef0d6", "body": "translucent", "garnish": "mint" },
+  "history": {
+    "text": "Havana is its birthplace, though the exact origin is debated. Theories reach back to a remedy of crude cane spirit, lime, sugarcane juice and mint, and to a drink called El Draque linked to Sir Francis Drake. The name may come from mojo, a Cuban lime seasoning, or from mojadito, \"lightly wet\". It is routinely presented as a favorite of Ernest Hemingway, which his biographers doubt.",
+    "source": "https://en.wikipedia.org/wiki/Mojito"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rattlesnake",
+  "description": "Rye, lemon and a silky egg-white head, with a few dashes of absinthe running through it. The anise works as seasoning: the whiskey tastes spicier and the lemon brighter for it.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the rye, lemon juice, simple syrup, absinthe and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Dash Angostura bitters onto the foam and drag a toothpick through them to make a swirl."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "herbal", "rich"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Swirl of Angostura bitters on the foam", "ingredient": "angostura-bitters" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "head": true, "garnish": "bitters" },
+  "riffOn": "whiskey-sour"
+}

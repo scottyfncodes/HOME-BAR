@@ -1,0 +1,32 @@
+{
+  "id": "affinity",
+  "name": "Affinity",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/affinity-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Cherry and lemon twist"
+}

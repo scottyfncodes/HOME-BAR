@@ -1,0 +1,24 @@
+{
+  "id": "blackthorn",
+  "description": "Irish whiskey stirred with both vermouths, bitters and a dash of absinthe that hovers at the edge. Softer than a Manhattan, with a cool anise finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Irish whiskey, dry vermouth, sweet vermouth, Angostura bitters and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "herbal", "dry"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "The Irish whiskey version goes back to Harry Johnson, whose 1900 Bartender's Manual has a Black Thorn of equal parts Irish whiskey and sweet vermouth with dashes of Boker's bitters and absinthe. A sloe gin drink shares the name. The whiskey one fell out of fashion in the later 20th century until Gary Regan featured it in The Joy of Mixology in 2003.",
+    "source": "https://en.wikipedia.org/wiki/Blackthorn_(cocktail)"
+  }
+}

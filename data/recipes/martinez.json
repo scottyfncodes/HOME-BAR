@@ -1,0 +1,33 @@
+{
+  "id": "martinez",
+  "name": "Martinez",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/martinez/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon zest."
+}

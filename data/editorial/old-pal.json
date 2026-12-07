@@ -1,0 +1,26 @@
+{
+  "id": "old-pal",
+  "description": "The lean, dry cousin of the Boulevardier. Rye brings pepper, dry vermouth keeps it crisp, and the Campari has nothing sweet to hide behind. For people who like their bitter drinks bracing.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, dry vermouth and Campari with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a strip of lemon peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "dry", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon peel", "ingredient": "lemon" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "It first appeared in print in Harry MacElhone's Barflies and Cocktails (1927), in an essay by Arthur Moss that also includes the Boulevardier. The drink is credited there to \"Sparrow\", a sports editor for the New York Herald in Paris, and was made with Italian (sweet) vermouth. The dry French vermouth that is now standard shows up in a 1934 recipe.",
+    "source": "https://en.wikipedia.org/wiki/Old_pal"
+  },
+  "riffOn": "boulevardier"
+}

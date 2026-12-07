@@ -1,0 +1,28 @@
+{
+  "id": "negroni",
+  "name": "Negroni",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/negroni/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a half orange slice."
+}

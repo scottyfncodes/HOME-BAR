@@ -1,0 +1,25 @@
+{
+  "id": "virgin-mary",
+  "description": "Everything a Bloody Mary does at brunch, minus the vodka: cold tomato, lemon, heat and salt. Season it like food and adjust until it tastes right to you.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the tomato juice, lemon juice, Worcestershire sauce, hot sauce, celery salt and pepper.",
+    "Stir gently for 10 seconds, taste, and adjust the seasoning.",
+    "Garnish with a celery stick and a lemon wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "savory",
+  "flavors": ["savory", "spiced", "bright"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Celery stick", "ingredient": "celery" },
+    { "text": "Lemon wedge", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#b5391f", "body": "opaque", "garnish": "celery" },
+  "riffOn": "bloody-mary"
+}

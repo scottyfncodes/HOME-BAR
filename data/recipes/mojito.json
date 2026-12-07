@@ -1,0 +1,41 @@
+{
+  "id": "mojito",
+  "name": "Mojito",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/mojito/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 6,
+      "unit": "count",
+      "label": "sprigs"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with sprigs of mint and slice of lime.",
+  "corrections": [
+    "Measures corrected to the IBA's 45 ml rum and 20 ml lime juice."
+  ]
+}

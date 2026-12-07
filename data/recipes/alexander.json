@@ -1,0 +1,28 @@
+{
+  "id": "alexander",
+  "name": "Alexander",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/alexander/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cacao-dark",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Sprinkle ground nutmeg on top."
+}

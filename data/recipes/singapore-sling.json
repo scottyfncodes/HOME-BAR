@@ -1,0 +1,54 @@
+{
+  "id": "singapore-sling",
+  "name": "Singapore Sling",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/singapore-sling/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 7.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with pineapple and maraschino cherry"
+}

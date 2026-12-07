@@ -1,0 +1,24 @@
+{
+  "id": "bees-knees",
+  "description": "A gin sour made with honey instead of sugar, which gives it a floral depth and a softer edge. Simple, sunny and very hard to dislike.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, honey syrup and lemon juice, plus the orange juice if you are using it, hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist, if you like."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "floral", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "The origins are unclear. It was possibly invented by Frank Meier, who became the first head bartender at the Ritz in Paris in 1921, while a 1929 news article attributes it to the American socialite Margaret Brown, the Unsinkable Molly Brown of Titanic fame. The name is Prohibition-era slang for the best.",
+    "source": "https://en.wikipedia.org/wiki/Bee%27s_knees"
+  }
+}

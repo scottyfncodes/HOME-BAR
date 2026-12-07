@@ -1,0 +1,37 @@
+{
+  "id": "tia-mia",
+  "name": "Tia Mia",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/tia-mia-cocktail-recipe-7484869"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

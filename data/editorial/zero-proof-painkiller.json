@@ -1,0 +1,24 @@
+{
+  "id": "zero-proof-painkiller",
+  "description": "Pineapple, orange and coconut shaken until frothy, then topped with tonic to cut the sweetness. Creamy and tropical with a dry, faintly bitter finish and nutmeg on the nose.",
+  "steps": [
+    "Shake the pineapple juice, orange juice and cream of coconut hard with ice for 10 to 12 seconds.",
+    "Strain into a highball glass filled with crushed ice.",
+    "Top with the tonic water.",
+    "Grate nutmeg over the top and tuck in a few pineapple fronds."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": ["tropical", "creamy", "sweet", "fruity"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Freshly grated nutmeg", "ingredient": "nutmeg" },
+    { "text": "Pineapple fronds", "ingredient": "pineapple" }
+  ],
+  "look": { "color": "#e9c55a", "body": "opaque", "garnish": "nutmeg" },
+  "riffOn": "painkiller"
+}

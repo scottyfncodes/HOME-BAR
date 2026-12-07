@@ -1,0 +1,23 @@
+{
+  "id": "saturn",
+  "description": "Proof that tiki does not need rum. Gin carries passion fruit, almond and a little clove spice, lemon keeps it tart, and the whole thing drinks like a sour on holiday.",
+  "steps": [
+    "Cut a long strip of lemon peel, wrap it around a cherry like the rings of a planet and pin it with a pick.",
+    "Shake the gin, lemon juice, passion fruit syrup, orgeat and falernum hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with crushed ice.",
+    "Rest the garnish on top."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "bright", "nutty"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Ring of lemon peel", "ingredient": "lemon" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+}

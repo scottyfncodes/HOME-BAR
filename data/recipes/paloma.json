@@ -1,0 +1,32 @@
+{
+  "id": "paloma",
+  "name": "Paloma",
+  "source": {
+    "name": "Epicurious",
+    "url": "https://www.epicurious.com/recipes/food/views/paloma-cocktail"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-soda",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "garnishText": "Grapefruit wedge or slice"
+}

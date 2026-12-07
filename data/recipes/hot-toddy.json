@@ -1,0 +1,28 @@
+{
+  "id": "hot-toddy",
+  "name": "Hot Toddy",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/hot-toddy/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "water",
+      "amount": 120,
+      "unit": "ml",
+      "as": "Hot water"
+    }
+  ],
+  "garnishText": "lemon wheel and cinnamon stick"
+}

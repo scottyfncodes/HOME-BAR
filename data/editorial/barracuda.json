@@ -1,0 +1,25 @@
+{
+  "id": "barracuda",
+  "description": "Pineapple and gold rum with the vanilla-and-herb sweetness of Galliano, then Prosecco to lighten the lot. Tropical, fizzy and best made for a crowd in a good mood.",
+  "steps": [
+    "Chill a large coupe.",
+    "Shake the gold rum, Galliano, pineapple juice and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Top with the Prosecco.",
+    "Garnish with a wedge of pineapple and a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sparkling",
+  "flavors": ["tropical", "fruity", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Pineapple wedge", "ingredient": "pineapple" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "pineapple" }
+}

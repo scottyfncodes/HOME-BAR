@@ -1,0 +1,24 @@
+{
+  "id": "mint-julep",
+  "description": "Bourbon, mint and sugar under a mountain of crushed ice, sipped slowly while the cup frosts over. It starts out strong and turns sweeter and softer as the ice gives way.",
+  "steps": [
+    "Put the mint, sugar and water in a julep cup and press gently with a muddler to bruise the leaves without tearing them.",
+    "Fill the cup with crushed ice.",
+    "Pour in the bourbon and stir until the outside of the cup frosts.",
+    "Top with more crushed ice and garnish with a mint sprig."
+  ],
+  "glass": "julep",
+  "ice": "crushed",
+  "method": "built",
+  "family": "julep",
+  "flavors": ["minty", "boozy", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "mint" },
+  "history": {
+    "text": "It originated in the Southern United States, probably during the eighteenth century; the earliest known mentions date from 1770. A book by John Davis published in London in 1803 describes it as a dram of spirituous liquor with mint steeped in it, \"taken by Virginians of a morning\". Churchill Downs has promoted it in association with the Kentucky Derby since 1938.",
+    "source": "https://en.wikipedia.org/wiki/Mint_julep"
+  }
+}

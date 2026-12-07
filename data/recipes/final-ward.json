@@ -1,0 +1,32 @@
+{
+  "id": "final-ward",
+  "name": "Final Ward",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/final-ward-cocktail-recipe-last-word-riff/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Cocktail cherry at the bottom of the glass"
+}

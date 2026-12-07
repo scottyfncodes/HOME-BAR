@@ -1,0 +1,20 @@
+{
+  "id": "skeleton-key",
+  "description": "Bourbon and ginger beer made more interesting by elderflower, under a dark float of bitters that seeps down as you drink. Spicy, floral and very easy to like.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the bourbon, elderflower liqueur and lemon juice and stir briefly.",
+    "Top with the ginger beer.",
+    "Dash the Angostura bitters over the surface so they float, and serve without stirring."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "mule",
+  "flavors": ["spiced", "floral", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e8dcae", "body": "cloudy", "accent": "#8e3a22", "accentAt": "top", "garnish": "none" }
+}

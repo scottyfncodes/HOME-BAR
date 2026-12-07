@@ -1,0 +1,25 @@
+{
+  "id": "cosmopolitan",
+  "description": "Tart cranberry and lime with an orange lift, pale pink and colder than it looks. Made properly, with fresh lime, it is a sharp, dry drink and not a sweet one.",
+  "steps": [
+    "Chill a martini glass.",
+    "Shake the vodka, Cointreau, lime juice and cranberry juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled glass.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "fruity", "dry"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Its origin is disputed. Claims include Neal Murray in Minneapolis in 1975 and Cheryl Cook in South Beach, Florida, in the mid-1980s. Toby Cecchini is widely credited with the version that caught on, which he made with citron vodka, Cointreau, fresh lime juice and cranberry juice at The Odeon in New York in the late 1980s.",
+    "source": "https://en.wikipedia.org/wiki/Cosmopolitan_(cocktail)"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "last-word",
+  "description": "Equal parts of four strong personalities, somehow in balance: sharp lime, sweet cherry funk and a wall of Chartreuse herbs. Pungent, bracing and unlike anything else on the shelf.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, green Chartreuse, maraschino and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Drop a cherry into the glass."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["herbal", "bright", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry, dropped into the glass", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#d3d68a", "body": "cloudy", "garnish": "cherry" },
+  "history": {
+    "text": "Detroit Athletic Club archives show it on the menu as early as 1916, when at 35 cents it was the club's most expensive cocktail; its inventor is unknown. Ted Saucier printed the recipe in his 1951 book Bottoms Up!, and in 2003 the Seattle bartender Murray Stenson found it there and put it on the menu at the Zig Zag Café, from where it spread across the country.",
+    "source": "https://en.wikipedia.org/wiki/Last_Word_(cocktail)"
+  }
+}

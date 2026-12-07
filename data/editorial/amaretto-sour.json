@@ -1,0 +1,27 @@
+{
+  "id": "amaretto-sour",
+  "description": "Almond sweetness kept in line by plenty of lemon, with a measure of bourbon for backbone. Nothing like the syrupy version you may remember, and the foam is worth the egg.",
+  "steps": [
+    "If using egg white, shake the amaretto, bourbon, lemon juice, simple syrup and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a strip of lemon peel and a brandied cherry or two."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["nutty", "bright", "sweet"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Lemon peel", "ingredient": "lemon" },
+    { "text": "Brandied cherries", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e2b45a", "body": "cloudy", "head": true, "garnish": "cherry" },
+  "history": {
+    "text": "Introduced in 1974 by the importer of Amaretto di Saronno as two parts amaretto to one part lemon juice, it became popular in the 1980s, when most bartenders used commercial sour mix instead. Imbibe credits the modern form to bartender Jeffrey Morgenthaler, who published a version with cask-strength bourbon, rich simple syrup and egg white in 2012.",
+    "source": "https://en.wikipedia.org/wiki/Amaretto_sour"
+  }
+}

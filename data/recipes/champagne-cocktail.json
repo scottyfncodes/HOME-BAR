@@ -1,0 +1,42 @@
+{
+  "id": "champagne-cocktail",
+  "name": "Champagne Cocktail",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/champagne-cocktail/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Champagne"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "count",
+      "label": "cube"
+    },
+    {
+      "ingredient": "triple-sec",
+      "unit": "text",
+      "label": "A few drops",
+      "as": "Grand Marnier",
+      "optional": true
+    }
+  ],
+  "garnishText": "Garnish with orange zest and maraschino cherry."
+}

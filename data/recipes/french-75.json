@@ -1,0 +1,33 @@
+{
+  "id": "french-75",
+  "name": "French 75",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/french-75/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Champagne"
+    }
+  ]
+}

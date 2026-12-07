@@ -1,0 +1,32 @@
+{
+  "id": "ward-eight",
+  "name": "Ward Eight",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/ward-eight-cocktail-history/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "orange zest"
+}

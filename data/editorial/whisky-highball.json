@@ -1,0 +1,24 @@
+{
+  "id": "whisky-highball",
+  "description": "Whiskey and soda, nothing else, which leaves nowhere to hide: pick a whiskey you like and soda with real fizz. Light, dry and cold enough to drink right through dinner.",
+  "steps": [
+    "Fill a highball glass to the top with ice.",
+    "Pour in the whiskey and stir for 10 seconds to chill it.",
+    "Top with cold soda water, pouring gently down the side of the glass.",
+    "Lift the ice once with a spoon to mix, without stirring out the bubbles."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "dry"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#f0dfa0", "body": "clear", "garnish": "none" },
+  "history": {
+    "text": "The name highball arose in America around 1895 for the Scotch and soda that had lately spread from Britain; C.F. Lawler's The Mixicologist, from that year, describes a high ball as whiskey or brandy with soda. In Japan, where the drink arrived during the American occupation, the word came to mean whisky and soda in particular.",
+    "source": "https://en.wikipedia.org/wiki/Highball"
+  }
+}

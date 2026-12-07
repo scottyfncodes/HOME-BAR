@@ -1,0 +1,20 @@
+{
+  "id": "red-hook",
+  "description": "Maraschino does the job that bitters do in a Manhattan, adding a cherry-pit funk to rye and sweet vermouth. Strong, slightly nutty and drier than it sounds.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, maraschino and sweet vermouth with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "rich", "nutty"],
+  "era": "modern-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "none" },
+  "riffOn": "manhattan"
+}

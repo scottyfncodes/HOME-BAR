@@ -1,0 +1,24 @@
+{
+  "id": "jack-rose",
+  "description": "Blushing pink and sharper than it looks: apple brandy shaken with lemon and grenadine. Autumn in a coupe, and proof that grenadine belongs in more than kids' drinks.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the apple brandy, grenadine and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "bright", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#d9546a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "A 1905 article in the National Police Gazette mentions the drink and credits a New Jersey bartender, Frank J. May, as its creator. Of the several theories about the name, the likeliest is the plainest: it is made with applejack and is rose colored from the grenadine. It was popular in the 1920s and 1930s and turns up in Hemingway's The Sun Also Rises.",
+    "source": "https://en.wikipedia.org/wiki/Jack_Rose_(cocktail)"
+  }
+}

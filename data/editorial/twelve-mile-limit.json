@@ -1,0 +1,20 @@
+{
+  "id": "twelve-mile-limit",
+  "description": "Three spirits in one small glass, held together by lemon and grenadine. It looks like a harmless pink sour and drinks like one too, right up until you stand up.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, rye, cognac, grenadine and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a twist of lemon peel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["boozy", "fruity", "bright"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#d9546a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "adonis",
+  "description": "Nutty dry sherry rounded out with sweet vermouth and a little orange. It has the depth of a stirred whiskey drink at about half the strength, which makes it a fine way to open an evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the dry sherry, sweet vermouth and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of orange peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["nutty", "dry", "herbal"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Created in honor of the 1884 musical Adonis, after the show had run for more than 500 performances on Broadway.",
+    "source": "https://en.wikipedia.org/wiki/Adonis_(cocktail)"
+  }
+}

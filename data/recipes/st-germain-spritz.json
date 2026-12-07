@@ -1,0 +1,28 @@
+{
+  "id": "st-germain-spritz",
+  "name": "St-Germain Spritz",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/the-st-germain-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Champagne"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon twist."
+}

@@ -1,0 +1,32 @@
+{
+  "id": "el-presidente",
+  "name": "El Presidente",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/el-presidente/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 7.5,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ]
+}

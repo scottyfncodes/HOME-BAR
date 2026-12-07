@@ -1,0 +1,28 @@
+{
+  "id": "casino",
+  "description": "Mostly gin, lightly sharpened with lemon and scented with maraschino and orange bitters. Dry, aromatic and stronger than its pale color lets on.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Old Tom gin, maraschino, lemon juice and orange bitters with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist and a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["dry", "bright", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Lemon twist", "ingredient": "lemon" },
+    { "text": "Maraschino cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "cherry" },
+  "history": {
+    "text": "This version of the Casino is first recorded in 1909, in the third edition of Jacob A. Didier's The Reminder.",
+    "source": "https://en.wikipedia.org/wiki/Casino_(cocktail)"
+  }
+}

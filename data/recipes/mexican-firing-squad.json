@@ -1,0 +1,32 @@
+{
+  "id": "mexican-firing-squad",
+  "name": "Mexican Firing Squad",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/mexican-firing-squad/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 5,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a lime wheel."
+}

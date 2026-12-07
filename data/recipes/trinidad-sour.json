@@ -1,0 +1,32 @@
+{
+  "id": "trinidad-sour",
+  "name": "Trinidad Sour",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/trinidad-sour/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

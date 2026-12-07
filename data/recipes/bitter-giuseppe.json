@@ -1,0 +1,32 @@
+{
+  "id": "bitter-giuseppe",
+  "name": "Bitter Giuseppe",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/bitter-giuseppe-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cynar",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 6,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon peel"
+}

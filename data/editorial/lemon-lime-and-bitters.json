@@ -1,0 +1,24 @@
+{
+  "id": "lemon-lime-and-bitters",
+  "description": "Fizzy, sweet and sharp, with a pink blush and a spiced edge from the bitters. The pub soft drink for grown-ups, though the bitters do leave a trace of alcohol in it.",
+  "steps": [
+    "Dash the bitters into a highball glass and swirl to coat the inside.",
+    "Fill the glass with ice and pour in the lime cordial.",
+    "Top with the clear, fizzy lemonade and stir once, gently.",
+    "Garnish with a slice of lemon or lime."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bright", "spiced"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Slice of lemon or lime", "ingredient": "lemon" }],
+  "look": { "color": "#f0a58c", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "Thought to have been invented in Australia in the 1880s, when lime was added to lemonade and bitters, an existing home remedy. It was served as a non-alcoholic alternative to pink gin, and the Australian Broadcasting Corporation has described it as Australia's national drink.",
+    "source": "https://en.wikipedia.org/wiki/Lemon,_lime_and_bitters"
+  }
+}

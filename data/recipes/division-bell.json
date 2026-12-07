@@ -1,0 +1,31 @@
+{
+  "id": "division-bell",
+  "name": "Division Bell",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/division-bell/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

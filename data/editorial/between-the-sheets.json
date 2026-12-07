@@ -1,0 +1,24 @@
+{
+  "id": "between-the-sheets",
+  "description": "What happens to a Sidecar when rum takes half the cognac's place: tart, orangey and noticeably strong. Lighter in flavor than its parent and no weaker for it.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, cognac, triple sec and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "boozy", "fruity"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Usually credited to Harry MacElhone at Harry's New York Bar in Paris in the 1930s, as a derivative of the Sidecar. Competing theories have it created at The Berkeley in about 1921, or in French brothels as an aperitif.",
+    "source": "https://en.wikipedia.org/wiki/Between_the_sheets_(cocktail)"
+  },
+  "riffOn": "sidecar"
+}

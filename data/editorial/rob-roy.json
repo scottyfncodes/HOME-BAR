@@ -1,0 +1,25 @@
+{
+  "id": "rob-roy",
+  "description": "A Manhattan made with Scotch: malty and faintly smoky where the original is spicy, with sweet vermouth smoothing it out. One for a cold evening and a comfortable chair.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, sweet vermouth and Angostura bitters with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with two cherries on a pick."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "rich", "herbal"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Two cocktail cherries on a pick", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "Created in 1894 by a bartender at the Waldorf Astoria in New York and named for the premiere of Rob Roy, an operetta loosely based on the Scottish folk hero. The combination is older than the name: a Manhattan made with Scotch appears in print ten years earlier, in a London bar guide by Charlie Paul.",
+    "source": "https://en.wikipedia.org/wiki/Rob_Roy_(cocktail)"
+  },
+  "riffOn": "manhattan"
+}

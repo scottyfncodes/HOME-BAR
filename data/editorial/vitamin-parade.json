@@ -1,0 +1,21 @@
+{
+  "id": "vitamin-parade",
+  "description": "Carrot juice turns out to be good company for pineapple, lemon and cinnamon, especially with ginger beer on top. Earthy, tangy and gently spiced, and a fine thing to pour at brunch.",
+  "steps": [
+    "Shake the carrot juice, pineapple juice, lemon juice and cinnamon syrup with ice for 10 seconds.",
+    "Strain into a highball glass over fresh ice.",
+    "Top with the ginger beer and stir once, gently.",
+    "Garnish with a wedge of pineapple."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": ["fruity", "spiced", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Pineapple wedge", "ingredient": "pineapple" }],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "pineapple" }
+}

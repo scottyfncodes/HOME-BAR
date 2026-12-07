@@ -1,0 +1,21 @@
+{
+  "id": "canchanchara",
+  "description": "Honey, lime and rum loosened with a little water, somewhere between a Daiquiri and a cold remedy. Soft, sweet-sour and gentler than its strength suggests.",
+  "steps": [
+    "Put the honey, water and lime juice in a rocks glass and stir until the honey dissolves, working the mixture up the sides of the glass.",
+    "Fill the glass with cracked ice.",
+    "Pour in the aguardiente or white rum.",
+    "Stir energetically from the bottom of the glass to the top.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "built",
+  "family": "sour",
+  "flavors": ["sweet", "bright", "refreshing"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 4,
+  "garnish": [{ "text": "Lime wedge", "ingredient": "lime" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lime" }
+}

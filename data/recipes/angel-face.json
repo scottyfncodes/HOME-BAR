@@ -1,0 +1,27 @@
+{
+  "id": "angel-face",
+  "name": "Angel Face",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/angel-face/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "income-tax",
+  "name": "Income Tax",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/bronx-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "dashes angostura bitters\n\norange wedge for garnish"
+}

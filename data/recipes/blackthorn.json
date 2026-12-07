@@ -1,0 +1,37 @@
+{
+  "id": "blackthorn",
+  "name": "Blackthorn",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/blackthorn-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon twist"
+}

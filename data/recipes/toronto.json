@@ -1,0 +1,32 @@
+{
+  "id": "toronto",
+  "name": "Toronto",
+  "source": {
+    "name": "A Couple Cooks",
+    "url": "https://www.acouplecooks.com/toronto-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fernet",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 4,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with an orange peel and serve."
+}

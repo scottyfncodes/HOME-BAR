@@ -1,0 +1,26 @@
+{
+  "id": "ramos-fizz",
+  "description": "Closer to a cloud than a cocktail: gin, citrus and cream shaken until the foam stands above the rim, scented with orange flower water. It asks for strong arms and patience, and repays both at brunch.",
+  "steps": [
+    "Shake the gin, lime juice, lemon juice, simple syrup, cream, egg white, orange flower water and vanilla extract without ice for as long as you can manage; the official instruction is two minutes.",
+    "Add ice and shake hard for up to a minute more.",
+    "Strain into a chilled highball glass with no ice.",
+    "Let it settle for a minute, then pour the soda water slowly into the center so the foam rises above the rim."
+  ],
+  "glass": "highball",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": ["creamy", "floral", "bright"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 3,
+  "minutes": 8,
+  "garnish": [],
+  "look": { "color": "#efe2c8", "body": "opaque", "head": true, "garnish": "none" },
+  "history": {
+    "text": "Henry C. Ramos invented it in 1888 at his Imperial Cabinet Saloon in New Orleans, where it was first called the New Orleans fizz. Before Prohibition its popularity and long mixing time kept more than 20 bartenders at the Imperial busy making nothing else. The Roosevelt Hotel later popularized the drink, helped by Governor Huey Long's fondness for it, and trademarked the name in 1935.",
+    "source": "https://en.wikipedia.org/wiki/Fizz_(cocktail)#Ramos_gin_fizz"
+  },
+  "riffOn": "gin-fizz"
+}

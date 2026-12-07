@@ -1,0 +1,24 @@
+{
+  "id": "paradise",
+  "description": "Gin softened with apricot liqueur and a splash of orange juice. Fruity and gentle rather than sharp, closer to stone fruit than citrus, and at its best in the hour before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, apricot liqueur and orange juice hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["fruity", "sweet", "bright"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "The earliest known recipe in print is Harry MacElhone's, in Harry of Ciro's ABC of Mixing Cocktails (1922). The version treated as canonical is associated with Harry Craddock and The Savoy Cocktail Book of 1930. The drink also has a part in the 1932 film One Way Passage, as the cocktail its two ill-fated lovers drink together.",
+    "source": "https://en.wikipedia.org/wiki/Paradise_(cocktail)"
+  }
+}

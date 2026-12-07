@@ -1,0 +1,29 @@
+{
+  "id": "sherry-cobbler",
+  "description": "Cold sherry over a heap of crushed ice, sweetened a little and dressed with fruit. Nutty, thirst-quenching and low in alcohol: the drink for a long, hot afternoon.",
+  "steps": [
+    "Muddle the orange and lemon half-wheels with the sugar in the base of a shaker until the sugar dissolves in the juice.",
+    "Add the sherry and ice and shake for 10 to 12 seconds.",
+    "Strain into a highball glass packed with crushed ice.",
+    "Garnish with fresh berries and strips of lemon and orange zest, and serve with a straw."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": ["nutty", "refreshing", "fruity"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Fresh berries" },
+    { "text": "Lemon zest", "ingredient": "lemon" },
+    { "text": "Orange zest", "ingredient": "orange" }
+  ],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "berries" },
+  "history": {
+    "text": "It emerged in the 1830s and became one of the most popular mixed drinks in 19th-century America, helped by the arrival of the drinking straw. The earliest known mention is in the 1838 diary of Katherine Jane Ellice, a Canadian traveler; Charles Dickens brought it wider fame in Martin Chuzzlewit, and Jerry Thomas printed a recipe in his 1862 Bartender's Guide.",
+    "source": "https://en.wikipedia.org/wiki/Sherry_cobbler"
+  }
+}

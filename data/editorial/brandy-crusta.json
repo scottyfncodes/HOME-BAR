@@ -1,0 +1,27 @@
+{
+  "id": "brandy-crusta",
+  "description": "Brandy brightened with lemon and a trace of maraschino, sipped through a crust of sugar. Preparing the glass takes longer than mixing the drink, and it is worth it.",
+  "steps": [
+    "Rub a cut piece of orange around the rim of a small coupe and dip the rim in fine white sugar.",
+    "Curl a long strip of orange or lemon peel around the inside of the glass.",
+    "Stir the brandy, maraschino, orange curaçao, lemon juice, simple syrup and bitters with ice for 20 to 30 seconds.",
+    "Strain into the prepared glass, taking care not to wash off the sugar."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "daisy",
+  "flavors": ["rich", "bright", "sweet"],
+  "era": "forgotten-classic",
+  "difficulty": 3,
+  "minutes": 6,
+  "garnish": [
+    { "text": "Sugar rim", "ingredient": "sugar" },
+    { "text": "Long orange or lemon peel, curled inside the glass", "ingredient": "orange" }
+  ],
+  "look": { "color": "#e2b45a", "body": "translucent", "garnish": "sugar-rim" },
+  "history": {
+    "text": "Named for the crust of sugar on the rim. It is credited to Joseph Santini, a New Orleans bartender, at his bar Jewel of the South, and Jerry Thomas was the first to publish the recipe, in his cocktail manual of 1862.",
+    "source": "https://en.wikipedia.org/wiki/Brandy_crusta"
+  }
+}

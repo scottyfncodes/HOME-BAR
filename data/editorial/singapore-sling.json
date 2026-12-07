@@ -1,0 +1,28 @@
+{
+  "id": "singapore-sling",
+  "description": "Long, pink and fruitier than it is strong. Pineapple leads, cherry and herbal liqueurs fill in behind, and a dash of bitters stops it tipping into candy.",
+  "steps": [
+    "Add the gin, cherry liqueur, Cointreau, Bénédictine, lime juice, grenadine, Angostura bitters and pineapple juice to a shaker.",
+    "Shake hard with ice for 10 to 12 seconds; the pineapple juice will raise a light froth.",
+    "Strain into a hurricane glass filled with fresh ice.",
+    "Garnish with a wedge of pineapple and a cherry."
+  ],
+  "glass": "hurricane",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "punch",
+  "flavors": ["fruity", "tropical", "sweet", "herbal"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Pineapple wedge", "ingredient": "pineapple" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e58a9b", "body": "cloudy", "garnish": "pineapple" },
+  "history": {
+    "text": "Reputed to have been developed by 1915 by Ngiam Tong Boon, a bartender at the Long Bar of Raffles Hotel in Singapore, as his house version of the gin sling. One historian dates it to the 1890s and ties it to Raffles only from the 1920s. The hotel stopped serving it after the 1930s and the original recipe was lost; its current one was recreated from a visitor's note of 1936.",
+    "source": "https://en.wikipedia.org/wiki/Singapore_sling"
+  }
+}

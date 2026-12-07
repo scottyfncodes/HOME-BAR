@@ -1,0 +1,24 @@
+{
+  "id": "blood-and-sand",
+  "description": "Scotch for people who think they do not like Scotch: soft, fruity and faintly smoky, with cherry and orange doing most of the talking. Shake it hard so the juice froths.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Scotch, cherry liqueur, sweet vermouth and orange juice hard with ice for 10 to 12 seconds.",
+    "Strain through a fine strainer into the chilled coupe to catch the pulp.",
+    "Squeeze an orange peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "manhattan",
+  "flavors": ["fruity", "sweet", "smoky"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange peel", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Named after Blood and Sand, Rudolph Valentino's bullfighter film of 1922. The recipe is first known to have appeared in the Savoy Cocktail Book in 1930.",
+    "source": "https://en.wikipedia.org/wiki/Blood_and_Sand_(cocktail)"
+  }
+}

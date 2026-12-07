@@ -1,0 +1,32 @@
+{
+  "id": "grasshopper",
+  "name": "Grasshopper",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/grasshopper/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "creme-de-cacao-white",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-menthe",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Green crème de menthe"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Optional mint leaf",
+  "corrections": [
+    "Equal parts kept; set to 30 ml each as in the long-standing IBA recipe (imported as 22.5 ml)."
+  ]
+}

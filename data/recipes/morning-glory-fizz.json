@@ -1,0 +1,46 @@
+{
+  "id": "morning-glory-fizz",
+  "name": "Morning Glory Fizz",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/morning-glory/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ]
+}

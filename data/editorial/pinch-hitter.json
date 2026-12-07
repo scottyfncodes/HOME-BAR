@@ -1,0 +1,21 @@
+{
+  "id": "pinch-hitter",
+  "description": "All the ritual of a shaken sour and none of the alcohol. A big pour of lemon, hot ginger syrup and a touch of vinegar and salt sit under an aquafaba foam; it is properly tart.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the lemon juice, ginger syrup, cider vinegar, aquafaba and saline without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Float a lemon wheel on the foam."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "spiced", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "head": true, "garnish": "citrus-wheel", "citrus": "lemon" }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "zero-proof-hurricane",
+  "name": "Zero-Proof Hurricane",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/na-hurricane"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "maraschino cherry or lemon wheel"
+}

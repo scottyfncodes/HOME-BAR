@@ -1,0 +1,22 @@
+{
+  "id": "campari-spritz",
+  "description": "The Aperol Spritz for people who wish it were less sweet. Campari makes it redder, stronger and properly bitter, which is what you want before dinner.",
+  "steps": [
+    "Fill a large wine glass with ice.",
+    "Pour in the Prosecco, then the Campari.",
+    "Top with the soda water and stir once, gently, to keep the bubbles.",
+    "Garnish with an orange wheel."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["bitter", "refreshing", "dry"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange wheel", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "aperol-spritz"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "roy-rogers",
+  "description": "Cola with a splash of grenadine and a cherry on top, which is to say a cherry cola you assemble yourself. Sweet, fizzy and welcome in the hand of anyone who is not drinking.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour the grenadine over the ice.",
+    "Top with the cola, pouring slowly to keep the fizz.",
+    "Stir once to carry the syrup up through the glass.",
+    "Garnish with a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["sweet", "refreshing"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "The drink dates from the 1940s and is named after the actor and singer Roy Rogers, likely because he did not drink alcohol. It was reportedly sold as a boy's alternative to the Shirley Temple in the 1950s and 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Roy_Rogers_(drink)"
+  },
+  "riffOn": "shirley-temple"
+}

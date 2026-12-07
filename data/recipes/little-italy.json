@@ -1,0 +1,26 @@
+{
+  "id": "little-italy",
+  "name": "Little Italy",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/little-italy/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

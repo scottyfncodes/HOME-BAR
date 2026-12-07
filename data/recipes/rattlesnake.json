@@ -1,0 +1,38 @@
+{
+  "id": "rattlesnake",
+  "name": "Rattlesnake",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/rattlesnake/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Garnish with an Angostura bitters swirl."
+}

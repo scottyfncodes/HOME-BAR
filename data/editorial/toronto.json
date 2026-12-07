@@ -1,0 +1,26 @@
+{
+  "id": "toronto",
+  "description": "An Old Fashioned with a streak of Fernet running through it. Rye spice leads, then menthol and bitter herbs, then a long dark finish. A little Fernet goes a very long way.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, Fernet, simple syrup and bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Twist a strip of orange peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["bitter", "boozy", "herbal"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "First recorded as the Fernet Cocktail in Robert Vermeire's 1922 Cocktails: How to Mix Them, which notes that it was much appreciated by the Canadians of Toronto. By 1930 William Boothby was listing it as the Toronto Cocktail. Both of those early recipes used equal measures of rye and Fernet-Branca.",
+    "source": "https://en.wikipedia.org/wiki/Toronto_(cocktail)"
+  },
+  "riffOn": "old-fashioned"
+}

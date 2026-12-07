@@ -1,0 +1,27 @@
+{
+  "id": "kamikaze",
+  "name": "Kamikaze",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kamikaze_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lime slice."
+}

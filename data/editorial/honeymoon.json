@@ -1,0 +1,20 @@
+{
+  "id": "honeymoon",
+  "description": "Baked apple, honey and herbs. Apple brandy makes the sour, with orange liqueur and Bénédictine doing the work of sugar. One for a cold evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the apple brandy, Cointreau, Bénédictine and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["fruity", "herbal", "bright"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+}

@@ -1,0 +1,53 @@
+{
+  "id": "long-island-iced-tea",
+  "name": "Long Island Iced Tea",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/long-island-ice-tea/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "white-rum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cola",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Lemon Slice (Optional)"
+}

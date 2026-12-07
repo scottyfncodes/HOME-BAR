@@ -1,0 +1,37 @@
+{
+  "id": "clover-club",
+  "name": "Clover Club",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/clover-club/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "raspberry-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Fresh raspberries",
+  "corrections": [
+    "Measures corrected to the IBA's 45 / 15 / 15 ml (imported as 60 / 15 / 30).",
+    "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+  ]
+}

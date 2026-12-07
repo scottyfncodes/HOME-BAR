@@ -1,0 +1,26 @@
+{
+  "id": "bobby-burns",
+  "description": "A Rob Roy with a few dashes of Bénédictine, which lend honey and herbs to the Scotch and vermouth. Rich and warming, at its best after dinner on a cold night.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, sweet vermouth and Bénédictine with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a strip of lemon peel over the top and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "herbal", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon peel, squeezed over the top", "ingredient": "lemon" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Named for the Scottish poet Robert Burns. The recipe is traced to the 1900 edition of Fancy Drinks, where it is called the Baby Burns, and the informal Bobby Burns name turns up in later books. A 1948 recipe in The Fine Art of Mixing Drinks swapped the Bénédictine for Drambuie and bitters.",
+    "source": "https://en.wikipedia.org/wiki/Bobby_Burns_(drink)"
+  },
+  "riffOn": "rob-roy"
+}

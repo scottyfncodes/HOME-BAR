@@ -1,0 +1,68 @@
+{
+  "id": "zombie",
+  "name": "Zombie",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/zombie/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aged-rum",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Gold Puerto Rican rum"
+    },
+    {
+      "ingredient": "demerara-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "falernum",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cinnamon-syrup",
+      "amount": 5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "pastis",
+      "amount": 6,
+      "unit": "drop",
+      "as": "Pernod"
+    }
+  ],
+  "garnishText": "Garnish with mint leaves.",
+  "corrections": [
+    "Donn's Mix written out as its parts: two of grapefruit juice to one of cinnamon syrup."
+  ]
+}

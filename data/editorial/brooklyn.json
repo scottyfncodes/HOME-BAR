@@ -1,0 +1,25 @@
+{
+  "id": "brooklyn",
+  "description": "Drier and more bitter than a Manhattan, with maraschino adding a faint cherry note. One for rye drinkers who find sweet vermouth too soft.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, dry vermouth, maraschino and Amer Picon with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "dry", "bitter"],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "One of five cocktails named for New York City's boroughs. A drink called the Brooklyn was invented in 1910 by the actor and playwright Maurice Hegeman at the Schmidt Cafe near the Brooklyn Bridge, though his was a different mix of hard cider, absinthe and ginger ale. The rye version largely fell into obscurity after Prohibition and came back in the 1990s.",
+    "source": "https://en.wikipedia.org/wiki/Brooklyn_(cocktail)"
+  },
+  "riffOn": "manhattan"
+}

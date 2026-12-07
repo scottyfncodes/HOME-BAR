@@ -1,0 +1,27 @@
+{
+  "id": "white-russian",
+  "description": "Coffee liqueur and cream with a quiet backbone of vodka, somewhere between an iced coffee and melted ice cream. Sweet, cold and at its best late in the evening.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the vodka and coffee liqueur.",
+    "Float the cream on top by pouring it slowly over the back of a spoon.",
+    "Grate a little nutmeg over the cream.",
+    "Stir slowly just before drinking."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "cream",
+  "flavors": ["creamy", "coffee", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#3a2418", "body": "opaque", "head": true, "garnish": "nutmeg" },
+  "history": {
+    "text": "According to the Oxford English Dictionary, the first mention of the drink is in the Oakland Tribune of November 21, 1965. It is a Black Russian with cream added, and neither has any known Russian origin: the name comes from the vodka. It surged in popularity after the 1998 film The Big Lebowski.",
+    "source": "https://en.wikipedia.org/wiki/White_Russian_(cocktail)"
+  },
+  "riffOn": "black-russian"
+}

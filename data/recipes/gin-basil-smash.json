@@ -1,0 +1,33 @@
+{
+  "id": "gin-basil-smash",
+  "name": "Gin Basil Smash",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/gin-basil-smash/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "basil",
+      "amount": 10,
+      "unit": "count",
+      "label": "leaves"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Basil leaves"
+}

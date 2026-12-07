@@ -1,0 +1,37 @@
+{
+  "id": "jungle-bird",
+  "name": "Jungle Bird",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/products/jungle-bird?_pos=1&_sid=c5ac35365&_ss=r"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lime wedge and pineapple leaves"
+}

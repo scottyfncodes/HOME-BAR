@@ -1,0 +1,33 @@
+{
+  "id": "lucien-gaudin",
+  "name": "Lucien Gaudin",
+  "source": {
+    "name": "Serious Eats",
+    "url": "https://www.seriouseats.com/lucien-gaudin-gin-drink-cocktails-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "A twist of orange peel is not out of place here."
+}

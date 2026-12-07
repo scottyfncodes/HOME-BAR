@@ -1,0 +1,25 @@
+{
+  "id": "lucien-gaudin",
+  "description": "Lighter on its feet than a Negroni: gin leads, and Campari's bitterness is trimmed with orange liqueur and dry vermouth. A crisp, rosy drink for the hour before dinner.",
+  "steps": [
+    "Stir the gin, Campari, Cointreau and dry vermouth with ice for 20 to 30 seconds.",
+    "Strain into a chilled coupe.",
+    "Twist a strip of orange peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "dry", "herbal"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Named after Lucien Gaudin (1886 to 1934), a French fencer who competed in foil and épée at the 1920, 1924 and 1928 Olympics and won four gold and two silver medals.",
+    "source": "https://en.wikipedia.org/wiki/Lucien_Gaudin"
+  },
+  "riffOn": "negroni"
+}

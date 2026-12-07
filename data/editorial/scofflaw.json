@@ -1,0 +1,20 @@
+{
+  "id": "scofflaw",
+  "description": "Bourbon dried out with vermouth, then brightened with a little lemon and a blush of grenadine. Lighter and tarter than a Manhattan, and a good way to open an evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, dry vermouth, lemon juice, grenadine and orange bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["dry", "bright", "fruity"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "none" }
+}

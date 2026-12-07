@@ -1,0 +1,25 @@
+{
+  "id": "screwdriver",
+  "description": "Orange juice with a quiet kick. It is only as good as the juice, so squeeze the oranges yourself if you can and keep everything cold.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and orange juice.",
+    "Stir for a few seconds to combine.",
+    "Garnish with a slice of orange."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "sweet", "refreshing"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "It began during World War II, when Americans in China and Turkey mixed neutral spirits with orange juice; the name is recorded in Ankara in 1943 and 1944. A popular but unattributed story says they stirred it with a screwdriver for want of a spoon. Vodka advertising in the 1950s and 1960s then made it a favorite in America.",
+    "source": "https://en.wikipedia.org/wiki/Screwdriver_(cocktail)"
+  }
+}

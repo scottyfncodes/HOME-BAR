@@ -1,0 +1,28 @@
+{
+  "id": "tuxedo",
+  "description": "A softer, rounder relative of the Martini: Old Tom gin and dry vermouth in equal parts, scented with maraschino, absinthe and orange. Aromatic where a Martini is austere.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the Old Tom gin, dry vermouth, maraschino, absinthe and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Twist a strip of lemon peel over the drink, then garnish with the peel and a cherry."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "dry", "floral"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" },
+    { "text": "Lemon twist", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "cherry" },
+  "history": {
+    "text": "It dates from the 1880s and is named after the Tuxedo Club in Orange County, New York, where it was first mixed. The menswear of the same name came out of the same country club at around the same time. The drink has gone through many variations since.",
+    "source": "https://en.wikipedia.org/wiki/Tuxedo_(cocktail)"
+  }
+}

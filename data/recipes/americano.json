@@ -1,0 +1,27 @@
+{
+  "id": "americano",
+  "name": "Americano",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/americano/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "Garnish with half orange slice and a lemon zest."
+}

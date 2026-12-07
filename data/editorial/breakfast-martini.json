@@ -1,0 +1,26 @@
+{
+  "id": "breakfast-martini",
+  "description": "Marmalade gives this gin sour a bittersweet orange depth that juice alone never manages. Tart, fragrant and a good excuse to drink before noon.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the marmalade into the gin in the base of a shaker until it dissolves.",
+    "Add the lemon juice and Cointreau, then shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine strainer into the chilled glass to hold back the shreds of peel.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "fruity", "bitter"],
+  "era": "modern-classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Salvatore Calabrese created it in 1996 at the Library Bar of the Lanesborough Hotel in London. A similar drink, the Marmalade Cocktail, dates from the 1920s and was published by Harry Craddock in the Savoy Cocktail Book.",
+    "source": "https://en.wikipedia.org/wiki/Breakfast_martini"
+  }
+}

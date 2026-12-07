@@ -1,0 +1,22 @@
+{
+  "id": "dirty-martini",
+  "description": "Salty, savory and faintly cloudy: a Martini with a splash of olive brine stirred in. For anyone who was always more interested in the olives.",
+  "steps": [
+    "Chill a martini glass.",
+    "Stir the gin, dry vermouth and olive brine with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Garnish with two or three olives on a pick."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["savory", "dry", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Olives on a pick", "ingredient": "olive" }],
+  "look": { "color": "#ebe6d0", "body": "translucent", "garnish": "olive" },
+  "riffOn": "martini"
+}

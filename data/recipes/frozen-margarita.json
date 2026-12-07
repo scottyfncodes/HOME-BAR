@@ -1,0 +1,38 @@
+{
+  "id": "frozen-margarita",
+  "name": "Frozen Margarita",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/haley-traubs-frozen-margarita/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "agave-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime and kosher salt rim, optional"
+}

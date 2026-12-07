@@ -1,0 +1,38 @@
+{
+  "id": "vieux-carre",
+  "name": "Vieux Carrè",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/vieux-carre/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "peychauds-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with orange zest and maraschino cherry."
+}

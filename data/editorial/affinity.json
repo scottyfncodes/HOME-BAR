@@ -1,0 +1,24 @@
+{
+  "id": "affinity",
+  "description": "Scotch softened by both vermouths, landing somewhere between a Rob Roy and something lighter and more herbal. Good for anyone who finds a Manhattan a bit much.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Scotch, sweet vermouth, dry vermouth and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist and a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["herbal", "rich", "dry"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Lemon twist", "ingredient": "lemon" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

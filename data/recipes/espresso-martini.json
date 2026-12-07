@@ -1,0 +1,36 @@
+{
+  "id": "espresso-martini",
+  "name": "Espresso Martini",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/espresso-martini/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coffee-liqueur",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "espresso",
+      "amount": 30,
+      "unit": "ml",
+      "note": "One short, strong shot."
+    }
+  ],
+  "corrections": [
+    "The IBA lists \"1 strong espresso\"; entered here as 30 ml."
+  ]
+}

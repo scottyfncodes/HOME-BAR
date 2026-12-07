@@ -1,0 +1,35 @@
+{
+  "id": "bijou",
+  "name": "Bijou",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bijou_(cocktail)"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Maraschino cherry",
+  "corrections": [
+    "Restored to the equal parts and single dash of bitters given by Wikipedia, the source cited (imported as 45 / 30 / 22.5 ml)."
+  ]
+}

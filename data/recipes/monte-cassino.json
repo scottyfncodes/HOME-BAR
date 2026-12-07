@@ -1,0 +1,31 @@
+{
+  "id": "monte-cassino",
+  "name": "Monte Cassino",
+  "source": {
+    "name": "Liquor.com",
+    "url": "https://www.liquor.com/recipes/monte-cassino/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "eastside",
+  "name": "Eastside",
+  "source": {
+    "name": "Sips from Scripts",
+    "url": "https://sipsfromscripts.com/eastside-cocktail-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cucumber",
+      "amount": 4,
+      "unit": "count",
+      "label": "slices"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 8,
+      "unit": "count",
+      "label": "leaves"
+    }
+  ],
+  "garnishText": "Garnish with remaining cucumber slice and mint sprig."
+}

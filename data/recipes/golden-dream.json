@@ -1,0 +1,32 @@
+{
+  "id": "golden-dream",
+  "name": "Golden Dream",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/golden-dream/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "galliano",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ]
+}

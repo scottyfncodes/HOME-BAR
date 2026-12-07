@@ -1,0 +1,22 @@
+{
+  "id": "sunflower",
+  "description": "Equal parts and very bright: lemon and orange liqueur against sweet elderflower, with a trace of absinthe in the glass to keep it from being merely pretty. A Corpse Reviver for spring.",
+  "steps": [
+    "Chill a coupe, then swirl a little absinthe around the inside and tip out the excess.",
+    "Shake the gin, elderflower liqueur, Cointreau and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the rinsed coupe.",
+    "Twist a strip of lemon peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["floral", "bright", "herbal"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "corpse-reviver-2"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "caipirinha",
+  "name": "Caipirinha",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/caipirinha/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "cachaca",
+      "amount": 60,
+      "unit": "ml",
+      "strict": true
+    },
+    {
+      "ingredient": "lime",
+      "amount": 1,
+      "unit": "count",
+      "label": "lime",
+      "as": "Lime",
+      "note": "Cut into small wedges."
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 4,
+      "unit": "tsp",
+      "as": "White cane sugar"
+    }
+  ],
+  "corrections": [
+    "Corrected to the IBA recipe: one whole lime and four teaspoons of sugar."
+  ]
+}

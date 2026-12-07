@@ -1,0 +1,52 @@
+{
+  "id": "bloody-mary",
+  "name": "Bloody Mary",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/bloody-mary/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tomato-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "worcestershire",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "hot-sauce",
+      "amount": 1,
+      "unit": "dash",
+      "as": "Tabasco"
+    },
+    {
+      "ingredient": "celery-salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "black-pepper",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "garnishText": "Celery, Lemon Wedge (Optional)",
+  "corrections": [
+    "Celery salt restored (imported as plain salt)."
+  ]
+}

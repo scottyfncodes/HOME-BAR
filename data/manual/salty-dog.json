@@ -1,0 +1,33 @@
+{
+  "id": "salty-dog",
+  "name": "Salty Dog",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Salty_dog_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "vodka",
+          "note": "Vodka is just as common today."
+        }
+      ]
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "salt",
+      "unit": "text",
+      "label": "For the rim"
+    }
+  ],
+  "garnishText": "A salted rim."
+}

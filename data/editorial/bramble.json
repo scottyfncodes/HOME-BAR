@@ -1,0 +1,28 @@
+{
+  "id": "bramble",
+  "description": "Gin and lemon over crushed ice with blackberry liqueur bleeding down through it. Sharp at the first sip, sweeter and darker as the liqueur works its way in.",
+  "steps": [
+    "Fill a rocks glass with crushed ice.",
+    "Shake the gin, lemon juice and simple syrup with ice for 10 seconds.",
+    "Strain over the crushed ice.",
+    "Pour the crème de mûre over the top in a slow circle so it sinks through the ice.",
+    "Garnish with a lemon slice and a blackberry or two."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "refreshing"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Lemon slice", "ingredient": "lemon" },
+    { "text": "Blackberries", "ingredient": "blackberry" }
+  ],
+  "look": { "color": "#ece4b4", "body": "cloudy", "accent": "#5a1f3d", "accentAt": "top", "garnish": "berries" },
+  "history": {
+    "text": "Dick Bradsell created it in 1984 at Fred's Club in Soho, London, because he wanted a British cocktail. His inspiration was childhood memories of picking blackberries on the Isle of Wight, and the name is the common word for a blackberry bush.",
+    "source": "https://en.wikipedia.org/wiki/Bramble_(cocktail)"
+  }
+}

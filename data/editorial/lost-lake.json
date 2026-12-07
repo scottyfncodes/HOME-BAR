@@ -1,0 +1,25 @@
+{
+  "id": "lost-lake",
+  "description": "Funky Jamaican rum under passion fruit and pineapple, with a small measure of Campari to keep the sweetness honest. Modern tiki: it tastes like a vacation with a bitter streak.",
+  "steps": [
+    "Shake the rum, lime juice, pineapple juice, passion fruit syrup, maraschino and Campari hard with ice for 10 to 12 seconds.",
+    "Strain into a tiki mug or tall glass filled with crushed ice.",
+    "Top up with more crushed ice to make a mound.",
+    "Garnish with a pineapple crescent, a couple of pineapple fronds and an edible flower."
+  ],
+  "glass": "tiki",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "fruity", "bitter"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Pineapple crescent", "ingredient": "pineapple" },
+    { "text": "Pineapple fronds", "ingredient": "pineapple" },
+    { "text": "Edible flower" }
+  ],
+  "look": { "color": "#f0a43a", "body": "cloudy", "garnish": "pineapple" }
+}

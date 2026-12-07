@@ -1,0 +1,44 @@
+{
+  "id": "new-york-sour",
+  "name": "New York Sour",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/new-york-sour/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "whiskey",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Rye or bourbon"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml",
+      "optional": true
+    },
+    {
+      "ingredient": "red-wine",
+      "amount": 15,
+      "unit": "ml",
+      "note": "Floated on top."
+    }
+  ],
+  "garnishText": "Garnish with lemon or orange zest with cherry.",
+  "corrections": [
+    "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "aviation",
+  "name": "Aviation",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/692/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-violette",
+      "amount": 1,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "Maraschino Cherry.",
+  "corrections": [
+    "Lemon juice corrected to the IBA's 15 ml (imported as 22.5 ml)."
+  ]
+}

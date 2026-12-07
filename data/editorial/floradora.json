@@ -1,0 +1,23 @@
+{
+  "id": "floradora",
+  "description": "Raspberry and ginger over gin and lime, stretched with soda into a tall pink cooler. It drinks like a grown-up raspberry ginger ale, which is roughly what it is.",
+  "steps": [
+    "Shake the gin, lime juice, raspberry syrup and ginger syrup with ice for 10 seconds.",
+    "Strain into a highball glass filled with fresh ice.",
+    "Top with the soda water and stir once, gently.",
+    "Garnish with a lime wedge or a few fresh raspberries."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "collins",
+  "flavors": ["fruity", "refreshing", "spiced"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Lime wedge", "ingredient": "lime" },
+    { "text": "Fresh raspberries", "ingredient": "raspberry" }
+  ],
+  "look": { "color": "#e58a9b", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" }
+}

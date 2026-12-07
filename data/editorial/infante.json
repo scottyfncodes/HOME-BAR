@@ -1,0 +1,19 @@
+{
+  "id": "infante",
+  "description": "Tequila and lime softened with almond, then lifted by rose water and a dusting of nutmeg. It reads like a Margarita that spent the afternoon in a pastry shop.",
+  "steps": [
+    "Shake the tequila, lime juice, orgeat and rose water hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["nutty", "bright", "floral"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "nutmeg" }
+}

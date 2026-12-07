@@ -1,0 +1,37 @@
+{
+  "id": "oaxacanite",
+  "name": "Oaxacanite",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/oaxacanite-cocktail-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with a twist of grapefruit"
+}

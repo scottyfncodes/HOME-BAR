@@ -1,0 +1,35 @@
+{
+  "id": "20th-century",
+  "name": "20th Century",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/20th_Century_(cocktail)"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cacao-white",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon twist",
+  "corrections": [
+    "The dataset had the crème de cacao and lemon juice amounts transposed; set to the cited source's 15 ml cacao and 22.5 ml lemon."
+  ]
+}

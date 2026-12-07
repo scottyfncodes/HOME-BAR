@@ -1,0 +1,28 @@
+{
+  "id": "pina-colada",
+  "description": "Unapologetically a vacation drink. Rum, pineapple and coconut blend into something close to a milkshake: sweet, cold and at its best with fresh pineapple juice.",
+  "steps": [
+    "Add the white rum, cream of coconut and pineapple juice to a blender with about as much ice as would fill the glass.",
+    "Blend until smooth and thick.",
+    "Pour into a hurricane glass.",
+    "Garnish with a slice of pineapple and a cherry, and serve with a straw."
+  ],
+  "glass": "hurricane",
+  "ice": "blended",
+  "method": "blended",
+  "family": "tiki",
+  "flavors": ["tropical", "creamy", "sweet"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Pineapple slice", "ingredient": "pineapple" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#efe2c8", "body": "opaque", "garnish": "pineapple" },
+  "history": {
+    "text": "The Caribe Hilton in San Juan claims its bartender Ramón \"Monchito\" Marrero created the drink in 1954, the year Coco López cream of coconut was developed in Puerto Rico. The restaurant Barrachina credits its own bartender, in 1963. The name means \"strained pineapple\", and Puerto Rico proclaimed it the island's official drink in 1978.",
+    "source": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada"
+  }
+}

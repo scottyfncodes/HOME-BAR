@@ -1,0 +1,28 @@
+{
+  "id": "mezcal-margarita",
+  "name": "Mezcal Margarita",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/mayahuel-mezcal-margarita/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "lime wedge"
+}

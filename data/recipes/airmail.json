@@ -1,0 +1,33 @@
+{
+  "id": "airmail",
+  "name": "Airmail",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Airmail_(cocktail)"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Champagne"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange or lime peel"
+}

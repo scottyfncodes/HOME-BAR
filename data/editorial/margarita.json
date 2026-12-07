@@ -1,0 +1,24 @@
+{
+  "id": "margarita",
+  "description": "Tequila, orange liqueur and lime, tart enough to make you sit up and strong enough to notice. The salt is optional; a half rim lets you decide sip by sip.",
+  "steps": [
+    "If you want salt, rub half the rim of a chilled coupe with a cut lime and dip it in salt.",
+    "Shake the tequila, triple sec and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "dry", "refreshing"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Half salt rim (optional)", "ingredient": "salt" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "salt-rim" },
+  "history": {
+    "text": "Its history is uncertain. Cocktail historian David Wondrich relates it to the brandy daisy, remade with tequila; margarita is Spanish for daisy. The 1937 Cafe Royal Cocktail Book has a Picador with the same proportions of tequila, triple sec and lime, and the first known recipe published as a Margarita was in Esquire in December 1953. Of the many stories about who invented it, none is settled.",
+    "source": "https://en.wikipedia.org/wiki/Margarita"
+  }
+}

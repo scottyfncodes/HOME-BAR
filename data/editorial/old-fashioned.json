@@ -1,0 +1,28 @@
+{
+  "id": "old-fashioned",
+  "description": "Whiskey with just enough sugar and bitters to round it off. Nothing hides in a drink this plain, so use a bourbon or rye you would happily sip on its own.",
+  "steps": [
+    "Put the sugar cube in a rocks glass and soak it with the Angostura bitters and a splash of water.",
+    "Muddle until the sugar has dissolved.",
+    "Fill the glass with ice and pour in the whiskey.",
+    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Garnish with an orange twist and a cherry."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "old-fashioned",
+  "flavors": ["boozy", "rich", "spiced"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "The recipe goes back to the early 1800s, when a cocktail simply meant spirit, sugar, water and bitters. As drinks grew more elaborate, some drinkers asked for the plain version again, and the term \"old-fashioned cocktails\" dates to 1880. The earliest known recipe under the name was printed by Theodore Proulx of Chicago in 1888. The claim that a Louisville club invented it is contradicted by that record.",
+    "source": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"
+  }
+}

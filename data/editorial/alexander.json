@@ -1,0 +1,25 @@
+{
+  "id": "alexander",
+  "description": "Cognac and chocolate under a blanket of cold cream, dusted with nutmeg. Closer to dessert than to a drink, and one is plenty.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the cognac, dark crème de cacao and cream hard with ice for 12 to 15 seconds, until the shaker is frosty.",
+    "Strain into the chilled coupe.",
+    "Grate a little nutmeg over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "cream",
+  "flavors": ["creamy", "rich", "sweet"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#b08a66", "body": "opaque", "garnish": "nutmeg" },
+  "history": {
+    "text": "The Alexander began as a gin drink: Hugo Ensslin's Recipes for Mixed Drinks (1915) gives equal parts gin, white crème de cacao and sweet cream, shaken and strained. The version usually made now uses brandy and is also known as the Brandy Alexander. A 1910 manual lists a different Alexander altogether, of rye whiskey and Bénédictine.",
+    "source": "https://en.wikipedia.org/wiki/Alexander_(cocktail)"
+  }
+}

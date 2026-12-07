@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Home Bar</title>
+<rect width="1024" height="1024" fill="#7a1f2b"/>
+<path d="M234 304H742C742 494.1952 620.08 568.1600000000001 488 568.1600000000001C355.91999999999996 568.1600000000001 234 494.1952 234 304Z" fill="#f4ecdb"/>
+<path d="M273.624 375.32320000000004H702.376C687.136 487.538368 589.6 531.1776 488 531.1776C386.4 531.1776 288.86400000000003 487.538368 273.624 375.32320000000004Z" fill="#d9952f"/>
+<rect x="471.236" y="562.1600000000001" width="33.528" height="208.12" fill="#f4ecdb"/>
+<path d="M340.68 792.6960000000001C340.68 768.3120000000001 429.072 756.1200000000001 488 756.1200000000001C546.928 756.1200000000001 635.3199999999999 768.3120000000001 635.3199999999999 792.6960000000001Z" fill="#f4ecdb"/>
+<circle cx="728" cy="288" r="92" fill="#7a1f2b"/>
+<circle cx="728" cy="288" r="70" fill="#8a9150"/>
+<circle cx="728" cy="288" r="50" fill="#d6d99c"/>
+<path d="M684 288H772" transform="rotate(30 728 288)" stroke="#8a9150" stroke-width="8" stroke-linecap="round"/><path d="M684 288H772" transform="rotate(90 728 288)" stroke="#8a9150" stroke-width="8" stroke-linecap="round"/><path d="M684 288H772" transform="rotate(150 728 288)" stroke="#8a9150" stroke-width="8" stroke-linecap="round"/>
+<circle cx="728" cy="288" r="9" fill="#8a9150"/>
+</svg>

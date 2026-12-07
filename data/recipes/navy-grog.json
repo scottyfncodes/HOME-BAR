@@ -1,0 +1,47 @@
+{
+  "id": "navy-grog",
+  "name": "Navy Grog",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/navy-grog/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "aged-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "allspice-dram",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Ice cone around straw"
+}

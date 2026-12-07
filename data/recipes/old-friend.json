@@ -1,0 +1,32 @@
+{
+  "id": "old-friend",
+  "name": "Old Friend",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/old-friend/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon twist"
+}

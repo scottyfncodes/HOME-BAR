@@ -1,0 +1,27 @@
+{
+  "id": "tom-collins",
+  "description": "Tall, cold, fizzy lemonade with gin in it, which is about as good as an idea gets on a warm day. Tart first, then juniper, then the glass is somehow empty.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the gin, lemon juice and simple syrup and stir gently.",
+    "Top with the soda water and give it one more gentle stir.",
+    "Garnish with a slice of lemon and a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "collins",
+  "flavors": ["refreshing", "bright"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Lemon slice", "ingredient": "lemon" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#ece4b4", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "The first published Tom Collins recipe appears to be in Harry Johnson's Bartender's Manual of 1882, made with Old Tom gin and printed beside a John Collins made with Holland gin. One suggested source of the name is the Great Tom Collins hoax of 1874, when Americans sent each other hunting for a Tom Collins who did not exist; the Old Tom gin is another.",
+    "source": "https://en.wikipedia.org/wiki/Tom_Collins"
+  }
+}

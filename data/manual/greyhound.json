@@ -1,0 +1,28 @@
+{
+  "id": "greyhound",
+  "name": "Greyhound",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Greyhound_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml",
+      "subs": [
+        {
+          "use": "gin",
+          "note": "Gin is the older choice."
+        }
+      ]
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 200,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "A twist of lime or lemon."
+}

@@ -1,0 +1,1695 @@
+{
+  "_about": "Which Bar Assistant recipes Home Bar imports, with any rename, alias or correction. Keys are folder names in bar-assistant/data. See scripts/ingest-bar-assistant.ts.",
+  "recipes": {
+    "20th-century": {
+      "patch": {
+        "creme-de-cacao-white": {
+          "amount": 15
+        },
+        "lemon-juice": {
+          "amount": 22.5
+        }
+      },
+      "corrections": [
+        "The dataset had the crème de cacao and lemon juice amounts transposed; set to the cited source's 15 ml cacao and 22.5 ml lemon."
+      ]
+    },
+    "absinthe-frappe": {},
+    "adonis": {},
+    "affinity": {},
+    "airmail": {},
+    "alaska": {},
+    "alexander": {},
+    "amaretto-sour-jeffrey-morgenthaler": {
+      "id": "amaretto-sour",
+      "name": "Amaretto Sour"
+    },
+    "americano": {},
+    "angel-face": {},
+    "aperol-spritz": {
+      "lines": [
+        {
+          "ingredient": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "as": "Prosecco"
+        },
+        {
+          "ingredient": "aperol",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "soda-water",
+          "unit": "splash"
+        }
+      ],
+      "corrections": [
+        "Soda water is a splash in the IBA recipe (imported as 30 ml)."
+      ]
+    },
+    "army-navy": {},
+    "arsenic-and-old-lace": {},
+    "art-of-choke": {},
+    "aviation": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "maraschino",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "creme-de-violette",
+          "amount": 1,
+          "unit": "barspoon"
+        }
+      ],
+      "corrections": [
+        "Lemon juice corrected to the IBA's 15 ml (imported as 22.5 ml)."
+      ]
+    },
+    "b-52": {},
+    "bacardi-cocktail": {},
+    "barracuda": {
+      "lines": [
+        {
+          "ingredient": "aged-rum",
+          "amount": 45,
+          "unit": "ml",
+          "as": "Gold rum"
+        },
+        {
+          "ingredient": "galliano",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "pineapple-juice",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 1,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "sparkling-wine",
+          "unit": "top",
+          "as": "Prosecco"
+        }
+      ],
+      "corrections": [
+        "Prosecco is a top-up in the IBA recipe (imported as a dash)."
+      ]
+    },
+    "batanga": {},
+    "bebbo": {},
+    "bees-knees": {},
+    "bellini": {},
+    "between-the-sheets": {},
+    "bijou": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sweet-vermouth",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "green-chartreuse",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-bitters",
+          "amount": 1,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "Restored to the equal parts and single dash of bitters given by Wikipedia, the source cited (imported as 45 / 30 / 22.5 ml)."
+      ]
+    },
+    "bitter-giuseppe": {},
+    "bitter-mai-tai": {},
+    "black-manhattan": {},
+    "black-russian": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "coffee-liqueur",
+          "amount": 20,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 50 ml and 20 ml (imported as 60 and 30)."
+      ]
+    },
+    "blackthorn": {},
+    "blood-and-sand": {},
+    "bloody-caesar": {},
+    "bloody-mary": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "tomato-juice",
+          "amount": 90,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "worcestershire",
+          "amount": 2,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "hot-sauce",
+          "amount": 1,
+          "unit": "dash",
+          "as": "Tabasco"
+        },
+        {
+          "ingredient": "celery-salt",
+          "amount": 1,
+          "unit": "pinch"
+        },
+        {
+          "ingredient": "black-pepper",
+          "amount": 1,
+          "unit": "pinch"
+        }
+      ],
+      "corrections": [
+        "Celery salt restored (imported as plain salt)."
+      ]
+    },
+    "blue-hawaii": {},
+    "boulevardier": {},
+    "bourbon-renewal": {},
+    "brainstorm": {},
+    "bramble": {
+      "patch": {
+        "simple-syrup": {
+          "amount": 12.5
+        }
+      }
+    },
+    "brandy-crusta": {
+      "patch": {
+        "brandy": {
+          "amount": 52.5
+        },
+        "maraschino": {
+          "amount": 7.5
+        }
+      }
+    },
+    "breakfast-martini": {},
+    "brown-derby": {},
+    "caipirinha": {
+      "lines": [
+        {
+          "ingredient": "cachaca",
+          "amount": 60,
+          "unit": "ml",
+          "strict": true
+        },
+        {
+          "ingredient": "lime",
+          "amount": 1,
+          "unit": "count",
+          "label": "lime",
+          "as": "Lime",
+          "note": "Cut into small wedges."
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 4,
+          "unit": "tsp",
+          "as": "White cane sugar"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: one whole lime and four teaspoons of sugar."
+      ]
+    },
+    "campari-spritz": {},
+    "canchanchara": {
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 60,
+          "unit": "ml",
+          "as": "Cuban aguardiente or white rum"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "honey",
+          "amount": 15,
+          "unit": "ml",
+          "as": "Raw honey"
+        },
+        {
+          "ingredient": "water",
+          "amount": 50,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "The IBA calls for Cuban aguardiente; white rum is the nearest widely sold spirit.",
+        "Raw honey restored (imported as honey syrup)."
+      ]
+    },
+    "cane-tables-royal-hawaiian": {
+      "id": "royal-hawaiian",
+      "name": "Royal Hawaiian"
+    },
+    "cantaritos": {},
+    "cardinale": {},
+    "casino": {},
+    "champagne-cocktail": {
+      "lines": [
+        {
+          "ingredient": "sparkling-wine",
+          "amount": 90,
+          "unit": "ml",
+          "as": "Champagne"
+        },
+        {
+          "ingredient": "cognac",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 2,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 1,
+          "unit": "count",
+          "label": "cube"
+        },
+        {
+          "ingredient": "triple-sec",
+          "unit": "text",
+          "label": "A few drops",
+          "as": "Grand Marnier",
+          "optional": true
+        }
+      ]
+    },
+    "chrysanthemum": {},
+    "clover-club": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "raspberry-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 45 / 15 / 15 ml (imported as 60 / 15 / 30).",
+        "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+      ]
+    },
+    "coffee-cocktail": {},
+    "corpse-reviver-2": {
+      "name": "Corpse Reviver No. 2"
+    },
+    "cosmopolitan": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 40,
+          "unit": "ml",
+          "as": "Citron vodka",
+          "note": "The IBA specifies citron vodka; plain vodka is just as common."
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 15,
+          "unit": "ml",
+          "as": "Cointreau"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cranberry-juice",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Citron vodka restored from the IBA recipe (imported as plain vodka)."
+      ]
+    },
+    "cuba-libre": {},
+    "daiquiri": {
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 2,
+          "unit": "barspoon",
+          "as": "Superfine sugar"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: 20 ml lime juice and two bar spoons of sugar (imported as 22.5 ml each of lime and syrup)."
+      ]
+    },
+    "dantes-garibaldi": {
+      "id": "garibaldi",
+      "name": "Garibaldi"
+    },
+    "dark-n-stormy": {
+      "name": "Dark 'n' Stormy",
+      "lines": [
+        {
+          "ingredient": "dark-rum",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "ginger-beer",
+          "amount": 100,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Optional lime juice removed: it is not in the IBA recipe."
+      ]
+    },
+    "dirty-martini": {},
+    "division-bell": {},
+    "don-lockwood": {},
+    "eastside": {},
+    "eeyores-requiem": {},
+    "el-presidente": {},
+    "enzoni": {},
+    "eric-alperins-tuxedo-no-2": {
+      "id": "tuxedo-no-2",
+      "name": "Tuxedo No. 2"
+    },
+    "espresso-martini": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "coffee-liqueur",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "espresso",
+          "amount": 30,
+          "unit": "ml",
+          "note": "One short, strong shot."
+        }
+      ],
+      "corrections": [
+        "The IBA lists \"1 strong espresso\"; entered here as 30 ml."
+      ]
+    },
+    "fancy-free": {},
+    "fernandito": {
+      "lines": [
+        {
+          "ingredient": "fernet",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cola",
+          "unit": "top"
+        }
+      ],
+      "corrections": [
+        "Cola is a top-up in the IBA recipe (imported as 120 ml)."
+      ]
+    },
+    "ferrari": {},
+    "final-ward": {},
+    "floradora": {},
+    "french-75": {},
+    "french-connection": {},
+    "french-martini": {},
+    "frozen-margarita": {},
+    "gibson": {},
+    "gimlet": {},
+    "gin-basil-smash": {},
+    "gin-fizz": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "soda-water",
+          "unit": "top"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 45 / 30 / 10 ml (imported as 60 / 30 / 15)."
+      ]
+    },
+    "gin-gin-mule": {},
+    "gin-it": {
+      "name": "Gin and It"
+    },
+    "gin-tonic": {
+      "name": "Gin and Tonic",
+      "aka": [
+        "G&T"
+      ]
+    },
+    "godfather": {},
+    "gold-rush": {},
+    "golden-dream": {},
+    "grasshopper": {
+      "lines": [
+        {
+          "ingredient": "creme-de-cacao-white",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "creme-de-menthe",
+          "amount": 30,
+          "unit": "ml",
+          "as": "Green crème de menthe"
+        },
+        {
+          "ingredient": "cream",
+          "amount": 30,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Equal parts kept; set to 30 ml each as in the long-standing IBA recipe (imported as 22.5 ml)."
+      ]
+    },
+    "hanky-panky": {},
+    "harvard": {},
+    "harvey-wallbanger": {},
+    "hemingway-special": {
+      "aka": [
+        "Hemingway Special",
+        "Papa Doble"
+      ],
+      "id": "hemingway-daiquiri",
+      "name": "Hemingway Daiquiri",
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grapefruit-juice",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "maraschino",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "White rum restored (imported as dark rum)."
+      ]
+    },
+    "honeymoon": {},
+    "horses-neck": {
+      "lines": [
+        {
+          "ingredient": "brandy",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "ginger-ale",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 1,
+          "unit": "dash",
+          "optional": true
+        }
+      ],
+      "corrections": [
+        "Ginger ale restored from the IBA recipe (imported as ginger beer); the bitters are optional."
+      ]
+    },
+    "hot-toddy": {
+      "patch": {
+        "water": {
+          "as": "Hot water"
+        }
+      }
+    },
+    "hurricane": {},
+    "illegal": {
+      "patch": {
+        "egg-white": {
+          "amount": 15,
+          "unit": "ml",
+          "optional": true
+        }
+      },
+      "corrections": [
+        "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+      ]
+    },
+    "income-tax": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sweet-vermouth",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "dry-vermouth",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-juice",
+          "amount": 7.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 2,
+          "unit": "dash"
+        }
+      ]
+    },
+    "industry-sour": {},
+    "irish-coffee": {},
+    "irish-maid": {},
+    "jack-rose": {},
+    "japanese-cocktail": {},
+    "jasmine": {},
+    "john-collins": {
+      "aka": [
+        "John Collins"
+      ],
+      "id": "tom-collins",
+      "name": "Tom Collins",
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "soda-water",
+          "amount": 60,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Gin corrected to the IBA's 45 ml (imported as 60 ml). The IBA lists this drink as the John Collins."
+      ]
+    },
+    "juliet-romeo": {},
+    "jungle-bird": {},
+    "kingstone-negroni": {
+      "id": "kingston-negroni",
+      "name": "Kingston Negroni"
+    },
+    "kir": {},
+    "la-louisiane": {},
+    "la-rosita": {},
+    "last-word": {},
+    "left-hand": {},
+    "lemon-drop-martini": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 30,
+          "unit": "ml",
+          "as": "Citron vodka",
+          "note": "The IBA specifies citron vodka; plain vodka works."
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Citron vodka restored from the IBA recipe (imported as plain vodka)."
+      ]
+    },
+    "little-italy": {},
+    "long-island-ice-tea": {
+      "id": "long-island-iced-tea",
+      "name": "Long Island Iced Tea"
+    },
+    "lost-lake": {},
+    "lucien-gaudin": {},
+    "mai-tai": {
+      "lines": [
+        {
+          "ingredient": "jamaican-rum",
+          "amount": 30,
+          "unit": "ml",
+          "as": "Amber Jamaican rum"
+        },
+        {
+          "ingredient": "aged-rum",
+          "amount": 30,
+          "unit": "ml",
+          "as": "Martinique molasses rum"
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 15,
+          "unit": "ml",
+          "as": "Orange curaçao"
+        },
+        {
+          "ingredient": "orgeat",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 7.5,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Rums restored to the IBA's amber Jamaican and Martinique molasses rums (imported as dark rum and rhum agricole)."
+      ]
+    },
+    "mamie-taylor": {},
+    "mango-mule": {},
+    "manhattan": {
+      "lines": [
+        {
+          "ingredient": "rye-whiskey",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sweet-vermouth",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 1,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 50 ml, 20 ml and one dash (imported as 60, 30 and two)."
+      ]
+    },
+    "margarita": {
+      "lines": [
+        {
+          "ingredient": "tequila",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 50 / 20 / 15 ml (imported as 60 / 22.5 / 22.5 with optional agave syrup)."
+      ]
+    },
+    "martinez": {},
+    "martini": {
+      "name": "Dry Martini",
+      "aka": [
+        "Martini"
+      ],
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "dry-vermouth",
+          "amount": 10,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Vermouth corrected to the IBA's 10 ml (imported as 30 ml with optional orange bitters)."
+      ]
+    },
+    "mary-pickford": {},
+    "mexican-firing-squad": {},
+    "mezcal-margarita": {},
+    "mezcal-mule": {
+      "patch": {
+        "passion-fruit-syrup": {
+          "ingredient": "passion-fruit-puree"
+        }
+      },
+      "corrections": [
+        "Passion fruit purée, as in Jim Meehan's original (imported as syrup)."
+      ]
+    },
+    "michelada": {},
+    "mimosa": {
+      "lines": [
+        {
+          "ingredient": "sparkling-wine",
+          "amount": 75,
+          "unit": "ml",
+          "as": "Champagne"
+        },
+        {
+          "ingredient": "orange-juice",
+          "amount": 75,
+          "unit": "ml"
+        }
+      ]
+    },
+    "mint-julep": {
+      "lines": [
+        {
+          "ingredient": "bourbon",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "mint",
+          "amount": 4,
+          "unit": "count",
+          "label": "sprigs"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "as": "Powdered sugar"
+        },
+        {
+          "ingredient": "water",
+          "amount": 2,
+          "unit": "tsp"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: powdered sugar and water (imported as 22.5 ml syrup)."
+      ]
+    },
+    "missionarys-downfall": {},
+    "mojito": {
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "mint",
+          "amount": 6,
+          "unit": "count",
+          "label": "sprigs"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 2,
+          "unit": "tsp"
+        },
+        {
+          "ingredient": "soda-water",
+          "unit": "top"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 45 ml rum and 20 ml lime juice."
+      ]
+    },
+    "monkey-gland": {},
+    "monte-cassino": {},
+    "morning-glory-fizz": {},
+    "moscow-mule": {
+      "lines": [
+        {
+          "ingredient": "vodka",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "ginger-beer",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 10,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 45 ml vodka and 10 ml lime juice (imported as 60 and 22.5)."
+      ]
+    },
+    "naked-and-famous": {},
+    "navy-grog": {},
+    "negroni": {},
+    "negroni-sbagliato": {},
+    "negroski": {},
+    "neruda": {},
+    "new-york-sour": {
+      "lines": [
+        {
+          "ingredient": "whiskey",
+          "amount": 60,
+          "unit": "ml",
+          "as": "Rye or bourbon"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "optional": true
+        },
+        {
+          "ingredient": "red-wine",
+          "amount": 15,
+          "unit": "ml",
+          "note": "Floated on top."
+        }
+      ],
+      "corrections": [
+        "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+      ]
+    },
+    "non-alc-hurricane": {
+      "id": "zero-proof-hurricane",
+      "name": "Zero-Proof Hurricane"
+    },
+    "nuclear-daiquiri": {},
+    "oaxaca-old-fashioned": {},
+    "oaxacanite": {},
+    "old-cuban": {
+      "lines": [
+        {
+          "ingredient": "aged-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 2,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "mint",
+          "amount": 6,
+          "unit": "count",
+          "label": "leaves"
+        },
+        {
+          "ingredient": "sparkling-wine",
+          "amount": 60,
+          "unit": "ml",
+          "as": "Champagne or cava"
+        }
+      ],
+      "corrections": [
+        "Aged rum restored from the IBA recipe (imported as dark rum)."
+      ]
+    },
+    "old-fashioned": {
+      "lines": [
+        {
+          "ingredient": "whiskey",
+          "amount": 45,
+          "unit": "ml",
+          "as": "Bourbon or rye"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 1,
+          "unit": "count",
+          "label": "cube"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 2,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "water",
+          "unit": "splash"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: 45 ml whiskey, a sugar cube and a little water (imported as 60 ml with syrup and optional orange bitters)."
+      ]
+    },
+    "old-friend": {},
+    "old-pal": {},
+    "painkiller": {},
+    "painkiller-the-mothership": {
+      "id": "zero-proof-painkiller",
+      "name": "Zero-Proof Painkiller"
+    },
+    "palmetto-no-1": {
+      "id": "palmetto",
+      "name": "Palmetto"
+    },
+    "paloma": {},
+    "paper-plane": {},
+    "paradise": {},
+    "pegu-club": {},
+    "penicillin": {},
+    "picante-de-la-casa": {
+      "id": "picante",
+      "name": "Picante",
+      "aka": [
+        "Picante de la Casa",
+        "Spicy Margarita"
+      ],
+      "lines": [
+        {
+          "ingredient": "tequila-reposado",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "agave-syrup",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "chilli",
+          "unit": "text",
+          "label": "A ¼-inch piece"
+        },
+        {
+          "ingredient": "cilantro",
+          "amount": 10,
+          "unit": "count",
+          "label": "leaves"
+        }
+      ]
+    },
+    "pimms-cup": {},
+    "pina-colada": {
+      "name": "Piña Colada"
+    },
+    "pinch-hitter": {
+      "source": {
+        "name": "Imbibe",
+        "url": "https://imbibemagazine.com/recipe/derek-brown-pinch-hitter-recipe/"
+      }
+    },
+    "pink-lady": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "apple-brandy",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grenadine",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 30,
+          "unit": "ml",
+          "note": "One egg white."
+        }
+      ]
+    },
+    "pisco-sour": {
+      "lines": [
+        {
+          "ingredient": "pisco",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 30,
+          "unit": "ml",
+          "note": "One egg white."
+        }
+      ],
+      "corrections": [
+        "Egg white restored as one whole white (imported as optional drops)."
+      ]
+    },
+    "porn-star-martini": {
+      "id": "pornstar-martini",
+      "name": "Pornstar Martini",
+      "aka": [
+        "Passion Fruit Martini"
+      ],
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Porn_star_martini"
+      },
+      "lines": [
+        {
+          "ingredient": "vanilla-vodka",
+          "amount": 40,
+          "unit": "ml",
+          "subs": [
+            {
+              "use": "vodka",
+              "note": "Plain vodka works; the vanilla sugar carries the note."
+            }
+          ]
+        },
+        {
+          "ingredient": "passion-fruit-liqueur",
+          "amount": 10,
+          "unit": "ml",
+          "as": "Passoã"
+        },
+        {
+          "ingredient": "passion-fruit-puree",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 2,
+          "unit": "barspoon",
+          "as": "Vanilla sugar"
+        },
+        {
+          "ingredient": "sparkling-wine",
+          "unit": "text",
+          "label": "A shot glass on the side",
+          "as": "Champagne",
+          "optional": true
+        }
+      ],
+      "corrections": [
+        "Replaced with the recipe on Wikipedia: the imported version had no passion fruit purée."
+      ]
+    },
+    "porto-flip": {
+      "lines": [
+        {
+          "ingredient": "brandy",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "port",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg",
+          "amount": 1,
+          "unit": "count",
+          "label": "yolk",
+          "as": "Egg"
+        }
+      ],
+      "corrections": [
+        "Port restored from the IBA recipe (imported as red wine)."
+      ]
+    },
+    "queens-park-swizzle": {},
+    "rabo-de-galo": {},
+    "ramos-fizz": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cream",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 30,
+          "unit": "ml",
+          "note": "One egg white."
+        },
+        {
+          "ingredient": "orange-flower-water",
+          "amount": 3,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "vanilla-extract",
+          "amount": 2,
+          "unit": "drop"
+        },
+        {
+          "ingredient": "soda-water",
+          "unit": "top"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: 30 ml syrup, 60 ml cream, three dashes of orange flower water and two drops of vanilla."
+      ]
+    },
+    "rattlesnake": {},
+    "red-hook": {},
+    "remember-the-maine": {},
+    "revolver": {},
+    "ritz-cocktail": {},
+    "rome-with-a-view": {},
+    "rum-old-fashioned": {},
+    "russian-spring-punch": {},
+    "rusty-nail": {},
+    "saturn": {},
+    "sazerac": {
+      "lines": [
+        {
+          "ingredient": "cognac",
+          "amount": 50,
+          "unit": "ml",
+          "subs": [
+            {
+              "use": "rye-whiskey",
+              "note": "Rye is the modern New Orleans standard."
+            }
+          ]
+        },
+        {
+          "ingredient": "absinthe",
+          "amount": 10,
+          "unit": "ml",
+          "note": "To rinse the glass."
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 1,
+          "unit": "count",
+          "label": "cube"
+        },
+        {
+          "ingredient": "peychauds-bitters",
+          "amount": 2,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "Restored to the IBA recipe, which is built on Cognac; the imported version used rye, kept here as the stand-in."
+      ]
+    },
+    "scofflaw": {},
+    "screwdriver": {},
+    "sea-breeze": {},
+    "seelbach": {},
+    "sex-on-the-beach": {},
+    "sidecar": {},
+    "siesta": {
+      "source": {
+        "name": "The PDT Cocktail Book",
+        "url": "https://www.amazon.com/PDT-Cocktail-Book-Bartenders-Celebrated/dp/1402779232/"
+      }
+    },
+    "singapore-sling": {},
+    "skeleton-key": {},
+    "southside": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "mint",
+          "amount": 5,
+          "unit": "count",
+          "max": 6,
+          "label": "leaves"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "optional": true
+        }
+      ],
+      "corrections": [
+        "Lemon juice corrected to the IBA's 30 ml (imported as 22.5 ml).",
+        "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+      ]
+    },
+    "spicy-fifty": {
+      "lines": [
+        {
+          "ingredient": "vanilla-vodka",
+          "amount": 50,
+          "unit": "ml",
+          "subs": [
+            {
+              "use": "vodka",
+              "note": "Plain vodka works; the drink loses its vanilla note."
+            }
+          ]
+        },
+        {
+          "ingredient": "elderflower-cordial",
+          "amount": 15,
+          "unit": "ml",
+          "subs": [
+            {
+              "use": "elderflower-liqueur",
+              "note": "A little stronger and less sweet than the cordial."
+            }
+          ]
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "honey-syrup",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "chilli",
+          "amount": 2,
+          "unit": "count",
+          "label": "thin slices"
+        }
+      ],
+      "corrections": [
+        "Vanilla vodka and elderflower cordial restored from the IBA recipe (imported as plain vodka and elderflower liqueur)."
+      ]
+    },
+    "stinger": {},
+    "suffering-bastard": {},
+    "sunflower-cocktail-recipe": {
+      "id": "sunflower",
+      "name": "Sunflower"
+    },
+    "temperance-grapefruit-collins": {},
+    "tequila-sunrise": {},
+    "the-greenpoint": {
+      "id": "greenpoint",
+      "name": "Greenpoint"
+    },
+    "the-infante": {
+      "id": "infante",
+      "name": "Infante"
+    },
+    "the-st-germain-spritz": {
+      "id": "st-germain-spritz",
+      "name": "St-Germain Spritz"
+    },
+    "three-dots-and-a-dash": {},
+    "ti-punch": {
+      "patch": {
+        "lime": {
+          "unit": "text",
+          "label": "A coin-sized slice",
+          "as": "Lime",
+          "amount": null
+        }
+      },
+      "corrections": [
+        "The lime is a small disc cut from the side of the fruit, not a whole lime as imported."
+      ]
+    },
+    "tia-mia": {},
+    "tipperary": {},
+    "tommys-margarita": {},
+    "tonic-rickey": {},
+    "toronto": {},
+    "treacle": {},
+    "trinidad-sour": {},
+    "tuxedo": {
+      "lines": [
+        {
+          "ingredient": "old-tom-gin",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "dry-vermouth",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "maraschino",
+          "amount": 0.5,
+          "unit": "barspoon"
+        },
+        {
+          "ingredient": "absinthe",
+          "amount": 0.25,
+          "unit": "barspoon"
+        },
+        {
+          "ingredient": "orange-bitters",
+          "amount": 3,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "Corrected to the IBA recipe: Old Tom gin, half a bar spoon of maraschino and a quarter of absinthe (imported as teaspoons)."
+      ]
+    },
+    "twelve-mile-limit": {},
+    "vesper": {},
+    "vieux-carre": {},
+    "vitamin-parade": {},
+    "ward-eight": {},
+    "whiskey-sour": {
+      "lines": [
+        {
+          "ingredient": "bourbon",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "simple-syrup",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 15,
+          "unit": "ml",
+          "optional": true
+        }
+      ],
+      "corrections": [
+        "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+      ]
+    },
+    "whisky-highball": {
+      "name": "Whisky Highball",
+      "lines": [
+        {
+          "ingredient": "whiskey",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "soda-water",
+          "amount": 120,
+          "unit": "top"
+        }
+      ]
+    },
+    "white-lady": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lemon-juice",
+          "amount": 20,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Measures corrected to the IBA's 40 / 30 / 20 ml."
+      ]
+    },
+    "white-negroni": {},
+    "white-russian": {},
+    "yellow-bird": {},
+    "zombie": {
+      "lines": [
+        {
+          "ingredient": "jamaican-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "aged-rum",
+          "amount": 45,
+          "unit": "ml",
+          "as": "Gold Puerto Rican rum"
+        },
+        {
+          "ingredient": "demerara-rum",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "falernum",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grapefruit-juice",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cinnamon-syrup",
+          "amount": 5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grenadine",
+          "amount": 1,
+          "unit": "tsp"
+        },
+        {
+          "ingredient": "angostura-bitters",
+          "amount": 1,
+          "unit": "dash"
+        },
+        {
+          "ingredient": "pastis",
+          "amount": 6,
+          "unit": "drop",
+          "as": "Pernod"
+        }
+      ],
+      "corrections": [
+        "Donn's Mix written out as its parts: two of grapefruit juice to one of cinnamon syrup."
+      ]
+    }
+  }
+}

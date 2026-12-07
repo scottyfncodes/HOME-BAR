@@ -1,0 +1,25 @@
+{
+  "id": "queens-park-swizzle",
+  "description": "A tall glass of crushed ice stacked in three colors: mint at the bottom, dark rum and lime through the middle, a red cap of bitters on top. It frosts the glass and changes as the layers mix.",
+  "steps": [
+    "Strip the leaves from the mint sprigs and press them gently with the simple syrup in the bottom of a highball glass.",
+    "Add the dark rum and lime juice, then fill the glass most of the way with crushed ice.",
+    "Swizzle with a bar spoon, spinning it between your palms, until the outside of the glass frosts over.",
+    "Top up with more crushed ice and dash the Angostura and Peychaud's bitters over the surface.",
+    "Garnish with a fresh mint sprig."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "swizzled",
+  "family": "swizzle",
+  "flavors": ["minty", "refreshing", "spiced"],
+  "era": "classic",
+  "difficulty": 3,
+  "minutes": 6,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "accent": "#a3301f", "accentAt": "top", "garnish": "mint" },
+  "history": {
+    "text": "Named for the Queen's Park Hotel in Port of Spain, Trinidad, where it was first made in the 1920s, when Prohibition was sending well-to-do Americans to the Caribbean to drink legally. Trader Vic's called it \"the most delightful form of anesthesia given out today\" in 1946. The original hotel closed in 1996.",
+    "source": "https://en.wikipedia.org/wiki/Queen%27s_Park_Swizzle"
+  }
+}

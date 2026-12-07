@@ -1,0 +1,22 @@
+{
+  "id": "salty-dog",
+  "description": "Grapefruit juice and gin behind a rim of salt, which tames the bitterness and makes the fruit taste sweeter. Bracing, simple and good with a late breakfast.",
+  "steps": [
+    "Wet the rim of a highball glass with a little of the grapefruit juice and dip it in salt.",
+    "Fill the glass with ice, taking care not to knock the rim.",
+    "Pour in the gin and grapefruit juice.",
+    "Stir gently for about 10 seconds."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bright", "bitter", "refreshing"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Salted rim", "ingredient": "salt" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "salt-rim" },
+  "riffOn": "greyhound"
+}

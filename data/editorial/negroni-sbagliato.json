@@ -1,0 +1,22 @@
+{
+  "id": "negroni-sbagliato",
+  "description": "A Negroni with Prosecco where the gin should be: still bittersweet, but lighter, fizzier and far easier to have a second of. Made for the hour before dinner.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the sweet vermouth and Campari and stir briefly to chill.",
+    "Top with the Prosecco and stir once, gently.",
+    "Garnish with an orange wheel."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "negroni",
+  "flavors": ["bitter", "sweet", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange wheel", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "negroni"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "aperol-spritz",
+  "description": "Bittersweet orange, bubbles and a lot of ice. Light enough to drink in the sun before dinner, and about as hard to make as pouring a glass of wine.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the Prosecco, then the Aperol.",
+    "Add the splash of soda water.",
+    "Stir gently, once or twice, so the bubbles survive.",
+    "Garnish with a slice of orange."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["refreshing", "bitter", "fruity"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#ee8a3a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "The spritz goes back to the 1800s in Habsburg-ruled Veneto, where newcomers asked for a spray of water (spritzen in German) to lighten the local wine. Bitter aperitifs were added in Venice or Padua between the 1920s and 1930s; Aperol itself dates from Padua in 1919. The modern recipe, with Prosecco rather than still wine, was only set in the 1970s.",
+    "source": "https://en.wikipedia.org/wiki/Spritz_(cocktail)"
+  }
+}

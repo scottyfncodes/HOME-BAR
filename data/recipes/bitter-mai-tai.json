@@ -1,0 +1,38 @@
+{
+  "id": "bitter-mai-tai",
+  "name": "Bitter Mai Tai",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/bitter-mai-tai-2/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "mint bouquet"
+}

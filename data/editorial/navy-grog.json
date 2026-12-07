@@ -1,0 +1,23 @@
+{
+  "id": "navy-grog",
+  "description": "Three rums, lime, grapefruit and honey with a prickle of allspice: tart, deep and stronger than all that citrus lets on. About as close as tiki gets to a cold-weather drink.",
+  "steps": [
+    "Shake the three rums, honey syrup, lime juice, grapefruit juice and allspice dram hard with ice for 10 to 12 seconds.",
+    "Strain into a large rocks glass filled with crushed ice.",
+    "Serve with a straw. If you have frozen an ice cone, stand it in the glass around the straw in place of the crushed ice."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["boozy", "bright", "spiced"],
+  "era": "classic",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [{ "text": "Ice cone around the straw" }],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "First created by Donn Beach and served for many years at his Don the Beachcomber restaurants, where the menu limited customers to two, or sometimes three. The Trader Vic's version is significantly different and includes allspice dram. Grog itself goes back to the rum and water introduced into the Royal Navy in 1740 by Vice Admiral Edward Vernon, nicknamed Old Grog.",
+    "source": "https://en.wikipedia.org/wiki/Navy_Grog"
+  }
+}

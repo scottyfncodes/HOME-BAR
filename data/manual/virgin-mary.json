@@ -1,0 +1,49 @@
+{
+  "id": "virgin-mary",
+  "name": "Virgin Mary",
+  "aka": [
+    "Virgin Bloody Mary"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bloody_Mary_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "tomato-juice",
+      "amount": 135,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "worcestershire",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "hot-sauce",
+      "amount": 1,
+      "unit": "dash",
+      "as": "Tabasco"
+    },
+    {
+      "ingredient": "celery-salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "black-pepper",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "garnishText": "Celery, and a lemon wedge if you like.",
+  "corrections": [
+    "Wikipedia defines it as a Bloody Mary with the vodka replaced by more tomato juice; built here from the page's Bloody Mary measures."
+  ]
+}

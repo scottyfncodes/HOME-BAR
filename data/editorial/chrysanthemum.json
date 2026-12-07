@@ -1,0 +1,25 @@
+{
+  "id": "chrysanthemum",
+  "description": "Dry vermouth leads, Bénédictine adds honeyed herbs and absinthe a whisper of anise. Low in alcohol, fragrant and well suited to the hour before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the dry vermouth, Bénédictine and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "floral", "sweet"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Sometimes credited to the Savoy Cocktail Book of 1930, but an earlier recipe appears in Hugo Ensslin's Recipes for Mixed Drinks (1916). Ensslin used equal parts vermouth and Bénédictine; most modern versions follow Harry Craddock's two to one, which stops the liqueur's sweetness from taking over.",
+    "source": "https://en.wikipedia.org/wiki/Chrysanthemum_(cocktail)"
+  }
+}

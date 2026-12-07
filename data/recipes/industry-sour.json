@@ -1,0 +1,32 @@
+{
+  "id": "industry-sour",
+  "name": "Industry Sour",
+  "source": {
+    "name": "The Educated Barfly",
+    "url": "https://www.theeducatedbarfly.com/industry-sour/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "fernet",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Dehydrated Lime Wheel"
+}

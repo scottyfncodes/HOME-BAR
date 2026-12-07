@@ -1,0 +1,21 @@
+{
+  "id": "old-friend",
+  "description": "Pink, bitter and grapefruity, with elderflower smoothing the Campari just enough. Pour it before dinner for anyone who finds a Negroni too heavy.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, Campari, elderflower liqueur and grapefruit juice hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Squeeze a lemon twist over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bitter", "bright", "floral"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+}

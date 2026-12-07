@@ -1,0 +1,33 @@
+{
+  "id": "lemon-drop-martini",
+  "name": "Lemon drop Martini",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/lemon-drop-martini/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Citron vodka",
+      "note": "The IBA specifies citron vodka; plain vodka works."
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with sugar rim around the glass.",
+  "corrections": [
+    "Citron vodka restored from the IBA recipe (imported as plain vodka)."
+  ]
+}

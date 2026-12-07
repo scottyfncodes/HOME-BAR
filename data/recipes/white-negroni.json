@@ -1,0 +1,27 @@
+{
+  "id": "white-negroni",
+  "name": "White Negroni",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/white-negroni-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon peel"
+}

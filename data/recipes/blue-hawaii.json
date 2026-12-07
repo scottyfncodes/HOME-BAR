@@ -1,0 +1,47 @@
+{
+  "id": "blue-hawaii",
+  "name": "Blue Hawaii",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/blue-hawaii/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "vodka",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blue-curacao",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "sliced pineapple, pineapple fronds, orchid"
+}

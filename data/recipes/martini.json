@@ -1,0 +1,29 @@
+{
+  "id": "martini",
+  "name": "Dry Martini",
+  "aka": [
+    "Martini"
+  ],
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/dry-martini/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Squeeze oil from lemon peel onto the drink, or garnish with green olives if requested.",
+  "corrections": [
+    "Vermouth corrected to the IBA's 10 ml (imported as 30 ml with optional orange bitters)."
+  ]
+}

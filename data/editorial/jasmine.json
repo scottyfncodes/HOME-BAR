@@ -1,0 +1,21 @@
+{
+  "id": "jasmine",
+  "description": "Tastes uncannily like fresh pink grapefruit juice, though there is none in it. Dry, tart and only gently bitter, which makes it a kind introduction to Campari.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, lemon juice, Cointreau and Campari hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "bitter", "dry"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" }
+}

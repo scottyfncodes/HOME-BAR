@@ -1,0 +1,28 @@
+{
+  "id": "mai-tai",
+  "description": "Two rums, lime and the almond of orgeat: tart, nutty and far drier than the fruit-punch versions suggest. Make this one to find out what tiki tastes like when nobody reaches for the juice carton.",
+  "steps": [
+    "Shake the two rums, orange curaçao, orgeat, lime juice and simple syrup with ice for 10 seconds.",
+    "Strain into a large rocks glass packed with crushed ice.",
+    "Garnish with a pineapple spear, a few mint leaves and a strip of lime peel."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["bright", "nutty", "rich"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Pineapple spear", "ingredient": "pineapple" },
+    { "text": "Mint leaves", "ingredient": "mint" },
+    { "text": "Lime peel", "ingredient": "lime" }
+  ],
+  "look": { "color": "#e2b45a", "body": "cloudy", "garnish": "mint" },
+  "history": {
+    "text": "Victor Bergeron claimed to have invented it in 1944 at his restaurant, Trader Vic's, in Oakland, California. Donn Beach claimed a 1933 creation, although a longtime colleague said Beach only meant it was based on his Q.B. Cooler. Trader Vic's kept the recipe unpublished for nearly 30 years, which left competitors guessing. The name is allegedly from the Tahitian word for \"good\".",
+    "source": "https://en.wikipedia.org/wiki/Mai_Tai"
+  }
+}

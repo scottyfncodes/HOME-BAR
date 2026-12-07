@@ -1,0 +1,26 @@
+{
+  "id": "remember-the-maine",
+  "description": "Dark, a little strange and very good on a cold evening. Cherry liqueur deepens the rye and vermouth, and a dash of absinthe lifts the whole thing just off the ground.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, sweet vermouth, cherry liqueur and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a brandied cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["boozy", "rich", "herbal"],
+  "era": "forgotten-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Brandied cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "cherry" },
+  "history": {
+    "text": "First documented in Charles H. Baker Jr.'s The Gentleman's Companion (1939), where he describes drinking it in Havana in 1933. The name comes from a rallying cry that followed the explosion of the USS Maine in Havana Harbor in 1898, an event that helped bring on the Spanish-American War.",
+    "source": "https://en.wikipedia.org/wiki/Remember_the_Maine_(cocktail)"
+  },
+  "riffOn": "manhattan"
+}

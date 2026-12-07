@@ -1,0 +1,32 @@
+{
+  "id": "remember-the-maine",
+  "name": "Remember the Maine",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/remember-the-maine/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 2,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "brandied cherry (preferably Luxardo)"
+}

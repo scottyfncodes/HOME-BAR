@@ -1,0 +1,42 @@
+{
+  "id": "lost-lake",
+  "name": "Lost Lake",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/lost-lake/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "passion-fruit-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "pineapple crescent, pineapple fronds, edible flower"
+}

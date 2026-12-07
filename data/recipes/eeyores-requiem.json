@@ -1,0 +1,42 @@
+{
+  "id": "eeyores-requiem",
+  "name": "Eeyore’s Requiem",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/eeyores-requiem/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "gin",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fernet",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange twist"
+}

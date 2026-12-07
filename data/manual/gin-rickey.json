@@ -1,0 +1,33 @@
+{
+  "id": "gin-rickey",
+  "name": "Gin Rickey",
+  "aka": [
+    "Rickey"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Rickey_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime",
+      "amount": 0.5,
+      "unit": "count",
+      "label": "lime",
+      "as": "Lime",
+      "note": "Squeezed, with the shell dropped in."
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top",
+      "as": "Sparkling mineral water"
+    }
+  ],
+  "garnishText": "The squeezed lime half."
+}

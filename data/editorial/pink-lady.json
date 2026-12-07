@@ -1,0 +1,25 @@
+{
+  "id": "pink-lady",
+  "description": "Do not let the color fool you. Under the pale pink foam is a dry, tart gin sour with a streak of apple brandy, and the grenadine is there for blush more than sweetness.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, apple brandy, grenadine, lemon juice and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a brandied cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "dry"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Brandied cherry", "ingredient": "cocktail-cherry" }],
+  "look": { "color": "#e58a9b", "body": "cloudy", "head": true, "garnish": "cherry" },
+  "history": {
+    "text": "Its exact origin is unknown. The name is sometimes said to come from the 1911 Broadway musical The Pink Lady, or to honor its star Hazel Dawn, and the drink was already widely known during Prohibition. In its most basic form it is only gin, grenadine and egg white, as in the Cafe Royal Cocktail Book of 1937; lemon juice is a frequent addition.",
+    "source": "https://en.wikipedia.org/wiki/Pink_lady_(cocktail)"
+  }
+}

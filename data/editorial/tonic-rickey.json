@@ -1,0 +1,21 @@
+{
+  "id": "tonic-rickey",
+  "description": "Lime, tonic and soda under a red cap of bitters: sharp, lightly bitter and very cold. It has the snap of a Gin Rickey for the afternoons when you would rather skip the gin.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the lime juice and simple syrup.",
+    "Top with the tonic water and soda water and stir once, gently.",
+    "Dash the bitters over the top and leave them to drift down through the drink."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["refreshing", "bitter", "bright"],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Angostura bitters dashed on top", "ingredient": "angostura-bitters" }],
+  "look": { "color": "#eef0d6", "body": "clear", "accent": "#8e3a22", "accentAt": "top", "garnish": "none" },
+  "riffOn": "gin-rickey"
+}

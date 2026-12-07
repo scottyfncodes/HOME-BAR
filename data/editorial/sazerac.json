@@ -1,0 +1,26 @@
+{
+  "id": "sazerac",
+  "description": "A stiff, cold measure of cognac seasoned with sugar and Peychaud's bitters, served without ice in a glass that smells of absinthe. The ritual is half the pleasure.",
+  "steps": [
+    "Fill a rocks glass with ice, pour in the absinthe and set it aside to chill.",
+    "In a mixing glass, crush the sugar cube with the Peychaud's bitters until it breaks down.",
+    "Add the cognac and ice and stir for 20 to 30 seconds.",
+    "Swirl the rocks glass, then tip out the ice and excess absinthe, leaving the inside coated.",
+    "Strain the drink into the rinsed glass.",
+    "Twist a strip of lemon zest over the surface and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": ["boozy", "herbal", "rich"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Lemon zest", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Named for Sazerac de Forge et Fils, the cognac it was first made with at the Sazerac Coffee House in New Orleans. Rye replaced cognac around 1870, a change attributed to the vine blight in France. The recipe first appeared in print in 1908, in William Boothby's The World's Drinks and How to Mix Them, and in 2008 the Louisiana Legislature proclaimed it the official cocktail of New Orleans.",
+    "source": "https://en.wikipedia.org/wiki/Sazerac"
+  }
+}

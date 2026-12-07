@@ -1,0 +1,20 @@
+{
+  "id": "royal-hawaiian",
+  "description": "Gin goes to the tropics. Pineapple and almond soften it, lemon keeps it sharp, and the result is lighter and drier than most drinks with an island name.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, lemon juice, orgeat and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a small sprig of mint."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["tropical", "bright", "nutty"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "mint" }
+}

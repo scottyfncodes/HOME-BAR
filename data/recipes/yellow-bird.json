@@ -1,0 +1,32 @@
+{
+  "id": "yellow-bird",
+  "name": "Yellow Bird",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/yellow-bird/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "galliano",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

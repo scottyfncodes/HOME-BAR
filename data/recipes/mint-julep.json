@@ -1,0 +1,38 @@
+{
+  "id": "mint-julep",
+  "name": "Mint Julep",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/mint-julep/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 4,
+      "unit": "count",
+      "label": "sprigs"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp",
+      "as": "Powdered sugar"
+    },
+    {
+      "ingredient": "water",
+      "amount": 2,
+      "unit": "tsp"
+    }
+  ],
+  "garnishText": "Garnish with a mint sprig.",
+  "corrections": [
+    "Corrected to the IBA recipe: powdered sugar and water (imported as 22.5 ml syrup)."
+  ]
+}

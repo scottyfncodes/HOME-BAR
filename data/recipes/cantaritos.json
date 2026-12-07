@@ -1,0 +1,43 @@
+{
+  "id": "cantaritos",
+  "name": "Cantaritos",
+  "source": {
+    "name": "Bar Assistant open recipe data",
+    "url": "https://github.com/bar-assistant/data"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 2,
+      "unit": "pinch",
+      "optional": true
+    }
+  ],
+  "garnishText": "Citrus wedges"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "don-lockwood",
+  "name": "Don Lockwood",
+  "source": {
+    "name": "Steve the Bartender",
+    "url": "https://stevethebartender.com.au/don-lockwood-cocktail-recipe/?utm_source=convertkit&utm_medium=email&utm_campaign=%F0%9F%8D%AB%20Cocktails%20with%20Chocolate%20Bitters!%20-%2017325570"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "islay-scotch",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ]
+}

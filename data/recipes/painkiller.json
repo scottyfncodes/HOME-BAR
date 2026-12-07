@@ -1,0 +1,32 @@
+{
+  "id": "painkiller",
+  "name": "Painkiller",
+  "source": {
+    "name": "Food & Wine",
+    "url": "https://www.foodandwine.com/painkiller-cocktail-recipe-11749373?hid=dec8fc2165b72d88598eae22c0501f2158b61050&did=18311640-20250705&utm_campaign=faw-bottle-service_newsletter&utm_source=faw&utm_medium=email&utm_content=070525&lctg=dec8fc2165b72d88598eae22c0501f2158b61050&lr_input=0b09e40904724adff668f21361ae04dde7989c3ffd9deb3afb8c6bde01b57ac1"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream-of-coconut",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Pineapple wedge"
+}

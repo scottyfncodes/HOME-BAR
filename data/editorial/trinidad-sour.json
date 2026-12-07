@@ -1,0 +1,24 @@
+{
+  "id": "trinidad-sour",
+  "description": "A full measure of Angostura bitters as the base, and somehow it works: clove, cinnamon and bitter bark wrapped in almond and lemon. Dark red, rich, and like nothing else you can make.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the Angostura bitters, orgeat, lemon juice and rye hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["spiced", "bitter", "nutty", "rich"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#8e3a22", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Giuseppe Gonzalez introduced it at a competition in 2009, where it failed to make the top ten. It caught on regardless. Unusually, the bitters are the base of the drink and its largest ingredient in the IBA recipe, where most cocktails use them only as a seasoning.",
+    "source": "https://en.wikipedia.org/wiki/Trinidad_sour"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "vesper",
+  "description": "Mostly gin, stiffened with vodka and softened by a little Lillet. Colder, stronger and cleaner than a Martini, with a faint floral bitterness at the end. One is plenty.",
+  "steps": [
+    "Chill a martini glass.",
+    "Shake the gin, vodka and Lillet Blanc hard with ice for 10 to 12 seconds, until the shaker is painfully cold.",
+    "Strain into the chilled glass.",
+    "Garnish with a long, thin strip of lemon peel."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": ["boozy", "dry", "floral"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Long strip of lemon peel", "ingredient": "lemon" }],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Ian Fleming put it in his 1953 novel Casino Royale, where James Bond dictates the recipe to a barman and later names it after Vesper Lynd. An inscription by Fleming credits his friend Ivar Bryce with mixing the first one. The original called for Kina Lillet, which is no longer made; Lillet Blanc is the usual stand-in.",
+    "source": "https://en.wikipedia.org/wiki/Vesper_(cocktail)"
+  },
+  "riffOn": "martini"
+}

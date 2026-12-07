@@ -1,0 +1,21 @@
+{
+  "id": "bebbo",
+  "description": "Honey, lemon and a little orange juice make this a rounder, juicier Bee's Knees. Soft and sunny, with enough gin to keep it from tasting like breakfast.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, lemon juice, orange juice and honey syrup hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Dot the surface with Angostura bitters."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "sweet"],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Angostura bitters, dotted on top", "ingredient": "angostura-bitters" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "bitters" },
+  "riffOn": "bees-knees"
+}

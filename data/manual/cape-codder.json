@@ -1,0 +1,29 @@
+{
+  "id": "cape-codder",
+  "name": "Cape Codder",
+  "aka": [
+    "Vodka Cranberry",
+    "Cape Cod"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Cape_Codder_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cranberry-juice",
+      "amount": 150,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lime slice.",
+  "corrections": [
+    "Wikipedia records ratios from 1:1.5 to 1:4 of vodka to cranberry juice; set here at 1:3."
+  ]
+}

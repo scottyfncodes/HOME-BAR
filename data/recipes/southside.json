@@ -1,0 +1,45 @@
+{
+  "id": "southside",
+  "name": "Southside",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/southside/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 5,
+      "max": 6,
+      "unit": "count",
+      "label": "leaves"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "garnishText": "Garnish with mint springs.",
+  "corrections": [
+    "Lemon juice corrected to the IBA's 30 ml (imported as 22.5 ml).",
+    "The IBA says 'a few drops of egg white'; 15 ml (half a white) is the usual bar measure."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "eastside",
+  "description": "Cool cucumber and mint running through a sharp gin and lime sour. About as refreshing as a strong drink gets, and made for a hot evening.",
+  "steps": [
+    "Chill a coupe.",
+    "In a shaker, muddle three of the cucumber slices with the simple syrup, then add the mint leaves and press them gently.",
+    "Add the gin and lime juice and shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine sieve into the chilled coupe, to catch the flecks of mint and cucumber.",
+    "Garnish with the remaining cucumber slice and a mint sprig."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["refreshing", "minty", "bright"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Cucumber slice", "ingredient": "cucumber" },
+    { "text": "Mint sprig", "ingredient": "mint" }
+  ],
+  "look": { "color": "#b9cf8e", "body": "cloudy", "garnish": "cucumber" },
+  "riffOn": "southside"
+}

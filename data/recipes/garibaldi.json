@@ -1,0 +1,22 @@
+{
+  "id": "garibaldi",
+  "name": "Garibaldi",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/dantes-garibaldi/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "campari",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange wedge"
+}

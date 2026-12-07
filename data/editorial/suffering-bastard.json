@@ -1,0 +1,28 @@
+{
+  "id": "suffering-bastard",
+  "description": "Gin and cognac share a glass with lime, bitters and plenty of ginger beer. Dry, spicy and bracing: a mule with more going on, and a decent answer to a hot day or a slow morning.",
+  "steps": [
+    "Shake the cognac, gin, lime juice and Angostura bitters with ice for about 10 seconds.",
+    "Pour everything, ice included, into a highball glass.",
+    "Top with the ginger beer and stir once, gently.",
+    "Garnish with a mint sprig and, if you like, a slice of orange."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": ["spiced", "refreshing", "bright"],
+  "era": "classic",
+  "occasions": ["brunch"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Orange slice, optional", "ingredient": "orange" }
+  ],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "mint" },
+  "history": {
+    "text": "According to Jeff Berry and others, it was created in 1942 by Joe Scialom, bartender at Shepheard's Hotel in Cairo, as a hangover cure for Allied troops who complained about the local liquor; his handwritten recipe called for brandy. Trader Vic later used the same name for a quite different drink based on rum.",
+    "source": "https://en.wikipedia.org/wiki/Suffering_bastard"
+  }
+}

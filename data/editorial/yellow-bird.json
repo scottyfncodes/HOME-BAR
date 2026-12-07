@@ -1,0 +1,23 @@
+{
+  "id": "yellow-bird",
+  "description": "Rum and lime with Galliano's vanilla and anise running through, plus a little orange. Sunny yellow and sweet-tart, it suits a warm evening and anyone who finds a Daiquiri too plain.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, Galliano, triple sec and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "sweet", "herbal"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#e9c55a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Where the name comes from is unclear. Some sources tie it to the Haitian tune Yellow Bird, rewritten in English in 1957; Arthur Lyman's 1961 hit version was played weekly at the Shell Bar in Hawaii, a possible birthplace of the drink. Others say it is simply named for the sunny color the Galliano gives it.",
+    "source": "https://en.wikipedia.org/wiki/Yellow_bird_(cocktail)"
+  }
+}

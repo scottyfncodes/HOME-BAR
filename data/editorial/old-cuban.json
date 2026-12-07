@@ -1,0 +1,28 @@
+{
+  "id": "old-cuban",
+  "description": "Somewhere between a Mojito and a Champagne cocktail: aged rum, mint and lime, dressed up with bitters and bubbles. Festive without being sugary, and a good first drink of a party.",
+  "steps": [
+    "Chill a coupe.",
+    "Gently press the mint leaves with the simple syrup and lime juice in the bottom of a shaker.",
+    "Add the aged rum and Angostura bitters, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe to catch the mint.",
+    "Top with the sparkling wine.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sparkling",
+  "flavors": ["minty", "bright", "refreshing"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Mint sprig", "ingredient": "mint" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "mint" },
+  "history": {
+    "text": "The bartender Audrey Saunders created the Old Cuban in 2001. It has since been adopted by the International Bartenders Association as one of its official cocktails.",
+    "source": "https://en.wikipedia.org/wiki/Old_Cuban"
+  },
+  "riffOn": "mojito"
+}

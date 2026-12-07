@@ -1,0 +1,25 @@
+{
+  "id": "cape-codder",
+  "description": "Tart, dry and bright red, the vodka cranberry asks nothing of you but ice and a lime. Make it when the bar is one bottle and a carton of juice.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka, then the cranberry juice.",
+    "Stir briefly to combine.",
+    "Garnish with a lime slice."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "dry", "refreshing"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lime slice", "ingredient": "lime" }],
+  "look": { "color": "#d9546a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lime" },
+  "history": {
+    "text": "Conceived in 1945 by the Ocean Spray cranberry growers' cooperative on Cape Cod, Massachusetts, under the name Red Devil. The Cape Codder name dates from the early 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Cape_Codder_(cocktail)"
+  }
+}

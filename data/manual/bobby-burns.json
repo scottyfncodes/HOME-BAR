@@ -1,0 +1,27 @@
+{
+  "id": "bobby-burns",
+  "name": "Bobby Burns",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bobby_Burns_(drink)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 3,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon peel, squeezed over the top."
+}

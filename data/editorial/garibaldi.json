@@ -1,0 +1,26 @@
+{
+  "id": "garibaldi",
+  "description": "Campari and fresh orange juice, nothing else. The juice softens the bitterness into something close to a grown-up breakfast drink, equally at home at brunch or before dinner.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the Campari.",
+    "Add the freshly squeezed orange juice; if you have a blender or a milk frother, whip the juice for a few seconds first so it pours fluffy.",
+    "Stir briefly to combine.",
+    "Garnish with an orange wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bitter", "fruity", "refreshing"],
+  "era": "classic",
+  "occasions": ["aperitivo", "brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange wedge", "ingredient": "orange" }],
+  "look": { "color": "#ee8a3a", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "orange" },
+  "history": {
+    "text": "Popularized around 1960 and named after Giuseppe Garibaldi, the general associated with Italian unification. The ingredients are said to stand for the country coming together: Campari from Milan in the north, oranges from Sicily in the south. It was on the IBA's official list in 1986 and 1993 and was added again in 2024.",
+    "source": "https://en.wikipedia.org/wiki/Garibaldi_(cocktail)"
+  }
+}

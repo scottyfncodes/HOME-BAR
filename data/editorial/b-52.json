@@ -1,0 +1,24 @@
+{
+  "id": "b-52",
+  "description": "Three sweet liqueurs stacked in stripes: coffee at the bottom, cream in the middle, orange on top. It tastes like a boozy mocha and is over in one swallow.",
+  "steps": [
+    "Pour the coffee liqueur into a shot glass.",
+    "Hold a bar spoon upside down just above the surface and pour the Irish cream very slowly over the back of it, so it settles as a second layer.",
+    "Float the Grand Marnier on top the same way, pouring more slowly still."
+  ],
+  "glass": "shot",
+  "ice": "none",
+  "method": "layered",
+  "family": "shot",
+  "flavors": ["sweet", "coffee", "creamy"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#3a2418", "body": "opaque", "accent": "#efe2c8", "accentAt": "top", "garnish": "none" },
+  "history": {
+    "text": "Its origins are not well documented. One claim is that Peter Fich, head bartender at the Banff Springs Hotel in Alberta, Canada, invented it and named it after the band the B-52's rather than the bomber. An early customer put it on his own restaurant menus, which led to the perception that it began at the Keg Steakhouse in Calgary in 1977.",
+    "source": "https://en.wikipedia.org/wiki/B-52_(cocktail)"
+  }
+}

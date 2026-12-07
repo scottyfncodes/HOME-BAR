@@ -1,0 +1,25 @@
+{
+  "id": "el-presidente",
+  "description": "Rum handled like a Manhattan: stirred with vermouth, a little orange curaçao and just enough grenadine to blush. Light, dry and suited to the hour before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the white rum, dry vermouth, orange curaçao and grenadine with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a twist of orange peel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["dry", "fruity", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#f0a58c", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "A Cuban drink that made its name in Havana from the 1920s to the 1940s, during American Prohibition. Who it honors is disputed: Mario García Menocal, president from 1913 to 1921, or Gerardo Machado, president from 1925 to 1933. One story credits the American bartender Eddie Woelke; another says it was made in Cuba as early as 1915. The original recipe calls for blanc vermouth.",
+    "source": "https://en.wikipedia.org/wiki/El_Presidente_(cocktail)"
+  }
+}

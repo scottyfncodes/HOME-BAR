@@ -1,0 +1,38 @@
+{
+  "id": "gin-gin-mule",
+  "name": "Gin-Gin Mule",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/gin-gin-mule/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mint",
+      "amount": 6,
+      "unit": "count",
+      "label": "sprigs"
+    },
+    {
+      "ingredient": "ginger-beer",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "mint leaves"
+}

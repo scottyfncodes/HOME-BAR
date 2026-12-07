@@ -1,0 +1,37 @@
+{
+  "id": "pinch-hitter",
+  "name": "Pinch Hitter",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/derek-brown-pinch-hitter-recipe/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "lemon-juice",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cider-vinegar",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "aquafaba",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 6,
+      "unit": "drop"
+    }
+  ],
+  "garnishText": "Lemon wheel"
+}

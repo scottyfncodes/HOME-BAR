@@ -1,0 +1,23 @@
+{
+  "id": "gin-rickey",
+  "description": "No sugar at all: just gin, half a lime and fizzy water. Bone dry, tart and very cold, it suits a humid afternoon when anything sweet sounds like hard work.",
+  "steps": [
+    "Squeeze the lime half into a highball glass and drop the spent shell in after it.",
+    "Add the gin, fill the glass with ice and stir briefly.",
+    "Top with cold sparkling water."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["dry", "refreshing", "bright"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "The squeezed lime half, left in the glass", "ingredient": "lime" }],
+  "look": { "color": "#eef0d6", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lime" },
+  "history": {
+    "text": "Created with bourbon at Shoomaker's bar in Washington, D.C., in the 1880s by the bartender George A. Williamson, purportedly in collaboration with the lobbyist Colonel Joe Rickey. It grew more popular when made with gin a decade later, and a Gin Rickey recipe appears in Daly's Bartenders' Encyclopedia in 1903.",
+    "source": "https://en.wikipedia.org/wiki/Rickey_(cocktail)"
+  }
+}

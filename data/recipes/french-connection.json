@@ -1,0 +1,22 @@
+{
+  "id": "french-connection",
+  "name": "French Connection",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/french-connection/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 35,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "amaretto",
+      "amount": 35,
+      "unit": "ml"
+    }
+  ]
+}

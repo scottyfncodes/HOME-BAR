@@ -1,0 +1,21 @@
+{
+  "id": "kamikaze",
+  "description": "Clean, sharp and gone quickly: vodka, orange liqueur and lime in equal parts. Think of a Margarita with the tequila swapped out, served very cold in a small glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the vodka, triple sec and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime slice."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["bright", "fruity", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lime slice", "ingredient": "lime" }],
+  "look": { "color": "#ece4b4", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lime" }
+}

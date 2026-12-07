@@ -1,0 +1,23 @@
+{
+  "id": "death-in-the-afternoon",
+  "description": "Champagne turned cloudy and anise-sweet by a full measure of absinthe. Dry, herbal and a good deal stronger than the bubbles let on, so take it slowly.",
+  "steps": [
+    "Chill a flute.",
+    "Pour the absinthe into the chilled flute.",
+    "Top slowly with very cold Champagne, until the drink turns cloudy and opalescent."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "built",
+  "family": "sparkling",
+  "flavors": ["herbal", "dry", "boozy"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#d3d68a", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "Ernest Hemingway's recipe was published in So Red the Nose, or Breath in the Afternoon, a 1935 cocktail book with contributions from famous authors; the drink shares its name with his 1932 book. His instructions: a jigger of absinthe in a Champagne glass, iced Champagne until it turns opalescent and milky, then drink three to five of them slowly.",
+    "source": "https://en.wikipedia.org/wiki/Death_in_the_Afternoon_(cocktail)"
+  }
+}

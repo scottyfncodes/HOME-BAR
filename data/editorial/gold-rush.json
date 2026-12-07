@@ -1,0 +1,20 @@
+{
+  "id": "gold-rush",
+  "description": "A whiskey sour that trades sugar for honey, and bourbon and honey turn out to be old friends. Round, tart and very hard to get wrong.",
+  "steps": [
+    "Shake the bourbon, honey syrup and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Squeeze a lemon twist over the top and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["rich", "bright", "sweet"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#e0b24e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "whiskey-sour"
+}

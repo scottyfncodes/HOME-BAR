@@ -1,0 +1,28 @@
+{
+  "id": "vieux-carre",
+  "description": "Rye for spice, cognac for fruit, and sweet vermouth and Bénédictine to smooth the two together. A silky, strong sipper with a faint anise lift from the Peychaud's.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the rye, cognac, sweet vermouth, Bénédictine and Peychaud's bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a twist of orange peel and a cherry."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "boozy", "herbal"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "The name is French for old square, after the French Quarter of New Orleans. The drink is credited to Walter Bergeron, a bartender at the Carousel Bar in that city's Hotel Monteleone.",
+    "source": "https://en.wikipedia.org/wiki/Vieux_Carr%C3%A9_(cocktail)"
+  }
+}

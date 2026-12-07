@@ -1,0 +1,21 @@
+{
+  "id": "godfather",
+  "description": "Scotch with a spoonful of almond sweetness from amaretto, stirred over ice. A slow, mellow sipper for after dinner, and a gentle way into whisky for a sweet tooth.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the Scotch and amaretto.",
+    "Stir gently for about 15 seconds.",
+    "Squeeze a strip of lemon peel over the top and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "duo",
+  "flavors": ["boozy", "nutty", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon peel", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" }
+}

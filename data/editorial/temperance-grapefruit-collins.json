@@ -1,0 +1,22 @@
+{
+  "id": "temperance-grapefruit-collins",
+  "description": "A Collins with nothing to sleep off. Grapefruit and lime make it tart and faintly bitter, soda makes it long, and it has enough bite to hold its own at cocktail hour.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the grapefruit juice, lime juice and simple syrup and stir for about 10 seconds.",
+    "Top with the soda water and stir once more, gently.",
+    "Garnish with half a wheel of grapefruit."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "collins",
+  "flavors": ["bright", "refreshing", "bitter"],
+  "era": "contemporary",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Half a grapefruit wheel", "ingredient": "grapefruit" }],
+  "look": { "color": "#f0a58c", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "grapefruit" },
+  "riffOn": "tom-collins"
+}

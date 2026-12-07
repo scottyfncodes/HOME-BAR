@@ -1,0 +1,32 @@
+{
+  "id": "infante",
+  "name": "Infante",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/infante/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "rose-water",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Garnish with freshly ground nutmeg."
+}

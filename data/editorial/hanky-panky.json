@@ -1,0 +1,26 @@
+{
+  "id": "hanky-panky",
+  "description": "Gin and sweet vermouth with a sting in the tail. A small measure of Fernet turns the pair dark, minty and bitter at the edges, which makes it a fine drink for after dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, sweet vermouth and Fernet with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Squeeze a strip of orange peel over the surface, then drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "bitter", "boozy"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "Created by Ada \"Coley\" Coleman, head bartender at the Savoy Hotel's American Bar in London, for the actor Charles Hawtrey. As she told The People newspaper in 1925, he asked for something with a bit of punch in it, drained the glass and called it \"the real hanky-panky\". A recipe appears in Harry Craddock's Savoy Cocktail Book.",
+    "source": "https://en.wikipedia.org/wiki/Hanky_panky_(cocktail)"
+  },
+  "riffOn": "martinez"
+}

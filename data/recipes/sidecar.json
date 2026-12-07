@@ -1,0 +1,27 @@
+{
+  "id": "sidecar",
+  "name": "Sidecar",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/sidecar/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 20,
+      "unit": "ml"
+    }
+  ]
+}

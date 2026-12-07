@@ -1,0 +1,27 @@
+{
+  "id": "whiskey-sour",
+  "description": "Bourbon sharpened with lemon and rounded with sugar. The egg white is optional and worth it: it softens the edges and leaves a silky foam on top.",
+  "steps": [
+    "If using egg white, shake the bourbon, lemon juice, simple syrup and egg white without ice for 10 seconds to build the foam.",
+    "Add ice and shake hard for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with half an orange slice and a cherry."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "rich", "sweet"],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Half an orange slice", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#e2b45a", "body": "cloudy", "head": true, "garnish": "cherry" },
+  "history": {
+    "text": "The oldest known mention of a whiskey sour is in a Wisconsin newspaper, the Waukesha Plain Dealer, in 1870.",
+    "source": "https://en.wikipedia.org/wiki/Whiskey_sour"
+  }
+}

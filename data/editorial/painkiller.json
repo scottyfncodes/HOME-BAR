@@ -1,0 +1,28 @@
+{
+  "id": "painkiller",
+  "description": "Drinks like a beach holiday: pineapple, orange and coconut over dark rum, under a heavy dusting of nutmeg. The rum hides well, so pace yourself.",
+  "steps": [
+    "Shake the dark rum, pineapple juice, orange juice and cream of coconut hard with ice for 10 to 12 seconds.",
+    "Strain into a hurricane glass filled with crushed ice.",
+    "Grate nutmeg generously over the top.",
+    "Garnish with a pineapple wedge."
+  ],
+  "glass": "hurricane",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "creamy", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Freshly grated nutmeg", "ingredient": "nutmeg" },
+    { "text": "Pineapple wedge", "ingredient": "pineapple" }
+  ],
+  "look": { "color": "#e9c55a", "body": "opaque", "garnish": "pineapple" },
+  "history": {
+    "text": "The original was created in the 1970s at the Soggy Dollar Bar on Jost Van Dyke in the British Virgin Islands. The inventor may have been Daphne Henderson, or George and Marie Myrick, earlier owners of the bar. In 1989 Pusser's Rum filed a United States trademark on the name and recipe.",
+    "source": "https://en.wikipedia.org/wiki/Painkiller_(cocktail)"
+  }
+}

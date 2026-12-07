@@ -1,0 +1,25 @@
+{
+  "id": "negroni",
+  "description": "Bitter, sweet and strong in equal measure, and the easiest serious drink there is. If you think you do not like bitter things, start here.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the gin, Campari and sweet vermouth.",
+    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Garnish with half a slice of orange."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Half an orange slice", "ingredient": "orange" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "The equal-parts recipe is first recorded in French cocktail books of the late 1920s, where one calls it the Campari Mixte; the name Negroni does not appear in print for the drink until 1947. The familiar story of a Count Negroni ordering it in Florence in 1919 is a claim, and that drink is said to have differed from the modern one.",
+    "source": "https://en.wikipedia.org/wiki/Negroni"
+  }
+}

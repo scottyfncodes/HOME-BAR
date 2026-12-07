@@ -1,0 +1,27 @@
+{
+  "id": "jungle-bird",
+  "description": "Dark rum and pineapple with Campari cutting straight through the sweetness. The tropical drink for people who order Negronis: fruity up front, bitter at the finish.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the rum, Campari, lime juice, simple syrup and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass.",
+    "Garnish with a lime wedge and a few pineapple fronds."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "bitter", "fruity"],
+  "era": "modern-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Pineapple fronds", "ingredient": "pineapple" },
+    { "text": "Lime wedge", "ingredient": "lime" }
+  ],
+  "look": { "color": "#a3301f", "body": "cloudy", "garnish": "pineapple" },
+  "history": {
+    "text": "Jeffrey Ong, beverage manager at the Kuala Lumpur Hilton, invented it as the welcome drink at the hotel's Aviary Bar, where it debuted on 6 July 1973; the name comes from the tropical birds visible from the bar. Jeff \"Beachbum\" Berry revived it in his 2002 book Intoxica!, and in 2010 Giuseppe González gave it its modern form, with blackstrap rum and less pineapple juice.",
+    "source": "https://en.wikipedia.org/wiki/Jungle_Bird"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "martini",
+  "description": "Cold gin, a little dry vermouth and nothing to hide behind. Bracing, aromatic and very strong, it repays a freezing glass and a gin you like more than any other drink in the book.",
+  "steps": [
+    "Stir the gin and dry vermouth with ice for 20 to 30 seconds, until very cold.",
+    "Strain into a chilled martini glass.",
+    "Squeeze a strip of lemon peel over the surface to release its oil, or garnish with green olives if you prefer."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "boozy", "herbal"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Lemon twist", "ingredient": "lemon" },
+    { "text": "Or green olives, if you prefer", "ingredient": "olive" }
+  ],
+  "look": { "color": "#ebe6d0", "body": "clear", "garnish": "olive" },
+  "history": {
+    "text": "The exact origin is unclear: the name may derive from the Martini brand of vermouth, and a popular theory has the drink evolving from the Martinez. William Boothby's 1907 guide gives possibly the earliest recipe under the name Dry Martini Cocktail, attributed to Charlie Shaw of Los Angeles. By 1922 the usual ratio was two parts gin to one of vermouth, and the vermouth dropped steadily through the century.",
+    "source": "https://en.wikipedia.org/wiki/Martini_(cocktail)"
+  }
+}

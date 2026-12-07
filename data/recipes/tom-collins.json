@@ -1,0 +1,39 @@
+{
+  "id": "tom-collins",
+  "name": "Tom Collins",
+  "aka": [
+    "John Collins"
+  ],
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/john-collins/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a lemon slice and maraschino cherry.",
+  "corrections": [
+    "Gin corrected to the IBA's 45 ml (imported as 60 ml). The IBA lists this drink as the John Collins."
+  ]
+}

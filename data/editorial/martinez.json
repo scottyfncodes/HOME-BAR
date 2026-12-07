@@ -1,0 +1,25 @@
+{
+  "id": "martinez",
+  "description": "Rounder and sweeter than the Martini it is said to have led to: gin and sweet vermouth in equal parts, with a faint cherry-almond note from the maraschino. One for Manhattan drinkers curious about gin.",
+  "steps": [
+    "Stir the gin, sweet vermouth, maraschino and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into a chilled coupe.",
+    "Twist a strip of lemon peel over the drink and drop it in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "sweet", "boozy"],
+  "era": "classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#8e3a22", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "history": {
+    "text": "Its true origin is unclear. An 1884 guide by O.H. Byron lists it with the single line \"Same as Manhattan, only you substitute gin for whisky\", and the 1887 edition of Jerry Thomas' Bar-Tender's Guide gives a recipe with Old Tom gin, vermouth, maraschino and Boker's bitters. It is widely regarded as the direct precursor to the Martini.",
+    "source": "https://en.wikipedia.org/wiki/Martinez_(cocktail)"
+  },
+  "riffOn": "manhattan"
+}

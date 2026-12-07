@@ -1,0 +1,38 @@
+{
+  "id": "enzoni",
+  "name": "Enzoni",
+  "source": {
+    "name": "r/cocktails",
+    "url": "https://www.reddit.com/r/cocktails/comments/10cogce/enzoni/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapes",
+      "amount": 5,
+      "unit": "count",
+      "label": "whole"
+    }
+  ],
+  "garnishText": "Grapes on a pick"
+}

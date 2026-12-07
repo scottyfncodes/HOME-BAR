@@ -1,0 +1,49 @@
+{
+  "id": "mai-tai",
+  "name": "Mai-Tai",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/mai-tai/"
+  },
+  "via": "bar-assistant",
+  "iba": "contemporary",
+  "lines": [
+    {
+      "ingredient": "jamaican-rum",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Amber Jamaican rum"
+    },
+    {
+      "ingredient": "aged-rum",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Martinique molasses rum"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 15,
+      "unit": "ml",
+      "as": "Orange curaçao"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with pineapple spear, mint leaves, and lime peel.",
+  "corrections": [
+    "Rums restored to the IBA's amber Jamaican and Martinique molasses rums (imported as dark rum and rhum agricole)."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "kir-royale",
+  "name": "Kir Royale",
+  "aka": [
+    "Kir Royal"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Kir_royal"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Champagne"
+    },
+    {
+      "ingredient": "creme-de-cassis",
+      "amount": 10,
+      "unit": "ml"
+    }
+  ]
+}

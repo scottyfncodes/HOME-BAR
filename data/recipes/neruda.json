@@ -1,0 +1,31 @@
+{
+  "id": "neruda",
+  "name": "Neruda",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/neruda-a-spirit-free-highball/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "grenadine",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cinnamon-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "unit": "top"
+    }
+  ],
+  "garnishText": "cherries"
+}

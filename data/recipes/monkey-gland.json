@@ -1,0 +1,32 @@
+{
+  "id": "monkey-gland",
+  "name": "Monkey Gland",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/monkey-gland/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

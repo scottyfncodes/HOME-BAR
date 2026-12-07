@@ -1,0 +1,21 @@
+{
+  "id": "ferrari",
+  "name": "Ferrari",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/ferrari/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "fernet",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

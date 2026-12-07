@@ -1,0 +1,25 @@
+{
+  "id": "irish-coffee",
+  "description": "Hot, sweet coffee with a measure of whiskey in it, drunk through a cold collar of cream. The cream is never stirred in; that contrast is the whole point.",
+  "steps": [
+    "Warm a heatproof mug or glass with hot water, then empty it.",
+    "Pour in the hot coffee, add the whiskey and sugar, and stir until the sugar has dissolved.",
+    "Whip the cream lightly, just until it thickens but still pours.",
+    "Pour the cream slowly over the back of a spoon so that it floats on the coffee. Do not stir."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": ["coffee", "creamy", "rich"],
+  "era": "classic",
+  "occasions": ["after-dinner", "winter-warmer"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [],
+  "look": { "color": "#3a2418", "body": "opaque", "head": true, "garnish": "none" },
+  "history": {
+    "text": "Several places claim the modern recipe. One version credits Joe Sheridan, head chef at the Foynes flying-boat terminal in Ireland, who in 1942 or 1943 added whiskey to the coffee of some disembarking passengers. The travel writer Stanton Delaplane said he drank it at Shannon Airport, and he worked with the Buena Vista Cafe in San Francisco to start serving it on November 10, 1952.",
+    "source": "https://en.wikipedia.org/wiki/Irish_coffee"
+  }
+}

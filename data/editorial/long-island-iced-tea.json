@@ -1,0 +1,26 @@
+{
+  "id": "long-island-iced-tea",
+  "description": "Five spirits, lemon and a splash of cola that somehow taste like sweet iced tea and nothing like the trouble they are. It goes down far too easily; make one and stop there.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Add the vodka, tequila, white rum, gin, Cointreau, lemon juice and simple syrup.",
+    "Top with the cola, using just enough to turn the drink the color of tea.",
+    "Stir gently so the cola keeps its fizz.",
+    "Garnish with a lemon slice, if you like."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "collins",
+  "flavors": ["sweet", "bright", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon slice (optional)", "ingredient": "lemon" }],
+  "look": { "color": "#b46a2a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "There are two competing origin stories. Robert \"Rosebud\" Butt claims to have invented it in 1972, as a contest entry for a new drink with triple sec, while working at the Oak Beach Inn on Long Island, New York. The other credits an \"Old Man Bishop\" of Long Island, a community in Kingsport, Tennessee, in the 1920s, though his was a slightly different drink that included whiskey and maple syrup.",
+    "source": "https://en.wikipedia.org/wiki/Long_Island_iced_tea"
+  }
+}

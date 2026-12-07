@@ -1,0 +1,25 @@
+{
+  "id": "fernandito",
+  "description": "Bitter, mentholated fernet lengthened with sweet cola, the way Argentina drinks it at parties and barbecues. Strange on the first sip, oddly hard to put down by the third.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the fernet.",
+    "Top up slowly with cold cola, pausing to let the foam settle.",
+    "Give it one gentle stir."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bitter", "herbal", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": { "color": "#4a2a1c", "body": "translucent", "garnish": "none" },
+  "history": {
+    "text": "Fernet con coca is generally agreed to come from Argentina's Córdoba Province, though its exact origin is poorly documented: some sources say it existed in the 1950s, others credit Oscar \"el Negro\" Becerra in the 1970s. It caught on among Córdoba's students in the 1980s, and in 2020 it became the first Argentine drink on the IBA's official list, under the name Fernandito.",
+    "source": "https://en.wikipedia.org/wiki/Fernet_con_coca"
+  }
+}

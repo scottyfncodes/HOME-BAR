@@ -1,0 +1,21 @@
+{
+  "id": "la-rosita",
+  "description": "Tequila takes the gin's place in this Negroni cousin, and the vermouth is split between sweet and dry, so it lands lighter and more savory. Aged tequila adds a little vanilla and pepper.",
+  "steps": [
+    "Stir the tequila, sweet vermouth, dry vermouth, Campari and bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Twist a strip of lemon peel over the drink to release its oils, then drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "boozy"],
+  "era": "modern-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist", "ingredient": "lemon" }],
+  "look": { "color": "#a3301f", "body": "translucent", "garnish": "citrus-twist", "citrus": "lemon" },
+  "riffOn": "negroni"
+}

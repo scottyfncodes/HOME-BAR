@@ -1,0 +1,26 @@
+{
+  "id": "zombie",
+  "description": "Three rums, citrus, cinnamon and a few drops of anise, and it goes down like fruit punch. That is the trap. Make one, sip it slowly, and keep the rest of the evening's plans modest.",
+  "steps": [
+    "Put the Jamaican rum, gold rum, demerara rum, lime juice, falernum, grapefruit juice, cinnamon syrup, grenadine, bitters and Pernod in a blender.",
+    "Add a large handful of cracked or crushed ice.",
+    "Pulse for a few seconds, only until mixed: the ice should stay coarse and not turn to slush.",
+    "Pour everything, ice included, into a tall glass and add more crushed ice to fill.",
+    "Garnish with a sprig of mint."
+  ],
+  "glass": "highball",
+  "ice": "crushed",
+  "method": "blended",
+  "family": "tiki",
+  "flavors": ["boozy", "tropical", "spiced", "fruity"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 6,
+  "garnish": [{ "text": "Mint leaves", "ingredient": "mint" }],
+  "look": { "color": "#f0a43a", "body": "translucent", "garnish": "mint" },
+  "history": {
+    "text": "Donn Beach invented it at his Don the Beachcomber restaurant in Hollywood, where it first appeared in late 1934, and it was popularized on the East Coast at the 1939 New York World's Fair. Legend has it that the first one was mixed to get a hung-over customer through a business meeting. Beach's restaurants limited customers to two apiece.",
+    "source": "https://en.wikipedia.org/wiki/Zombie_(cocktail)"
+  }
+}

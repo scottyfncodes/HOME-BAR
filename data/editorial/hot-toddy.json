@@ -1,0 +1,28 @@
+{
+  "id": "hot-toddy",
+  "description": "Bourbon, honey and hot water, with lemon and cinnamon scenting the steam. Make it when you come in cold or feel a sore throat coming on, and drink it while it is hot.",
+  "steps": [
+    "Warm a heatproof mug by filling it with hot water, then pour the water out.",
+    "Add the bourbon and honey syrup.",
+    "Top with the hot water, just off the boil, and stir.",
+    "Garnish with a lemon wheel and a cinnamon stick."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": ["rich", "sweet", "spiced"],
+  "era": "classic",
+  "occasions": ["winter-warmer"],
+  "difficulty": 1,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Lemon wheel", "ingredient": "lemon" },
+    { "text": "Cinnamon stick", "ingredient": "cinnamon" }
+  ],
+  "look": { "color": "#e0b24e", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "The word toddy comes from the Indian drink of that name, made by fermenting the sap of palm trees. Its earliest known use for a drink of liquor with hot water, sugar and spices dates from 1786. The hot toddy is traditionally taken as a nightcap, in wet or cold weather, or to ease the symptoms of a cold.",
+    "source": "https://en.wikipedia.org/wiki/Hot_toddy"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "blue-hawaii",
+  "description": "Pineapple and two kinds of citrus under a swimming-pool blue. Sweeter than it is strong and impossible to drink with a straight face, which is the point.",
+  "steps": [
+    "Fill a hurricane glass with ice.",
+    "Shake the white rum, vodka, pineapple juice, blue curaçao, lime juice, lemon juice and simple syrup with ice for 10 seconds.",
+    "Strain into the glass.",
+    "Garnish with a slice of pineapple and a pineapple frond."
+  ],
+  "glass": "hurricane",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "sweet", "bright"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Pineapple slice", "ingredient": "pineapple" },
+    { "text": "Pineapple frond" }
+  ],
+  "look": { "color": "#4aa6c9", "body": "cloudy", "garnish": "pineapple" },
+  "history": {
+    "text": "Harry Yee, head bartender at the Hilton Hawaiian Village in Waikiki, invented it in 1957 after a sales representative for the Dutch distiller Bols asked for a drink that showed off its blue curaçao. The name apparently comes from a song in the 1937 Bing Crosby film Waikiki Wedding, not from the Elvis Presley movie of 1961.",
+    "source": "https://en.wikipedia.org/wiki/Blue_Hawaii_(cocktail)"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "paradise",
+  "name": "Paradise",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/paradise/"
+  },
+  "via": "bar-assistant",
+  "iba": "unforgettables",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "bourbon-renewal",
+  "description": "A whiskey sour stained deep red with blackcurrant liqueur. Tart, jammy and easy to like, it tends to win over people who say they do not drink bourbon.",
+  "steps": [
+    "Shake the bourbon, lemon juice, crème de cassis, simple syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a lemon wedge."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "fruity", "rich"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Lemon wedge, or fresh currants in season", "ingredient": "lemon" }],
+  "look": { "color": "#b0503e", "body": "cloudy", "garnish": "citrus-wedge", "citrus": "lemon" }
+}

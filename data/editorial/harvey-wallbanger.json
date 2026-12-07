@@ -1,0 +1,29 @@
+{
+  "id": "harvey-wallbanger",
+  "description": "Orange juice and vodka under a float of Galliano, which adds vanilla and a whisper of anise. Sunny, sweet and not remotely serious.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the vodka and orange juice and stir for a few seconds.",
+    "Float the Galliano on top by pouring it slowly over the back of a spoon.",
+    "Garnish with an orange slice and a cherry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "sweet", "herbal"],
+  "era": "modern-classic",
+  "occasions": ["brunch"],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange slice", "ingredient": "orange" },
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" }
+  ],
+  "look": { "color": "#f0a43a", "body": "cloudy", "accent": "#e9c55a", "accentAt": "top", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "Launched in 1969 as a marketing campaign by McKesson Imports, the importer of Galliano, fronted by a cartoon surfer named Harvey Wallbanger. The drink itself is credited to Donato \"Duke\" Antone, who ran a bartending school in Hartford, Connecticut. The story that he invented it in 1952 for a surfer at a Los Angeles bar is presumably a fabrication.",
+    "source": "https://en.wikipedia.org/wiki/Harvey_Wallbanger"
+  },
+  "riffOn": "screwdriver"
+}

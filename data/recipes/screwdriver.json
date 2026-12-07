@@ -1,0 +1,22 @@
+{
+  "id": "screwdriver",
+  "name": "Screwdriver",
+  "source": {
+    "name": "Bar and Drink",
+    "url": "https://baranddrink.com/screwdriver/#mv-creation-7-jtr"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 90,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with slice of orange or homemade orange twists"
+}

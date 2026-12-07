@@ -1,0 +1,38 @@
+{
+  "id": "russian-spring-punch",
+  "name": "Russian Spring Punch",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/russian-spring-punch/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 25,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 25,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "creme-de-cassis",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "unit": "top",
+      "as": "Champagne"
+    }
+  ],
+  "garnishText": "Garnish with blackberries and optionally a lemon slice as well."
+}

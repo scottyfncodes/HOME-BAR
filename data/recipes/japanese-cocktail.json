@@ -1,0 +1,27 @@
+{
+  "id": "japanese-cocktail",
+  "name": "Japanese cocktail",
+  "source": {
+    "name": "Bar Assistant open recipe data",
+    "url": "https://github.com/bar-assistant/data"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "brandy",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Lemon peel"
+}

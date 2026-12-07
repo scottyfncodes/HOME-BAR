@@ -1,0 +1,25 @@
+{
+  "id": "juliet-romeo",
+  "description": "Gin, cucumber and mint with a breath of rose, like a garden just after rain. Delicate and cooling, with bitters dotted on the surface so the scent reaches you first.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the cucumber slices in the bottom of a shaker, then add the mint sprig, gin, lime juice and simple syrup.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Strain through a fine strainer into the chilled coupe.",
+    "Float a mint leaf on top, then dot the rose water and Angostura bitters on the surface around it."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["refreshing", "floral", "minty", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Mint leaf", "ingredient": "mint" },
+    { "text": "Dash of rose water", "ingredient": "rose-water" },
+    { "text": "Three dashes of Angostura bitters", "ingredient": "angostura-bitters" }
+  ],
+  "look": { "color": "#b9cf8e", "body": "cloudy", "garnish": "mint" }
+}

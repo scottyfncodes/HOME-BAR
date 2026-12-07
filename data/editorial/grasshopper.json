@@ -1,0 +1,25 @@
+{
+  "id": "grasshopper",
+  "description": "A liquid after-dinner mint: cool, creamy, chocolatey and pale green. Serve it small and very cold, in place of dessert.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the crème de menthe, crème de cacao and cream hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Float a mint leaf on top, if you like."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "cream",
+  "flavors": ["minty", "creamy", "sweet"],
+  "era": "classic",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint leaf (optional)", "ingredient": "mint" }],
+  "look": { "color": "#b9cf8e", "body": "opaque", "garnish": "mint" },
+  "history": {
+    "text": "Tujague's, a bar in the French Quarter of New Orleans, claims that its owner Philip Guichet invented the drink in 1918. It is named for its green color, and it became popular across the American South in the 1950s and 1960s.",
+    "source": "https://en.wikipedia.org/wiki/Grasshopper_(cocktail)"
+  }
+}

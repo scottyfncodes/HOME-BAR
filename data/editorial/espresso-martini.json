@@ -1,0 +1,26 @@
+{
+  "id": "espresso-martini",
+  "description": "Cold, strong coffee with a kick of vodka and a thick foam on top. Dessert and a second wind in the same glass, which is why it turns up when dinner ends and the night does not.",
+  "steps": [
+    "Chill a martini glass.",
+    "Pull a fresh, strong shot of espresso.",
+    "Shake the vodka, coffee liqueur, simple syrup and hot espresso very hard with plenty of ice for 15 seconds; the hard shake is what builds the foam.",
+    "Strain through a fine sieve into the chilled glass and give the foam a moment to settle.",
+    "Float three coffee beans on top."
+  ],
+  "glass": "martini",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": ["coffee", "rich", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["after-dinner", "party"],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [{ "text": "Three coffee beans", "ingredient": "coffee-beans" }],
+  "look": { "color": "#3a2418", "body": "opaque", "head": true, "garnish": "coffee-beans" },
+  "history": {
+    "text": "There are several claims to its origin. One of the more common is that Dick Bradsell created it in London in the 1980s for a young woman who asked for something to wake her up; the bar is identified as the Soho Brasserie, which would date it to around 1983. It is also known as the vodka espresso, and it had a surge in popularity in the early 2020s.",
+    "source": "https://en.wikipedia.org/wiki/Espresso_martini"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bees-knees",
+  "name": "Bee’s Knees",
+  "source": {
+    "name": "International Bartenders Association",
+    "url": "https://iba-world.com/bees-knees/"
+  },
+  "via": "bar-assistant",
+  "iba": "new-era",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 22.5,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "garnishText": "Optionally garnish with a lemon or orange zest."
+}
