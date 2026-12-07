@@ -1,0 +1,29 @@
+{
+  "id": "japanese-slipper",
+  "name": "Japanese Slipper",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Japanese_slipper"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "melon-liqueur",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Midori"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Honeydew melon slice"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "fuzzy-navel",
+  "description": "Peach schnapps and orange juice in equal measure over ice. Sweet, soft and juicy, closer to breakfast juice than a cocktail, which is exactly why it was a 1980s favorite.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the peach schnapps and orange juice.",
+    "Stir briefly to mix."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["fruity", "sweet"],
+  "era": "modern-classic",
+  "occasions": ["brunch", "party"],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": { "color": "#f4a43c", "body": "cloudy", "garnish": "none" },
+  "history": {
+    "text": "In 1984 National Distillers launched DeKuyper Peachtree, the first peach schnapps sold in the United States, and Peachtree with orange juice caught on fast. An advertising agency working on DeKuyper's drink recipes gave the pairing its name.",
+    "source": "https://en.wikipedia.org/wiki/Fuzzy_navel"
+  }
+}

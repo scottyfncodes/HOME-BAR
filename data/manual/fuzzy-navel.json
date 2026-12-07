@@ -1,0 +1,25 @@
+{
+  "id": "fuzzy-navel",
+  "name": "Fuzzy Navel",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Fuzzy_navel"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "peach-liqueur",
+      "amount": 50,
+      "unit": "ml",
+      "as": "Peach schnapps"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 50,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "Wikipedia gives equal amounts of peach schnapps and orange juice without a measure; set here at 50 ml each."
+  ]
+}

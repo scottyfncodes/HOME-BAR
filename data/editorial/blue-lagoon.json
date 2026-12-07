@@ -1,0 +1,26 @@
+{
+  "id": "blue-lagoon",
+  "description": "Vodka and blue curaçao lengthened with lemonade: sweet orange and lemon, very easy to drink, and as blue as the name promises. A poolside drink, not a contemplative one.",
+  "steps": [
+    "Fill a hurricane glass with ice.",
+    "Shake the vodka and blue curaçao hard with ice for 10 to 12 seconds.",
+    "Strain into the ice-filled glass.",
+    "Top with the lemonade.",
+    "Garnish with an orange slice on the rim."
+  ],
+  "glass": "hurricane",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": ["sweet", "fruity", "refreshing"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange slice", "ingredient": "orange" }],
+  "look": { "color": "#2fa3d4", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "history": {
+    "text": "Harry's New York Bar in Paris claims to have invented it. In Denmark the same drink goes by Isbjørn, polar bear, and a version with a dash of raspberry cordial or grenadine is known in Australia as a Fruit Tingle, after the sweets.",
+    "source": "https://en.wikipedia.org/wiki/Blue_Lagoon_(cocktail)"
+  }
+}

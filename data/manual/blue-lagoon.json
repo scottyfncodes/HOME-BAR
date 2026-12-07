@@ -1,0 +1,27 @@
+{
+  "id": "blue-lagoon",
+  "name": "Blue Lagoon",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Blue_Lagoon_(cocktail)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blue-curacao",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemonade",
+      "amount": 100,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Orange slice; or a lemon slice, or a cherry and lemon wedge on the brim"
+}
