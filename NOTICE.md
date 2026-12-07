@@ -33,7 +33,7 @@ has a `.license.json` beside it.
 - Fraunces, © The Fraunces Project Authors, SIL Open Font License 1.1.
 - Instrument Sans, © The Instrument Sans Project Authors, SIL Open Font License 1.1.
 
-Both are self-hosted from `public/fonts/`. Licence text: https://openfontlicense.org
+Both are self-hosted from `public/fonts/`, with each licence beside its files (`OFL-*.txt`).
 
 ## Software
 

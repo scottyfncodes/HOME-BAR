@@ -19,7 +19,7 @@ function serviceWorker(): Plugin {
         });
       const files = walk(dist)
         .map((path) => '/' + relative(dist, path).split('\\').join('/'))
-        .filter((url) => !url.endsWith('.license.json') && !url.endsWith('.map') && url !== '/sw.js' && url !== '/assets/icons/icon-1024.png')
+        .filter((url) => !url.endsWith('.license.json') && !url.endsWith('.txt') && !url.endsWith('.map') && url !== '/sw.js' && url !== '/assets/icons/icon-1024.png')
         .sort();
       const hash = createHash('sha256');
       for (const url of files) hash.update(url).update(readFileSync(join(dist, url)));
