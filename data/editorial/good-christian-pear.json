@@ -1,0 +1,34 @@
+{
+  "id": "good-christian-pear",
+  "description": "Pear brandy with honey and lemon, its orchard fruit lifted by a few dashes of absinthe. Generous with the honey, so it drinks soft and golden rather than sharp.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the pear brandy, honey syrup, lemon juice and absinthe hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a slice of pear or a lemon wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "sweet",
+    "herbal"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Pear slice or a lemon wheel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#ebcf8c",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  }
+}

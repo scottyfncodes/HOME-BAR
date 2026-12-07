@@ -1,0 +1,22 @@
+{
+  "id": "grog",
+  "description": "Rum cut with four times its volume of water, the Royal Navy's ration drink. Plain and mild, it tastes mostly of the rum you choose, so use a rich, full-flavored one.",
+  "steps": [
+    "Pour the rum into a mug or tumbler.",
+    "Add the water and stir once."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["dry", "rich"],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": { "color": "#dcc08a", "body": "clear", "garnish": "none" },
+  "history": {
+    "text": "In 1740 Vice-Admiral Edward Vernon ordered that his squadron's rum be diluted, four parts water to one of rum, to curb drunkenness. Vernon wore a coat of grogram cloth and was known as Old Grog, and the mixture took his nickname. The story that he added lime juice against scurvy comes from a misreading of his order. The Royal Navy's rum ration ended on 31 July 1970.",
+    "source": "https://en.wikipedia.org/wiki/Grog"
+  }
+}

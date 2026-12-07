@@ -1,0 +1,22 @@
+{
+  "id": "obituary",
+  "description": "A very dry gin martini with a few dashes of absinthe in place of bitters. Cold, clean and faintly anise, for anyone who takes their martini seriously and likes it a little wild.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express a lemon twist over the top, then discard it."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["dry", "herbal", "boozy"],
+  "era": "forgotten-classic",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon twist, expressed and discarded", "ingredient": "lemon" }],
+  "look": { "color": "#eef0dc", "body": "clear", "garnish": "none" },
+  "riffOn": "martini"
+}

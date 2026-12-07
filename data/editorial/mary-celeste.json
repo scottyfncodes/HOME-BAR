@@ -1,0 +1,20 @@
+{
+  "id": "mary-celeste",
+  "description": "Mezcal and Campari shaken with lime and orgeat: smoke and bitter orange rounded off by almond. Short, sharp and red, for anyone who likes a Negroni but wants citrus in it.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the mezcal, Campari, lime juice and orgeat hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "bitter", "nutty"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Lemon wheel", "ingredient": "lemon" }],
+  "look": { "color": "#c64a32", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "lemon" }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "jagerita",
+  "description": "Jägermeister standing in for tequila in a Margarita, with Cointreau and plenty of lime. Herbal and bittersweet, it shows the German liqueur in a much better light.",
+  "steps": [
+    "Shake the Jägermeister, Cointreau, lime juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a pineapple wedge."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "herbal",
+    "bright",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Pineapple wedge",
+      "ingredient": "pineapple"
+    }
+  ],
+  "look": {
+    "color": "#6b4a1e",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  },
+  "riffOn": "margarita"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "pinky-gonzales",
+  "description": "Reposado tequila with lime, orange curaçao and a generous measure of orgeat, served over crushed ice like a Mai Tai. Nutty, tart and easygoing, with plenty of mint on the nose.",
+  "steps": [
+    "Fill a rocks glass with crushed ice.",
+    "Shake the reposado tequila, lime juice, orange curaçao and orgeat hard with ice for 10 to 12 seconds.",
+    "Strain over the crushed ice and top up with more ice.",
+    "Garnish with a generous bouquet of mint."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": ["nutty", "bright", "minty"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Mint bouquet", "ingredient": "mint" }],
+  "look": { "color": "#ead9a8", "body": "cloudy", "garnish": "mint" }
+}

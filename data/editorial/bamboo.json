@@ -1,0 +1,34 @@
+{
+  "id": "bamboo",
+  "description": "Sherry and sweet vermouth in equal parts with a dash of bitters: nutty, softly sweet and low in alcohol. A good way to start a long dinner without getting ahead of it.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sherry, sweet vermouth and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "nutty",
+    "herbal",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#a4552a",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Ensslin's 1917 recipe pairs sherry with Italian vermouth. MacElhone's 1923 book gives a drier version made with French vermouth and dry sherry, and credits it to Charlie Mahoney, a bartender at the Hoffman House in New York.",
+    "source": "https://archive.org/details/corrected-ocr-1923-macelhone-abc-of-mixing-cocktails"
+  }
+}

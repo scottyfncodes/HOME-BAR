@@ -1,0 +1,25 @@
+{
+  "id": "norwegian-paralysis",
+  "description": "Caraway-scented aquavit in a long tropical punch of pineapple, orange and lemon, sweetened with orgeat and demerara. Fruity and cool, with a savory spice that keeps it from being simple.",
+  "steps": [
+    "Fill a tiki mug or highball glass with crushed ice.",
+    "Shake the aquavit, orgeat, demerara syrup, lemon juice, pineapple juice and orange juice hard with ice for 10 to 12 seconds.",
+    "Strain over the crushed ice and top up with more ice if it sinks.",
+    "Garnish with a skewered cherry, a mint sprig and an orange twist."
+  ],
+  "glass": "tiki",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["tropical", "fruity", "spiced"],
+  "era": "contemporary",
+  "occasions": ["party"],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Skewered cherry", "ingredient": "cocktail-cherry" },
+    { "text": "Mint sprig", "ingredient": "mint" },
+    { "text": "Orange twist", "ingredient": "orange" }
+  ],
+  "look": { "color": "#f0b84c", "body": "cloudy", "garnish": "mint" }
+}

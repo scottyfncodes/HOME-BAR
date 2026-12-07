@@ -1,0 +1,37 @@
+{
+  "id": "jungle-cruise",
+  "description": "Gin, Campari and pineapple with lemon, finished with a splash of Prosecco. Bitter and tropical with a lively fizz, a lighter, brighter turn on the Jungle Bird.",
+  "steps": [
+    "Shake the pineapple juice, gin, Campari, lemon juice and simple syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Top with the Prosecco.",
+    "Garnish with a dried pineapple slice."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": [
+    "bitter",
+    "tropical",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Dried pineapple slice",
+      "ingredient": "pineapple"
+    }
+  ],
+  "look": {
+    "color": "#e3604a",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  },
+  "riffOn": "jungle-bird"
+}

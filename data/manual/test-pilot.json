@@ -1,0 +1,18 @@
+{
+  "id": "test-pilot",
+  "name": "Test Pilot",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Test_pilot_(cocktail)" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "jamaican-rum", "amount": 45, "unit": "ml", "as": "Jamaican dark rum" },
+    { "ingredient": "white-rum", "amount": 22.5, "unit": "ml", "as": "Puerto Rican light rum" },
+    { "ingredient": "triple-sec", "amount": 3, "unit": "tsp", "as": "Cointreau" },
+    { "ingredient": "pastis", "amount": 0.125, "unit": "tsp", "as": "Pernod" },
+    { "ingredient": "lime-juice", "amount": 15, "unit": "ml" },
+    { "ingredient": "falernum", "amount": 15, "unit": "ml", "as": "Falernum syrup" },
+    { "ingredient": "angostura-bitters", "amount": 1, "unit": "dash", "as": "Bitters" }
+  ],
+  "corrections": [
+    "The article gives several versions; this is the one Jeff Berry attributes to Donn Beach, circa 1941."
+  ]
+}

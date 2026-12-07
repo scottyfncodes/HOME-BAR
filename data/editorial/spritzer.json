@@ -1,0 +1,34 @@
+{
+  "id": "spritzer",
+  "description": "White wine lengthened with an equal pour of soda water. Light, dry and easy to keep drinking on a hot afternoon, which is exactly the idea.",
+  "steps": [
+    "Chill the wine and soda water well.",
+    "Fill a wine glass with ice and pour in the white wine.",
+    "Top with the soda water and stir once."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "dry",
+    "refreshing",
+    "fruity"
+  ],
+  "era": "classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#efe6b8",
+    "body": "clear",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "The word comes from the German spoken in Austria, where the drink is a fixture; most of Germany calls it a Schorle. In Hungary, where it is the fröccs, the ratio of wine to soda water gets its own name, from the even kisfröccs to the long, watery sportfröccs.",
+    "source": "https://en.wikipedia.org/wiki/Spritzer"
+  }
+}

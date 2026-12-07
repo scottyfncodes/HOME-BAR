@@ -1,0 +1,33 @@
+{
+  "id": "whiskey-business",
+  "description": "Rye and Ancho Reyes in equal parts make a whiskey sour with real chili heat, rounded by cinnamon syrup. Spicy, tart and warming on a cold night.",
+  "steps": [
+    "Shake the rye, Ancho Reyes, lemon juice, cinnamon syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with fresh ice.",
+    "Garnish with a lemon wheel, dusted with a little ancho chile powder if you have it."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "bright",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon wheel, dusted with chile powder",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#bf7230",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  }
+}

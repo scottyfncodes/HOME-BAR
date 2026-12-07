@@ -1,0 +1,32 @@
+{
+  "id": "ghost-coast",
+  "description": "Two tequilas with banana liqueur, lemon, honey and a touch of maple. Ripe and round, but the lemon and bitters keep it a sour rather than a dessert.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the reposado tequila, blanco tequila, crème de banane, lemon juice, honey syrup, maple syrup and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a eucalyptus leaf or a banana chip, or both."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "rich",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Eucalyptus leaf or a banana chip"
+    }
+  ],
+  "look": {
+    "color": "#deb058",
+    "body": "cloudy",
+    "garnish": "herb"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sawyer",
+  "description": "A gin gimlet carrying a startling 28 dashes of bitters across three kinds. Spiced, aromatic and pink-tinged, with the lime keeping it fresh rather than medicinal.",
+  "steps": [
+    "Chill a coupe.",
+    "Add the Angostura, Peychaud's and orange bitters to a shaker; counting the dashes is the fiddly part.",
+    "Add the gin, lime juice and simple syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["spiced", "bitter", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": { "color": "#b8604a", "body": "cloudy", "garnish": "none" },
+  "riffOn": "gimlet"
+}

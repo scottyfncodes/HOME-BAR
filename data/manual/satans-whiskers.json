@@ -1,0 +1,47 @@
+{
+  "id": "satans-whiskers",
+  "name": "Satan's Whiskers",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 20,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 20,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 10,
+      "unit": "ml",
+      "as": "Grand Marnier"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "corrections": [
+    "Craddock gives parts (two each of gin, both vermouths and orange juice, one of Grand Marnier); converted to a 90 ml drink, 20 ml a part."
+  ]
+}

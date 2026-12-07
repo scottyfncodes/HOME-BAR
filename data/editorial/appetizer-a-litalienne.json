@@ -1,0 +1,41 @@
+{
+  "id": "appetizer-a-litalienne",
+  "description": "Sweet vermouth with a hefty measure of Fernet and an anise edge from absinthe. Dark, bitter and minty, a drink to sharpen the appetite rather than satisfy it.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sweet vermouth, Fernet, simple syrup and absinthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express a lemon twist and an orange twist over the drink and drop them in."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "minty"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    },
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#4a2418",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

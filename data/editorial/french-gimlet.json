@@ -1,0 +1,35 @@
+{
+  "id": "french-gimlet",
+  "description": "A Gimlet that trades the lime cordial for elderflower liqueur, so it reads softer and more floral, with just enough fresh lime to keep it from turning sweet.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, elderflower liqueur and lime juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lime wheel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "floral",
+    "bright",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lime wheel",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#e3e8bf",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "lime"
+  },
+  "riffOn": "gimlet"
+}

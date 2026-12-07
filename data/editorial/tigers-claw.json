@@ -1,0 +1,40 @@
+{
+  "id": "tigers-claw",
+  "description": "Reposado tequila with pineapple, lime and cinnamon, and a measure of coffee liqueur underneath. Warm spice and roast against bright fruit, a tiki drink with a darker side.",
+  "steps": [
+    "Shake the reposado tequila, pineapple juice, lime juice, cinnamon syrup, coffee liqueur and orange bitters hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass filled with crushed ice.",
+    "Garnish with half an orange slice and a mint sprig."
+  ],
+  "glass": "rocks",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": [
+    "tropical",
+    "spiced",
+    "coffee"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Half an orange slice",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#a8682e",
+    "body": "cloudy",
+    "garnish": "citrus-wheel",
+    "citrus": "orange"
+  }
+}

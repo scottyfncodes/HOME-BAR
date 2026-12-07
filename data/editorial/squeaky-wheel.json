@@ -1,0 +1,37 @@
+{
+  "id": "squeaky-wheel",
+  "description": "Campari and mezcal darkened with coffee liqueur and a touch of amaretto. Bitter, roasted and faintly almond, it drinks like an after-dinner Negroni with a cup of espresso folded in.",
+  "steps": [
+    "Stir the mezcal, Campari, coffee liqueur, amaretto and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "coffee",
+    "smoky",
+    "nutty"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#4f1d14",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

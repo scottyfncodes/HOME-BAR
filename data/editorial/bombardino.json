@@ -1,0 +1,42 @@
+{
+  "id": "bombardino",
+  "description": "Hot egg liqueur and brandy, thick as custard and very warming. A ski-hut drink for the end of a cold day, with whipped cream on top if you want it.",
+  "steps": [
+    "Warm a heatproof mug with hot water, then empty it.",
+    "Heat the advocaat and brandy together in a small pan over low heat, stirring, until hot but not boiling.",
+    "Pour into the warm mug.",
+    "Top with whipped cream, if you like."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "flip",
+  "flavors": [
+    "creamy",
+    "rich",
+    "sweet"
+  ],
+  "era": "classic",
+  "occasions": [
+    "winter-warmer",
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Whipped cream, if you like",
+      "ingredient": "cream"
+    }
+  ],
+  "look": {
+    "color": "#f0d27a",
+    "body": "opaque",
+    "head": true,
+    "garnish": "none"
+  },
+  "history": {
+    "text": "One legend sets it in Livigno, in the Italian Alps, where a Genoese hut-keeper served it to four men coming in from a blizzard and one of them called it a little bomb. Other accounts credit Aldo Del Bò, a Livigno ski lift manager, around 1972.",
+    "source": "https://en.wikipedia.org/wiki/Bombardino"
+  }
+}

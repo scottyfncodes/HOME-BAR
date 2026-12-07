@@ -1,0 +1,29 @@
+{
+  "id": "diplomat",
+  "name": "Diplomat",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 60,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Add cherry and squeeze lemon peel on top."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "blue-moon",
+  "name": "Blue Moon",
+  "source": {
+    "name": "Hugo R. Ensslin, Recipes for Mixed Drinks (1917)",
+    "url": "https://archive.org/details/corrected-ocr-1917-ensslin-recipes-for-mixed-drinks"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "orange-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "creme-de-violette",
+      "amount": 1,
+      "unit": "dash",
+      "as": "Crème Yvette"
+    },
+    {
+      "ingredient": "red-wine",
+      "unit": "float",
+      "as": "Claret"
+    }
+  ],
+  "corrections": [
+    "Ensslin says only to top off with claret; recorded as a float."
+  ]
+}

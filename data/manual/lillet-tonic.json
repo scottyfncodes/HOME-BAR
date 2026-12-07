@@ -1,0 +1,25 @@
+{
+  "id": "lillet-tonic",
+  "name": "Lillet Tonic",
+  "aka": [
+    "Lillet Vive"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Lillet"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "lillet-blanc",
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 100,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "A slice of cucumber, a strawberry and mint leaves"
+}

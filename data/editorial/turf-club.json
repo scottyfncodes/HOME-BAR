@@ -1,0 +1,38 @@
+{
+  "id": "turf-club",
+  "description": "A gin-heavy dry Martini with a little maraschino and absinthe worked in. Crisp and dry, with a faint cherry sweetness and an anise finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth, maraschino liqueur, absinthe and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "dry",
+    "herbal",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#ece6c4",
+    "body": "clear",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "A Turf Cocktail appears in Craddock's Savoy Cocktail Book of 1930: equal parts Plymouth gin and French vermouth with two dashes each of orange bitters, maraschino and absinthe, shaken. This version keeps those accents but gives the gin a much larger share.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

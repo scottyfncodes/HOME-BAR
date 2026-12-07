@@ -1,0 +1,37 @@
+{
+  "id": "bloodhound",
+  "name": "Bloodhound",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Dry gin"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "strawberry",
+      "amount": 2,
+      "max": 3,
+      "unit": "count",
+      "label": "whole",
+      "note": "crushed"
+    }
+  ]
+}

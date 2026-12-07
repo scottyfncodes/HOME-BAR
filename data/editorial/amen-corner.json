@@ -1,0 +1,34 @@
+{
+  "id": "amen-corner",
+  "description": "Bourbon with Aperol and Amaro Nonino, freshened by a few mint leaves stirred in. It sits close to a Boulevardier but lighter on its feet, orange and herbs over the whiskey.",
+  "steps": [
+    "Chill a coupe.",
+    "Press the mint leaves gently in the bottom of a mixing glass, just enough to release their scent.",
+    "Add the bourbon, Aperol and Amaro Nonino and stir with ice for 20 to 30 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a brandied cherry or two."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "minty",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Brandied cherries",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#b5562a",
+    "body": "translucent",
+    "garnish": "cherry"
+  }
+}

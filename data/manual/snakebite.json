@@ -1,0 +1,25 @@
+{
+  "id": "snakebite",
+  "name": "Snakebite",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Snakebite_(drink)"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "beer",
+      "amount": 280,
+      "unit": "ml",
+      "as": "Lager"
+    },
+    {
+      "ingredient": "hard-cider",
+      "amount": 280,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "The article's equal parts lager and cider, scaled to one pint glass."
+  ]
+}

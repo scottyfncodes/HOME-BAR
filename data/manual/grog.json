@@ -1,0 +1,13 @@
+{
+  "id": "grog",
+  "name": "Grog",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Grog" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "rum", "amount": 30, "unit": "ml", "as": "Navy rum" },
+    { "ingredient": "water", "amount": 120, "unit": "ml" }
+  ],
+  "corrections": [
+    "Vernon's 1740 order of four parts water to one of rum, scaled to 30 ml rum."
+  ]
+}

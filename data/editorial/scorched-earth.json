@@ -1,0 +1,37 @@
+{
+  "id": "scorched-earth",
+  "description": "Mezcal smoke meets two bitter Italians: Cynar for the earthy artichoke edge, Campari for the red-fruit bite. A Negroni with no vermouth to soften it, for when you want something serious and slow.",
+  "steps": [
+    "Stir the mezcal, Cynar and Campari with ice for 20 to 30 seconds, adding the orange bitters if you like.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Twist a strip of orange peel over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "herbal",
+    "boozy"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#7e2a1a",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

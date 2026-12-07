@@ -1,0 +1,33 @@
+{
+  "id": "flannel-shirt",
+  "description": "Autumn in a rocks glass: Scotch and apple cider with the bittersweet weight of Averna, warmed by allspice dram and a little demerara. Stirred, not shaken, so it stays clear and rich.",
+  "steps": [
+    "Stir the Scotch, apple cider, Averna, lemon juice, demerara syrup, allspice dram and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Express an orange peel over the drink and drop it in."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "spiced",
+    "fruity",
+    "bitter"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Orange peel",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#8c4a22",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

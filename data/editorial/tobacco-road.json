@@ -1,0 +1,39 @@
+{
+  "id": "tobacco-road",
+  "description": "Mezcal stirred with a generous pour of Cynar and a little fino sherry. Dry, smoky and bitter, with a pinch of salt on top to sharpen everything.",
+  "steps": [
+    "Stir the mezcal, Cynar, fino sherry and Peychaud's bitters with ice for 20 to 30 seconds.",
+    "Strain into a rocks glass over one large ice cube.",
+    "Twist a strip of grapefruit peel over the drink and drop it in.",
+    "Finish with a small pinch of salt on top."
+  ],
+  "glass": "rocks",
+  "ice": "large-cube",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "savory",
+    "dry"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    },
+    {
+      "text": "Pinch of salt",
+      "ingredient": "salt"
+    }
+  ],
+  "look": {
+    "color": "#6e3a1e",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

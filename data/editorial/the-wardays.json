@@ -1,0 +1,38 @@
+{
+  "id": "the-wardays",
+  "description": "Apple brandy and gin split the base, sweet vermouth rounds them off and a spoonful of yellow Chartreuse adds honey and herbs. Mellow, autumnal and stirred.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the apple brandy, gin, sweet vermouth and yellow Chartreuse with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#b2642c",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "A Warday's Cocktail appears in Craddock's Savoy Cocktail Book of 1930, built on equal thirds of dry gin, Italian vermouth and Calvados or apple brandy, shaken and strained.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

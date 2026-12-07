@@ -1,0 +1,28 @@
+{
+  "id": "bamboo",
+  "name": "Bamboo",
+  "source": {
+    "name": "Hugo R. Ensslin, Recipes for Mixed Drinks (1917)",
+    "url": "https://archive.org/details/corrected-ocr-1917-ensslin-recipes-for-mixed-drinks"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "fino-sherry",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Sherry"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ]
+}

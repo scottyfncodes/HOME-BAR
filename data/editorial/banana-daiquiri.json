@@ -1,0 +1,36 @@
+{
+  "id": "banana-daiquiri",
+  "description": "Dark rum, lime and real banana blended with banana liqueur into something thick, cold and sweet. A holiday drink in a glass, best made with ripe fruit.",
+  "steps": [
+    "Chill a coupe.",
+    "Put the dark rum, crème de banane, banana chunks, lime juice and simple syrup in a blender with a heaped cup of ice.",
+    "Blend on high until smooth, with no lumps of ice or banana left.",
+    "Pour into the chilled coupe and, if you like, garnish with banana-shaped hard candies."
+  ],
+  "glass": "coupe",
+  "ice": "blended",
+  "method": "blended",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "tropical",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Banana-shaped hard candies, if you like"
+    }
+  ],
+  "look": {
+    "color": "#ead79a",
+    "body": "opaque",
+    "garnish": "none"
+  },
+  "riffOn": "daiquiri"
+}

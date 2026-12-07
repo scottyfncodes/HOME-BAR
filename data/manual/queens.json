@@ -1,0 +1,35 @@
+{
+  "id": "queens",
+  "name": "Queens",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "French vermouth"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "pineapple",
+      "amount": 1,
+      "unit": "count",
+      "label": "slice",
+      "note": "crushed"
+    }
+  ]
+}

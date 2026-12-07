@@ -1,0 +1,27 @@
+{
+  "id": "leave-it-to-me",
+  "description": "Gin with apricot brandy and dry vermouth, a dash each of lemon and grenadine. Stone fruit up front and a dry finish: sweeter than a Martini, drier than it sounds.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, apricot liqueur, dry vermouth, lemon juice and grenadine hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": [
+    "fruity",
+    "dry",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#e2a258",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

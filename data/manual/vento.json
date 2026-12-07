@@ -1,0 +1,15 @@
+{
+  "id": "vento",
+  "name": "VE.N.TO",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Ve.n.to" },
+  "via": "manual",
+  "iba": "new-era",
+  "lines": [
+    { "ingredient": "grappa", "amount": 45, "unit": "ml", "as": "White smooth grappa" },
+    { "ingredient": "lemon-juice", "amount": 22.5, "unit": "ml" },
+    { "ingredient": "honey-syrup", "amount": 15, "unit": "ml", "as": "Honey mix (made with chamomile infusion if desired)" },
+    { "ingredient": "chamomile-cordial", "amount": 15, "unit": "ml" },
+    { "ingredient": "egg-white", "amount": 10, "unit": "ml", "optional": true }
+  ],
+  "garnishText": "Lemon zest and white grapes"
+}

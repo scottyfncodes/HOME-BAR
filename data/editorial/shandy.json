@@ -1,0 +1,32 @@
+{
+  "id": "shandy",
+  "description": "Half beer, half fizzy lemonade: sweeter, lighter and lower in alcohol than a pint on its own. The thirst-quencher for a long, hot day outdoors.",
+  "steps": [
+    "Chill a pint glass, the beer and the lemonade.",
+    "Pour the beer into the tilted glass.",
+    "Top with the lemonade, pouring slowly so it does not foam over."
+  ],
+  "glass": "pint",
+  "ice": "none",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "refreshing",
+    "bright",
+    "sweet"
+  ],
+  "era": "classic",
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#e8c66a",
+    "body": "translucent",
+    "head": true,
+    "garnish": "none"
+  },
+  "history": {
+    "text": "The word was first recorded in 1888, shortened from shandygaff, a British name from 1853 for beer mixed with ginger beer or ginger ale. German speakers call the beer and lemon soda version a Radler, the French a panaché.",
+    "source": "https://en.wikipedia.org/wiki/Shandy"
+  }
+}

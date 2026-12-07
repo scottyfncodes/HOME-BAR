@@ -1,0 +1,27 @@
+{
+  "id": "yellow-parrot",
+  "name": "Yellow Parrot",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "absinthe",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Apricot brandy"
+    }
+  ]
+}

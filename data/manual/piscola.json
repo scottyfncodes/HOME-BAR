@@ -1,0 +1,15 @@
+{
+  "id": "piscola",
+  "name": "Piscola",
+  "aka": ["Combinado Nacional"],
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Piscola" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "pisco", "amount": 60, "unit": "ml" },
+    { "ingredient": "cola", "amount": 60, "max": 180, "unit": "ml" }
+  ],
+  "garnishText": "Sometimes slices of lemon or key lime",
+  "corrections": [
+    "The article gives pisco to soft drink from 1:1 to 1:3; scaled to 60 ml pisco."
+  ]
+}

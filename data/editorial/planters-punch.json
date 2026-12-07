@@ -1,0 +1,25 @@
+{
+  "id": "planters-punch",
+  "description": "Jamaican rum, lime and cane sugar, poured straight into the glass. Funky, sweet and sour in the old Caribbean way, it is the plain ancestor of a great many rum punches.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the Jamaican rum, lime juice and cane sugar syrup.",
+    "Stir until the glass is cold.",
+    "Garnish with a strip of orange zest."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "punch",
+  "flavors": ["fruity", "sweet", "bright"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Orange zest", "ingredient": "orange" }],
+  "look": { "color": "#d9a24e", "body": "cloudy", "garnish": "citrus-twist", "citrus": "orange" },
+  "history": {
+    "text": "The drink is held to have originated in Jamaica. A version appeared in the London magazine Fun in September 1878 as a short rhyme: one measure of lemon juice, two of sugar, three of rum and four of cold water. The modern IBA recipe trades the lemon and water for lime and cane sugar.",
+    "source": "https://en.wikipedia.org/wiki/Planter%27s_punch"
+  }
+}

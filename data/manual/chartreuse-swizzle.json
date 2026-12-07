@@ -1,0 +1,14 @@
+{
+  "id": "chartreuse-swizzle",
+  "name": "Chartreuse Swizzle",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Chartreuse_swizzle" },
+  "via": "manual",
+  "iba": "new-era",
+  "lines": [
+    { "ingredient": "green-chartreuse", "amount": 45, "unit": "ml" },
+    { "ingredient": "pineapple-juice", "amount": 30, "unit": "ml" },
+    { "ingredient": "lime-juice", "amount": 22.5, "unit": "ml" },
+    { "ingredient": "falernum", "amount": 15, "unit": "ml" }
+  ],
+  "garnishText": "Mint leaves, grated nutmeg"
+}

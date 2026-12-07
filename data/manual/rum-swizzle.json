@@ -1,0 +1,19 @@
+{
+  "id": "rum-swizzle",
+  "name": "Rum Swizzle",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Rum_swizzle" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "dark-rum", "amount": 20, "unit": "ml", "as": "Black rum" },
+    { "ingredient": "aged-rum", "amount": 20, "unit": "ml", "as": "Gold rum" },
+    { "ingredient": "lemon-juice", "amount": 10, "unit": "ml" },
+    { "ingredient": "pineapple-juice", "amount": 25, "unit": "ml" },
+    { "ingredient": "orange-juice", "amount": 25, "unit": "ml" },
+    { "ingredient": "falernum", "amount": 10, "unit": "ml", "as": "Bermuda falernum" },
+    { "ingredient": "angostura-bitters", "amount": 1, "unit": "dash" }
+  ],
+  "garnishText": "A slice of orange and a cherry",
+  "corrections": [
+    "The article's pitcher recipe serves 6 (4 oz each rum, juice of 2 lemons, 5 oz each pineapple and orange juice, 2 oz falernum, 6 dashes Angostura); divided by six for one glass."
+  ]
+}

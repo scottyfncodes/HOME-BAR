@@ -1,0 +1,31 @@
+{
+  "id": "bon-soiree",
+  "description": "Blanco tequila and Lillet Blanc with lime, salt and a couple of dashes of hot sauce, inside a Tajín rim. Savory, tart and lightly fiery, the drink for tacos.",
+  "steps": [
+    "Run a cut lime around half the rim of a rocks glass and dip it in Tajín, then fill the glass with ice.",
+    "Shake the blanco tequila, Lillet Blanc, lime juice, saline and hot sauce hard with ice for 10 to 12 seconds.",
+    "Strain into the glass."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "savory",
+    "bright",
+    "spiced"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Tajín rim"
+    }
+  ],
+  "look": {
+    "color": "#ece4b4",
+    "body": "cloudy",
+    "garnish": "salt-rim"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "bloom-no-5",
+  "description": "Blanco tequila with lemon and ginger syrup, a little Suze for a bitter gentian edge and elderflower to soften it. Floral and zippy, with a dry, earthy finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the blanco tequila, lemon juice, ginger syrup, Suze and elderflower liqueur hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "floral",
+    "spiced",
+    "bitter",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#ecd77a",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  }
+}

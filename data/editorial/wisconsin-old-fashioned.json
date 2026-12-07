@@ -1,0 +1,43 @@
+{
+  "id": "wisconsin-old-fashioned",
+  "description": "Brandy in place of whiskey, with orange and cherry muddled into the glass. Fruitier and softer than the whiskey original, and the way the drink is usually ordered in Wisconsin.",
+  "steps": [
+    "Put the orange wedge, cherry and simple syrup in a rocks glass and muddle gently.",
+    "Fill the glass with ice and pour in the brandy.",
+    "Stir for about 20 seconds, until the glass is cold to the touch.",
+    "Garnish with half an orange slice and a cherry."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "old-fashioned",
+  "flavors": [
+    "fruity",
+    "sweet",
+    "rich"
+  ],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Half an orange slice",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Cocktail cherry",
+      "ingredient": "cocktail-cherry"
+    }
+  ],
+  "look": {
+    "color": "#b0642c",
+    "body": "translucent",
+    "garnish": "citrus-wedge",
+    "citrus": "orange"
+  },
+  "history": {
+    "text": "Brandy is a regional habit in the old fashioned, strongest in Wisconsin, which named the brandy old fashioned its state cocktail in 2023. A popular story ties it to Korbel brandy at the 1893 Chicago World's Fair, but the custom more likely began after the Second World War. Drinkers there may order it \"sweet\", topped with lemon-lime soda, or \"sour\", with grapefruit soda.",
+    "source": "https://en.wikipedia.org/wiki/Old_fashioned_(cocktail)"
+  },
+  "riffOn": "old-fashioned"
+}

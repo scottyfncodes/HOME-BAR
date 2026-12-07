@@ -1,0 +1,37 @@
+{
+  "id": "backlash-tonic",
+  "description": "Campari, Cocchi Americano and fino sherry under tonic, with a few dashes of absinthe. Bone dry and properly bitter, it is a low, savory long drink for before dinner.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the Cocchi Americano, fino sherry, Campari and absinthe and stir briefly.",
+    "Add the tonic water and stir once, gently.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "dry",
+    "herbal"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#c2402e",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

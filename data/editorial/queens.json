@@ -1,0 +1,32 @@
+{
+  "id": "queens",
+  "description": "Gin and both vermouths shaken with a slice of crushed pineapple, which brings a fresh, faintly tropical sweetness. A borough cousin of the Bronx, swapping orange for pineapple.",
+  "steps": [
+    "Chill a coupe.",
+    "Crush the slice of pineapple in the base of a shaker.",
+    "Add the gin, dry vermouth and sweet vermouth and shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "dry"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#d9a85a",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "A gin and two-vermouth martini with pineapple added, and a close relative of the better-known Bronx, which uses orange juice instead. It appears as early as 1930 in Craddock's Savoy Cocktail Book, which lists it as the Queen's Cocktail.",
+    "source": "https://en.wikipedia.org/wiki/Queens_(cocktail)"
+  }
+}

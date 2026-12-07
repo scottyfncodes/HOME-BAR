@@ -1,0 +1,26 @@
+{
+  "id": "montenegro-spritz",
+  "description": "Amaro Montenegro in place of the usual Aperol: softer and more floral, with vanilla and orange peel under the Prosecco. A gentle, bittersweet spritz for early evening.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Pour in the Amaro Montenegro, then the Prosecco.",
+    "Add the soda water and stir gently, once or twice.",
+    "Garnish with a sprig of sage, half an orange wheel and a grapefruit wheel."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": ["bitter", "floral", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    { "text": "Sage sprig" },
+    { "text": "Half an orange wheel", "ingredient": "orange" },
+    { "text": "Grapefruit wheel", "ingredient": "grapefruit" }
+  ],
+  "look": { "color": "#c8793a", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "aperol-spritz"
+}

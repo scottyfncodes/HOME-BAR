@@ -1,0 +1,25 @@
+{
+  "id": "bombardino",
+  "name": "Bombardino",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Bombardino"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "advocaat",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Whipped cream on top on request",
+  "corrections": [
+    "The article's one part brandy to one part advocaat, taken as 45 ml each."
+  ]
+}

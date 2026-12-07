@@ -1,0 +1,38 @@
+{
+  "id": "after-all-imperial",
+  "description": "Apple brandy and peach liqueur sharpened with lemon, then lifted with Champagne. Orchard fruit with a dry, fizzy finish, good for a celebration that starts early.",
+  "steps": [
+    "Chill a flute.",
+    "Shake the apple brandy, peach liqueur, lemon juice and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled flute.",
+    "Top slowly with the Champagne.",
+    "Garnish with a sprig of mint or rosemary."
+  ],
+  "glass": "flute",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sparkling",
+  "flavors": [
+    "fruity",
+    "bright",
+    "dry"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "brunch",
+    "party"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Mint or rosemary sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#f0d38a",
+    "body": "cloudy",
+    "garnish": "mint"
+  }
+}

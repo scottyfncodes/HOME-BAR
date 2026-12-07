@@ -1,0 +1,29 @@
+{
+  "id": "french-pearl",
+  "description": "Gin, lime and fresh mint, with a small measure of pastis that turns the drink faintly milky and gives it a cool anise lift. Close kin to the Southside, only more aromatic.",
+  "steps": [
+    "Chill a coupe.",
+    "Put the mint sprigs in a shaker and press them gently a few times to release their oils.",
+    "Add the gin, pastis, lime juice and simple syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "minty",
+    "herbal",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#d8e4bc",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "riffOn": "southside"
+}

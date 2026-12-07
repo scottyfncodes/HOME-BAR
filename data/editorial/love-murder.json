@@ -1,0 +1,19 @@
+{
+  "id": "love-murder",
+  "description": "Green Chartreuse and Campari in equal parts with lime and a few drops of saline. Fierce herbs and bitter orange, tamed by sugar and salt into something bright and surprisingly balanced.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the green Chartreuse, Campari, lime juice, simple syrup and saline solution hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["herbal", "bitter", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#c0582a", "body": "cloudy", "garnish": "none" }
+}

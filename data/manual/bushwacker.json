@@ -1,0 +1,14 @@
+{
+  "id": "bushwacker",
+  "name": "Bushwacker",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Bushwacker_(cocktail)" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "dark-rum", "amount": 30, "unit": "ml" },
+    { "ingredient": "coffee-liqueur", "amount": 30, "unit": "ml", "as": "Kahlúa" },
+    { "ingredient": "creme-de-cacao-dark", "amount": 30, "unit": "ml" },
+    { "ingredient": "cream-of-coconut", "amount": 60, "unit": "ml" },
+    { "ingredient": "milk", "amount": 60, "unit": "ml", "as": "Milk or half and half" }
+  ],
+  "garnishText": "Maraschino cherry"
+}

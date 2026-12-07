@@ -1,0 +1,35 @@
+{
+  "id": "assunta",
+  "description": "Mezcal and lime with a spoon of amaretto under ginger beer. Smoke, almond and ginger make a mule with more depth than the vodka kind.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the mezcal, lime juice and amaretto hard with ice for 10 to 12 seconds.",
+    "Strain into the glass and top with the ginger beer.",
+    "Garnish with a lime wedge."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "mule",
+  "flavors": [
+    "smoky",
+    "nutty",
+    "spiced",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lime wedge",
+      "ingredient": "lime"
+    }
+  ],
+  "look": {
+    "color": "#e2d29a",
+    "body": "cloudy",
+    "garnish": "citrus-wedge",
+    "citrus": "lime"
+  }
+}

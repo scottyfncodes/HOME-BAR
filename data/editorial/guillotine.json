@@ -1,0 +1,31 @@
+{
+  "id": "guillotine",
+  "description": "Three bottles, all of them serious: smoky mezcal, artichoke-bitter Cynar and a splash of dry vermouth. Dark, dry and earthy, for those who already love a Negroni.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the mezcal, Cynar and dry vermouth with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "smoky",
+    "bitter",
+    "herbal",
+    "dry"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#6a3a1e",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

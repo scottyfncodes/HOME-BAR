@@ -1,0 +1,28 @@
+{
+  "id": "greta-garbo",
+  "description": "A Daiquiri made a little mysterious: white rum and lime with a hint of absinthe and a whisper of maraschino. Dry, cool and faintly herbal.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the white rum, lime juice, simple syrup, absinthe and maraschino liqueur hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "bright",
+    "herbal",
+    "dry"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e6ebcf",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "riffOn": "daiquiri"
+}

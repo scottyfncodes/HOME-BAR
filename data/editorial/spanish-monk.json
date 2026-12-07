@@ -1,0 +1,29 @@
+{
+  "id": "spanish-monk",
+  "description": "A gin sour with a spoonful of green Chartreuse worked in, so every sip carries alpine herbs under the lemon. Egg white gives it a soft, pale foam and a rounder finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Put the gin, lemon juice, green Chartreuse, simple syrup and egg white in a shaker.",
+    "Shake without ice first (a dry shake) for about 15 seconds, then add ice and shake again hard for 10 to 12 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "herbal",
+    "bright",
+    "creamy"
+  ],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [],
+  "look": {
+    "color": "#e3e5b8",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "none"
+  }
+}

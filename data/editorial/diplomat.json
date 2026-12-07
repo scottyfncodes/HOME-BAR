@@ -1,0 +1,40 @@
+{
+  "id": "diplomat",
+  "description": "All vermouth, two parts dry to one sweet, with a dash of maraschino. Light, herbal and gently bittersweet: an aperitif for an evening that needs a clear head.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the dry vermouth, sweet vermouth and maraschino with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Add a cherry and squeeze a strip of lemon peel over the top."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": [
+    "herbal",
+    "dry",
+    "bitter"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Cherry",
+      "ingredient": "cocktail-cherry"
+    },
+    {
+      "text": "Lemon peel, squeezed over the top",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#b8763a",
+    "body": "translucent",
+    "garnish": "cherry"
+  }
+}

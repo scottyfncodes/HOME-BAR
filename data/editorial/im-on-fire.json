@@ -1,0 +1,35 @@
+{
+  "id": "im-on-fire",
+  "description": "Mezcal, pineapple and lime with honey to soften it and a couple of dashes of hot sauce to set it alight. Sweet, smoky and properly spicy.",
+  "steps": [
+    "Shake the mezcal, pineapple juice, lime juice, honey syrup and hot sauce hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice.",
+    "Garnish with a pinch of ancho chile powder and a pineapple leaf."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "smoky",
+    "tropical"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Pinch of ancho chile powder"
+    },
+    {
+      "text": "Pineapple leaf",
+      "ingredient": "pineapple"
+    }
+  ],
+  "look": {
+    "color": "#e6b04e",
+    "body": "cloudy",
+    "garnish": "pineapple"
+  }
+}

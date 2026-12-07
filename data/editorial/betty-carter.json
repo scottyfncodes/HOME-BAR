@@ -1,0 +1,38 @@
+{
+  "id": "betty-carter",
+  "description": "Bourbon sour sweetened with Pedro Ximénez sherry and deepened by Amaro Nonino. Raisin and caramel richness against bright lemon, warm enough for a cold evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the bourbon, Pedro Ximénez sherry, Amaro Nonino and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist and a sprig of mint."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "rich",
+    "fruity",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    },
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#9c5a2a",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

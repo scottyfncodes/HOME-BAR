@@ -1,0 +1,25 @@
+{
+  "id": "piscola",
+  "description": "Pisco and cola over ice, as strong or as long as you pour it. The grape brandy's floral edge comes through the cola better than you might expect; an easy drink for a crowd.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the pisco.",
+    "Top with the cola, anywhere from an equal measure to three times as much, and stir once.",
+    "Add a slice of lemon if you like."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["sweet", "refreshing", "floral"],
+  "era": "classic",
+  "occasions": ["party"],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [{ "text": "Lemon slice, if you like", "ingredient": "lemon" }],
+  "look": { "color": "#3d2015", "body": "translucent", "garnish": "citrus-wheel", "citrus": "lemon" },
+  "history": {
+    "text": "Chile's everyday highball, also called the combinado nacional, the national mix. Made with cola it is a black piscola; with ginger ale, tonic or a lemon soda it is white. Chileans have kept February 8 as the day of the piscola since 2003.",
+    "source": "https://en.wikipedia.org/wiki/Piscola"
+  }
+}

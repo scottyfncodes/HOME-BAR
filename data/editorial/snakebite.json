@@ -1,0 +1,34 @@
+{
+  "id": "snakebite",
+  "description": "Lager and cider poured half and half into one pint: crisp, appley and stronger in effect than it tastes. A student-bar staple with a reputation to match.",
+  "steps": [
+    "Chill a pint glass, the lager and the cider.",
+    "Pour in the lager, then the cider, slowly, letting the head settle between pours."
+  ],
+  "glass": "pint",
+  "ice": "none",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "dry",
+    "refreshing"
+  ],
+  "era": "modern-classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#d9a640",
+    "body": "translucent",
+    "head": true,
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Add a dash of blackcurrant cordial and it becomes a Snakebite and Black. It is legal to serve in the UK, but some pubs refuse, partly from a mistaken belief that it is not; in 2001 Bill Clinton was turned down when he ordered one at the Old Bell Tavern in Harrogate.",
+    "source": "https://en.wikipedia.org/wiki/Snakebite_(drink)"
+  }
+}

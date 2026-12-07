@@ -1,0 +1,26 @@
+{
+  "id": "honolulu",
+  "name": "Honolulu",
+  "source": {
+    "name": "Hugo R. Ensslin, Recipes for Mixed Drinks (1917)",
+    "url": "https://archive.org/details/corrected-ocr-1917-ensslin-recipes-for-mixed-drinks"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "maraschino",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ]
+}

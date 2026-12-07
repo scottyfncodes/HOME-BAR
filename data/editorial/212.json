@@ -1,0 +1,34 @@
+{
+  "id": "212",
+  "description": "Reposado tequila and Aperol stretched with plenty of grapefruit juice: bittersweet, juicy and easy going. A splash of soda on top makes it a long drink for a hot afternoon.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Shake the reposado tequila, Aperol and grapefruit juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass and, if you like, top with a splash of soda water.",
+    "Garnish with a grapefruit twist, or an orange one."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "bitter",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#f08a5d",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

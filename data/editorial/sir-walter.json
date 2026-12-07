@@ -1,0 +1,31 @@
+{
+  "id": "sir-walter",
+  "description": "Brandy and rum in equal measure, sharpened with a spoonful each of lemon, curaçao and grenadine. Strong, round and only lightly sweet, with a faint blush of pink.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the brandy, rum, grenadine, curaçao and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "boozy",
+    "fruity",
+    "rich"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#b8582f",
+    "body": "translucent",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Craddock notes under the recipe that the drink was commonly known as the Swalter.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  }
+}

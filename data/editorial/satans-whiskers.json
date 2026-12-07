@@ -1,0 +1,39 @@
+{
+  "id": "satans-whiskers",
+  "description": "A Bronx made rounder with a measure of Grand Marnier: gin, both vermouths and orange juice, with the orange liqueur pulling it toward dessert. Fruity, herbal and easy to like.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, sweet vermouth, dry vermouth, orange juice, Grand Marnier and orange bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "sweet"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#e8913a",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  },
+  "history": {
+    "text": "Craddock printed two versions side by side. This is the Straight, made with Grand Marnier; the Curled swaps in the same quantity of orange curaçao.",
+    "source": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "riffOn": "bronx"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ancho-problem",
+  "description": "Equal parts Ancho Reyes and blanco tequila with lime and demerara: a sour with a slow chile warmth and a dark sugar roundness. For anyone who likes their Margarita with some heat.",
+  "steps": [
+    "Shake the Ancho Reyes, blanco tequila, lime juice and demerara syrup hard with ice for 10 to 12 seconds.",
+    "Strain into a rocks glass over fresh ice and serve without a garnish."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "bright",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#c7843a",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

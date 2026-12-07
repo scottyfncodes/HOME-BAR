@@ -1,0 +1,37 @@
+{
+  "id": "teton-tanya",
+  "description": "Equal parts Aperol, Cynar and rye: orange and rhubarb sweetness against artichoke bitterness, held together by the rye's spice. A gentler, rounder relative of the Negroni.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Aperol, Cynar and rye with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange twist",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#b4471f",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

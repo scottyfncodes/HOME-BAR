@@ -1,0 +1,14 @@
+{
+  "id": "batida",
+  "name": "Batida",
+  "source": { "name": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Batida" },
+  "via": "manual",
+  "lines": [
+    { "ingredient": "cachaca", "amount": 60, "unit": "ml" },
+    { "ingredient": "coconut-milk", "amount": 30, "unit": "ml" },
+    { "ingredient": "sugar", "amount": 3, "unit": "tsp" }
+  ],
+  "corrections": [
+    "The article's traditional recipe is two parts cachaça to one part fruit juice or coconut milk with a tablespoon of sugar; this is the coconut version, scaled to 60 ml cachaça, with the tablespoon written as 3 tsp."
+  ]
+}

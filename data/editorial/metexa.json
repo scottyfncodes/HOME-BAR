@@ -1,0 +1,21 @@
+{
+  "id": "metexa",
+  "description": "Mostly Cocchi Americano, with blanco tequila and Swedish punsch in smaller parts. Gently bitter, lightly sweet and low in strength, it makes an easy stirred drink before dinner.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the Cocchi Americano, blanco tequila and Swedish punsch with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a grapefruit twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["bitter", "herbal", "sweet"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Grapefruit twist", "ingredient": "grapefruit" }],
+  "look": { "color": "#e6c06a", "body": "translucent", "garnish": "citrus-twist", "citrus": "grapefruit" }
+}

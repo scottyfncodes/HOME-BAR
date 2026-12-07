@@ -1,0 +1,35 @@
+{
+  "id": "baby-turtle",
+  "description": "Reposado tequila sour with grapefruit and cinnamon syrup, a touch of Campari for bitterness and salt to tie it together. Silky with egg white, warm-spiced and pale coral in the glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the reposado tequila, lime juice, egg white, grapefruit juice, cinnamon syrup, Campari and saline without ice first (a dry shake) for about 15 seconds.",
+    "Add ice and shake again, hard, for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Grate a little cinnamon over the foam."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "spiced",
+    "bitter",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Grated cinnamon",
+      "ingredient": "cinnamon"
+    }
+  ],
+  "look": {
+    "color": "#f2b49a",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "none"
+  }
+}

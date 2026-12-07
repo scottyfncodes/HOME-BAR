@@ -1,0 +1,30 @@
+{
+  "id": "wray-and-ting",
+  "description": "The Jamaican highball: white rum topped with Ting, a tart grapefruit soda. Sharp, fizzy and simple, it belongs at a cookout in hot weather.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the white rum.",
+    "Top with the Ting and stir once, gently."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "refreshing",
+    "bright",
+    "fruity"
+  ],
+  "era": "modern-classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#f0ebc6",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

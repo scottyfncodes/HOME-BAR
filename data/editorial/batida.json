@@ -1,0 +1,33 @@
+{
+  "id": "batida",
+  "description": "Cachaça whizzed briefly with coconut milk and sugar, then poured over ice. Grassy cane spirit under a soft, milky coconut sweetness; simple, cold and strong.",
+  "steps": [
+    "Shake the cachaça, coconut milk and sugar hard with ice until the sugar dissolves and the tin is frosted.",
+    "Strain into a highball glass filled with ice cubes."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "cream",
+  "flavors": [
+    "creamy",
+    "sweet",
+    "tropical"
+  ],
+  "era": "classic",
+  "occasions": [
+    "party"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#efe9dc",
+    "body": "opaque",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "Batida is Portuguese for shaken, and also for a milkshake. It is one of several Brazilian drinks built on cachaça, made with fruit juice or coconut milk; passion fruit and coconut are the favorite flavors. Unlike the caipirinha, it has not travelled far beyond Brazil.",
+    "source": "https://en.wikipedia.org/wiki/Batida"
+  }
+}

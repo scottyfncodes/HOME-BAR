@@ -1,0 +1,37 @@
+{
+  "id": "marguerite",
+  "description": "Two parts gin to one of dry vermouth with orange bitters and an orange peel: an early, softer cousin of the Dry Martini, citrusy at the edges.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, dry vermouth and orange bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a piece of orange peel."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": [
+    "dry",
+    "herbal",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Orange peel",
+      "ingredient": "orange"
+    }
+  ],
+  "look": {
+    "color": "#f1ead0",
+    "body": "clear",
+    "garnish": "citrus-twist",
+    "citrus": "orange"
+  }
+}

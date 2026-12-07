@@ -1,0 +1,37 @@
+{
+  "id": "arrowhead-limited",
+  "description": "Campari, sweet vermouth and a little mezcal, lengthened with cold beer. Bitter, faintly smoky and much lower in alcohol than it tastes, good with salty snacks.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the mezcal, Campari and sweet vermouth and stir briefly.",
+    "Add the beer slowly so it does not foam over, then stir once.",
+    "Garnish with a slice of grapefruit."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "smoky",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Grapefruit slice",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#b0452a",
+    "body": "translucent",
+    "garnish": "citrus-wheel",
+    "citrus": "grapefruit"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "spritzer",
+  "name": "Spritzer",
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Spritzer"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "white-wine",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 100,
+      "unit": "ml"
+    }
+  ],
+  "corrections": [
+    "Equal parts, as in the Hungarian kisfröccs the article gives (1 dl wine, 1 dl soda water)."
+  ]
+}

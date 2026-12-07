@@ -1,0 +1,20 @@
+{
+  "id": "lust-for-life",
+  "description": "Smoky mezcal meets nutty orgeat and dry fino sherry, with lemon and pineapple to lift it. Rich, savory and a little tropical, finished with a dusting of cocoa.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the mezcal, fino sherry, orgeat, lemon juice and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Dust the top lightly with cocoa powder."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["smoky", "nutty", "tropical"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "A dusting of cocoa powder" }],
+  "look": { "color": "#e8d3a0", "body": "cloudy", "garnish": "none" }
+}

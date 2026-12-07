@@ -1,0 +1,30 @@
+{
+  "id": "honolulu",
+  "description": "Equal parts gin, maraschino and Bénédictine: thick with honey, herbs and cherry-stone sweetness. Small and rich, it belongs after dinner, in a small glass.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, maraschino and Bénédictine with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "duo",
+  "flavors": [
+    "sweet",
+    "herbal",
+    "rich"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#d9a441",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

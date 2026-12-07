@@ -1,0 +1,32 @@
+{
+  "id": "bloodhound",
+  "description": "Gin and both vermouths shaken with crushed fresh strawberries, which turn it pink and summery without much sweetness. Worth making only when the berries are ripe.",
+  "steps": [
+    "Chill a coupe.",
+    "Crush the strawberries in the base of a shaker.",
+    "Add the gin, dry vermouth and sweet vermouth and shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "dry"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#d4605a",
+    "body": "cloudy",
+    "garnish": "none"
+  },
+  "history": {
+    "text": "MacElhone's 1923 book notes that the drink had been introduced to London by the Duke of Manchester a few years earlier.",
+    "source": "https://archive.org/details/corrected-ocr-1923-macelhone-abc-of-mixing-cocktails"
+  }
+}

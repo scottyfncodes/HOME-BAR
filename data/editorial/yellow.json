@@ -1,0 +1,33 @@
+{
+  "id": "yellow",
+  "description": "Equal parts gin, Suze, yellow Chartreuse and lemon. Bright yellow and sharply bitter at first, then honeyed herbs on the finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, Suze, yellow Chartreuse and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Express two strips of lemon peel over the drink, then discard them."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Two lemon twists, expressed and discarded",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#e6d65e",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "silver-fizz",
+  "description": "A Gin Fizz shaken with egg white, so the lemon and gin arrive under a soft white foam with a gentle sparkle. Silky and bright, and a good brunch drink.",
+  "steps": [
+    "Chill a rocks glass.",
+    "Shake the gin, lemon juice, simple syrup and egg white without ice first (a dry shake) for about 15 seconds, then add ice and shake again for 10 to 12 seconds.",
+    "Strain into the chilled glass, without ice.",
+    "Top with a splash of soda water.",
+    "Garnish with a lemon slice."
+  ],
+  "glass": "rocks",
+  "ice": "none",
+  "method": "shaken",
+  "family": "fizz",
+  "flavors": [
+    "bright",
+    "creamy",
+    "refreshing"
+  ],
+  "era": "classic",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    {
+      "text": "Lemon slice",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#f2efdc",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  },
+  "riffOn": "gin-fizz"
+}

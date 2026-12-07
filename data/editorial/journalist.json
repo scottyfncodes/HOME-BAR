@@ -1,0 +1,30 @@
+{
+  "id": "journalist",
+  "description": "Gin with both vermouths, sharpened with a few dashes of lemon and curaçao and a dash of Angostura. Dry and bracing, with a hint of orange at the finish.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, dry vermouth, sweet vermouth, lemon juice, curaçao and Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "martini",
+  "flavors": [
+    "dry",
+    "bright",
+    "herbal"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#e6cf96",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

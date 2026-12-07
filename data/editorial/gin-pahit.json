@@ -1,0 +1,41 @@
+{
+  "id": "gin-pahit",
+  "description": "Gin, a spoonful of syrup and a good measure of Angostura, which turns it a pale rosy pink. Strong, spiced and quietly bitter: the Pink Gin by another name.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, simple syrup and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "boozy",
+    "bitter",
+    "spiced"
+  ],
+  "era": "classic",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon twist",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#e6b2a0",
+    "body": "translucent",
+    "garnish": "citrus-twist",
+    "citrus": "lemon"
+  },
+  "history": {
+    "text": "Gin and Angostura is the Pink Gin, widely thought to have begun in the Royal Navy, where gin made the bitters, then taken against seasickness, easier to swallow. Sailors are said to have carried the habit ashore, and by the 1870s many better English bars were serving it.",
+    "source": "https://en.wikipedia.org/wiki/Pink_gin"
+  }
+}

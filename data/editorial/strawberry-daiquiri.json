@@ -1,0 +1,36 @@
+{
+  "id": "strawberry-daiquiri",
+  "description": "Fresh strawberries shaken into a rum Daiquiri, not blended into a slush. Ripe fruit, sharp lime and clean rum; a splash of fino sherry, if you add it, gives a dry, nutty edge.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the strawberries in the bottom of a shaker.",
+    "Add the white rum, simple syrup and lime juice, and the fino sherry if you like.",
+    "Shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a strawberry half dusted with black pepper."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "bright",
+    "refreshing"
+  ],
+  "era": "classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Strawberry half, dusted with black pepper",
+      "ingredient": "strawberry"
+    }
+  ],
+  "look": {
+    "color": "#e0525a",
+    "body": "cloudy",
+    "garnish": "berries"
+  },
+  "riffOn": "daiquiri"
+}
