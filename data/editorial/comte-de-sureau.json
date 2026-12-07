@@ -1,0 +1,24 @@
+{
+  "id": "comte-de-sureau",
+  "description": "Gin sweetened with elderflower liqueur and given a backbone by a small measure of Campari. Floral and pale pink, with just enough bitterness to keep it from being pretty and nothing else.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the gin, elderflower liqueur and Campari with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange twist and a lemon twist."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["floral", "bitter", "sweet"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    { "text": "Orange twist", "ingredient": "orange" },
+    { "text": "Lemon twist", "ingredient": "lemon" }
+  ],
+  "look": { "color": "#eda48f", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

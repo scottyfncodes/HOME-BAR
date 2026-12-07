@@ -1,0 +1,22 @@
+{
+  "id": "j-tonys-kold-brew-americano",
+  "description": "An Americano with cold brew coffee poured in beside the Campari and vermouth, plus a little lemon. Long, bitter and roasty, somewhere between an aperitivo and an iced coffee.",
+  "steps": [
+    "Fill a highball glass with ice.",
+    "Pour in the Campari, sweet vermouth, cold brew coffee and lemon juice.",
+    "Top with the soda water and stir gently, once or twice.",
+    "Garnish with half an orange wheel."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bitter", "coffee", "refreshing"],
+  "era": "contemporary",
+  "occasions": ["aperitivo", "brunch"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Half an orange wheel", "ingredient": "orange" }],
+  "look": { "color": "#5a2418", "body": "translucent", "garnish": "citrus-wheel", "citrus": "orange" },
+  "riffOn": "americano"
+}

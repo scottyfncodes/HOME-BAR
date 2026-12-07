@@ -1,0 +1,20 @@
+{
+  "id": "roman-holiday",
+  "description": "A Jungle Bird made with gin, Averna and Campari, with cold brew coffee in with the pineapple and lime. Fruity on the first sip, then dark, bitter and roasty.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the gin, Averna, Campari, pineapple juice, lime juice and cold brew coffee hard with ice for 10 to 12 seconds.",
+    "Strain into the glass."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": ["bitter", "tropical", "coffee"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": { "color": "#5c2a1a", "body": "cloudy", "garnish": "none" },
+  "riffOn": "jungle-bird"
+}

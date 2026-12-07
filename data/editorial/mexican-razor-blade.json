@@ -1,0 +1,24 @@
+{
+  "id": "mexican-razor-blade",
+  "description": "Tequila, lime and sugar shaken with fresh cucumber and finished with a dusting of chile. Cool and green at first, then a little heat on the way down.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the cucumber slices in the bottom of a shaker.",
+    "Add the tequila, lime juice and simple syrup, then shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe.",
+    "Garnish with a cucumber slice and a pinch of powdered chile."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "refreshing", "spiced"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    { "text": "Cucumber slice", "ingredient": "cucumber" },
+    { "text": "A pinch of powdered chile" }
+  ],
+  "look": { "color": "#e2e8c0", "body": "cloudy", "garnish": "cucumber" }
+}

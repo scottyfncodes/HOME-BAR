@@ -1,0 +1,19 @@
+{
+  "id": "sin-cyn",
+  "description": "Scotch, Cynar and sweet vermouth in equal parts. Earthy and bittersweet, with the artichoke amaro taking the place of Campari; a slow sipper for a cold evening.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Stir the Scotch, Cynar and sweet vermouth with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the glass."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "rich"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#4a2114", "body": "translucent", "garnish": "none" }
+}

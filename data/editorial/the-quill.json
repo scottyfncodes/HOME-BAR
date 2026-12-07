@@ -1,0 +1,22 @@
+{
+  "id": "the-quill",
+  "description": "A Negroni with a barspoon of absinthe stirred in. The anise does not shout; it lifts the bitterness and leaves a cool, herbal finish.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Stir the gin, Campari, sweet vermouth and absinthe with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the glass.",
+    "Garnish with an orange twist."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "herbal", "boozy"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#9e2e1e", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "negroni"
+}

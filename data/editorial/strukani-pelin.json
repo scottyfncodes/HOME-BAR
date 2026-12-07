@@ -1,0 +1,21 @@
+{
+  "id": "strukani-pelin",
+  "description": "Croatian pelinkovac, a dark wormwood liqueur, sharpened with lemon and, if you want it longer, a splash of tonic. Bittersweet and herbal; a simple way to meet the bottle.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Pour in the pelinkovac and lemon juice and stir briefly.",
+    "If you like, top with the tonic water.",
+    "Garnish with a lemon wedge."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": ["bitter", "herbal", "bright"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [{ "text": "Lemon wedge", "ingredient": "lemon" }],
+  "look": { "color": "#6b3a1c", "body": "translucent", "garnish": "citrus-wedge", "citrus": "lemon" }
+}

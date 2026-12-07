@@ -1,0 +1,21 @@
+{
+  "id": "enzo",
+  "description": "Fernet-Branca and Campari split the bitter half, with a double measure of sweet vermouth to round them off. Dark, minty and medicinal in the best way, for after a long dinner.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Stir the Fernet-Branca, Campari and sweet vermouth with ice in a mixing glass for 20 to 30 seconds.",
+    "Strain into the glass.",
+    "Garnish with an orange twist or half a slice of orange."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "stirred",
+  "family": "negroni",
+  "flavors": ["bitter", "minty", "herbal"],
+  "era": "contemporary",
+  "occasions": ["after-dinner"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist or half an orange slice", "ingredient": "orange" }],
+  "look": { "color": "#4e1d16", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" }
+}

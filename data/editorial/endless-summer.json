@@ -1,0 +1,21 @@
+{
+  "id": "endless-summer",
+  "description": "A Negroni shaken with pineapple juice, which softens the bitterness and leaves a light froth on top. Fruity and still unmistakably Campari.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the gin, Campari, sweet vermouth and pineapple juice hard with ice for 10 to 12 seconds.",
+    "Strain into the glass."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "negroni",
+  "flavors": ["bitter", "tropical", "fruity"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#b8432a", "body": "cloudy", "head": true, "garnish": "none" },
+  "riffOn": "negroni"
+}
