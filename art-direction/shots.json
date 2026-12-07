@@ -10,7 +10,17 @@
    "id": "welcome",
    "name": "Welcome, first visit",
    "kind": "title",
-   "steps": [],
+   "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    }
+   ],
    "wait_for": {
     "selector": "[data-screen='welcome'] [data-ready]",
     "timeout_ms": 8000
@@ -22,6 +32,15 @@
    "kind": "moment",
    "moment": "first-count",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -43,6 +62,15 @@
    "kind": "screen",
    "steps": [
     {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
+    {
      "click": "Skip for now"
     }
    ],
@@ -56,6 +84,15 @@
    "name": "Recipe: Daiquiri",
    "kind": "screen",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -83,6 +120,15 @@
    "kind": "moment",
    "moment": "made-stamp",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -115,6 +161,15 @@
    "name": "Bartender Mode, first step",
    "kind": "screen",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -154,6 +209,15 @@
    "kind": "screen",
    "steps": [
     {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
+    {
      "click": "Tick the usual bottles"
     },
     {
@@ -179,6 +243,15 @@
    "name": "Expand Your Bar",
    "kind": "screen",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -206,6 +279,15 @@
    "kind": "moment",
    "moment": "unlock",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -239,6 +321,15 @@
    "kind": "screen",
    "steps": [
     {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
+    {
      "click": "Tick the usual bottles"
     },
     {
@@ -264,6 +355,15 @@
    "name": "Explore: searching",
    "kind": "screen",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Tick the usual bottles"
     },
@@ -299,6 +399,15 @@
    "name": "Favorites, nothing saved yet",
    "kind": "screen",
    "steps": [
+    {
+     "eval": "localStorage.clear()"
+    },
+    {
+     "goto": "/"
+    },
+    {
+     "wait": 300
+    },
     {
      "click": "Skip for now"
     },

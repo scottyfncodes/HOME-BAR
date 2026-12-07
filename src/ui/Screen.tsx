@@ -31,10 +31,12 @@ export function announce(message: string) {
   window.setTimeout(() => { region.textContent = message; }, 50);
 }
 
-export function Empty({ title, children }: { title: string; children: ReactNode }) {
+/** `lead` is for a screen whose empty state is its only heading. */
+export function Empty({ title, lead = false, children }: { title: string; lead?: boolean; children: ReactNode }) {
+  const Heading = lead ? 'h1' : 'h2';
   return (
     <div className="empty" data-empty="">
-      <h2 className="empty__title">{title}</h2>
+      <Heading className="empty__title">{title}</Heading>
       {children}
     </div>
   );

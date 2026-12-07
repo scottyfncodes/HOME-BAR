@@ -8,7 +8,9 @@
 .welcome__head h1 { font-size: var(--t-4xl); line-height: 1.02; font-variation-settings: "opsz" 96, "SOFT" 50; margin-bottom: var(--s3); }
 .welcome__head .btn { margin-top: var(--s5); }
 .pick { border: 0; padding: 0; margin: var(--s6) 0 0; min-width: 0; }
-.pick legend { padding: 0 0 var(--s2); width: 100%; margin-bottom: var(--s3); border-bottom: 2px solid var(--ink); font: 560 var(--t-xl)/1.2 var(--serif); font-variation-settings: "opsz" 36, "SOFT" 50; }
+.pick .chips { border-top: 2px solid var(--ink); padding-top: var(--s3); }
+.pick legend { padding: 0 0 var(--s2); width: 100%; font: 560 var(--t-xl)/1.2 var(--serif); font-variation-settings: "opsz" 36, "SOFT" 50; }
+.welcome__more a { color: var(--ox); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; padding: var(--s3) 0; }
 .welcome__more { margin: var(--s6) 0 var(--s5); color: var(--muted); font-size: var(--t-m); max-width: 40em; }
 .welcome__foot { position: sticky; bottom: 0; margin: 0 calc(var(--gutter) * -1); padding: var(--s3) var(--gutter) calc(var(--s3) + env(safe-area-inset-bottom)); background: var(--paper); border-top: 1px solid var(--rule-strong); display: grid; gap: var(--s2); justify-items: center; }
 .welcome__tally { font-size: var(--t-s); color: var(--muted); font-variant-numeric: tabular-nums; }

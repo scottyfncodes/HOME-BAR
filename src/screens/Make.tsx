@@ -122,7 +122,7 @@ function EmptyShelf({ shelf }: { shelf: Shelf }) {
   const simplest = LIBRARY.filter((c) => classics.has(c)).sort((a, b) => a.lines.filter((l) => !l.optional).length - b.lines.filter((l) => !l.optional).length || a.name.localeCompare(b.name)).slice(0, 3);
   return (
     <Screen name="make" title="Make">
-      <Empty title="Nothing on the shelf yet">
+      <Empty lead title="Nothing on the shelf yet">
         <p className="lead">Tell Home Bar which bottles you have and this page becomes the list of cocktails you can pour tonight.</p>
         <p className="actions">
           <Link className="btn btn--primary" to="/bar">Stock my bar</Link>

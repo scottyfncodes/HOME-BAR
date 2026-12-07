@@ -76,3 +76,12 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 
 /* An animation that overshoots (the stamp) must never widen the page. */
 html, body, .app { overflow-x: clip; }
+
+/* Every link answers a touch at once; hover is for pointers. */
+a:active, summary:active { opacity: .62; }
+.tabs a:active { opacity: 1; background: var(--tint); }
+@media (hover: hover) {
+  .wordmark:hover .wordmark__text, .masthead__count:hover { color: var(--ox); }
+  .tabs a.is-current:hover { background: var(--tint); color: var(--ox-deep); }
+  .haveanapp-byline a:hover { color: var(--ink); }
+}

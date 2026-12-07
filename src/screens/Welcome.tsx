@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useState } from 'react';
 import { CATEGORIES, INGREDIENTS, type IngredientDef } from '../domain/ingredients.ts';
 import { LIBRARY } from '../data/library.ts';
@@ -66,7 +67,7 @@ export function Welcome() {
           </div>
         </fieldset>
       ))}
-      <p className="welcome__more">There are {INGREDIENTS.filter((d) => !d.family && !d.derivedOnly && !d.always).length} ingredients in all. You can add the rest, and your own, in My Bar.</p>
+      <p className="welcome__more">There are {INGREDIENTS.filter((d) => !d.family && !d.derivedOnly && !d.always).length} ingredients in all. You can add the rest, and your own, in My Bar. Or <Link to="/explore">browse the library first</Link>.</p>
 
       <div className="welcome__foot">
         <p className="welcome__tally" aria-live="polite">
