@@ -15,7 +15,28 @@
       ]
     },
     "absinthe-frappe": {},
-    "adonis": {},
+    "adonis": {
+      "lines": [
+        {
+          "ingredient": "fino-sherry",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "sweet-vermouth",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-bitters",
+          "amount": 2,
+          "unit": "dash"
+        }
+      ],
+      "corrections": [
+        "The dataset had sherry and vermouth at 2:1; the cited source gives equal parts, 45 ml each."
+      ]
+    },
     "affinity": {},
     "airmail": {},
     "alaska": {},
@@ -79,7 +100,28 @@
       ]
     },
     "b-52": {},
-    "bacardi-cocktail": {},
+    "bacardi-cocktail": {
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grenadine",
+          "amount": 10,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Set to the cited source's 45 ml rum, 20 ml lime and 10 ml grenadine; the dataset's extra simple syrup is not in it."
+      ]
+    },
     "barracuda": {
       "lines": [
         {
@@ -296,7 +338,46 @@
       "id": "royal-hawaiian",
       "name": "Royal Hawaiian"
     },
-    "cantaritos": {},
+    "cantaritos": {
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cantarito"
+      },
+      "lines": [
+        {
+          "ingredient": "tequila",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-juice",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grapefruit-juice",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime-juice",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "grapefruit-soda",
+          "unit": "top"
+        },
+        {
+          "ingredient": "salt",
+          "amount": 1,
+          "unit": "pinch"
+        }
+      ],
+      "corrections": [
+        "The dataset had no grapefruit soda and added lemon juice. Set to the cited source: tequila, orange, grapefruit and lime juices, a pinch of salt, topped with grapefruit soda."
+      ]
+    },
     "cardinale": {},
     "casino": {},
     "champagne-cocktail": {
@@ -446,7 +527,38 @@
     "don-lockwood": {},
     "eastside": {},
     "eeyores-requiem": {},
-    "el-presidente": {},
+    "el-presidente": {
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/El_Presidente_(cocktail)"
+      },
+      "lines": [
+        {
+          "ingredient": "white-rum",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "blanc-vermouth",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "triple-sec",
+          "amount": 1,
+          "unit": "tsp",
+          "as": "Orange curaçao"
+        },
+        {
+          "ingredient": "grenadine",
+          "amount": 0.5,
+          "unit": "tsp"
+        }
+      ],
+      "corrections": [
+        "The dataset used dry vermouth at 2:1. The original calls for blanc (Chambéry) vermouth in equal parts with the rum, 1 tsp curaçao and ½ tsp grenadine; it is often mis-made with dry vermouth."
+      ]
+    },
     "enzoni": {},
     "eric-alperins-tuxedo-no-2": {
       "id": "tuxedo-no-2",
@@ -676,6 +788,13 @@
           "amount": 2,
           "unit": "dash"
         }
+      ],
+      "source": {
+        "name": "Bar Assistant open recipe data",
+        "url": "https://github.com/bar-assistant/data"
+      },
+      "corrections": [
+        "The dataset linked the Bronx's page rather than one for this drink. No page for the Income Tax itself could be checked, so the recipe is credited to the data set it came from: a Bronx with two dashes of Angostura."
       ]
     },
     "industry-sour": {},
@@ -986,7 +1105,15 @@
     "navy-grog": {},
     "negroni": {},
     "negroni-sbagliato": {},
-    "negroski": {},
+    "negroski": {
+      "source": {
+        "name": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Negroni"
+      },
+      "corrections": [
+        "The dataset linked a page for a different drink (the Milano). Now credited to the Negroni article, which lists the Negroski as the Negroni with vodka in place of gin, in the same equal parts."
+      ]
+    },
     "neruda": {},
     "new-york-sour": {
       "lines": [
@@ -1110,7 +1237,28 @@
     },
     "paloma": {},
     "paper-plane": {},
-    "paradise": {},
+    "paradise": {
+      "lines": [
+        {
+          "ingredient": "gin",
+          "amount": 35,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "apricot-liqueur",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "orange-juice",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "corrections": [
+        "Gin set to 35 ml, the IBA's 7:4:3 proportion as transcribed on Wikipedia (the dataset had 30 ml). iba-world.com itself could not be reached to re-check."
+      ]
+    },
     "pegu-club": {},
     "penicillin": {},
     "picante-de-la-casa": {

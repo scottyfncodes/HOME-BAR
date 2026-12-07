@@ -2,8 +2,8 @@
   "id": "el-presidente",
   "name": "El Presidente",
   "source": {
-    "name": "Liquor.com",
-    "url": "https://www.liquor.com/recipes/el-presidente/"
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/El_Presidente_(cocktail)"
   },
   "via": "bar-assistant",
   "lines": [
@@ -13,20 +13,23 @@
       "unit": "ml"
     },
     {
-      "ingredient": "dry-vermouth",
-      "amount": 22.5,
+      "ingredient": "blanc-vermouth",
+      "amount": 45,
       "unit": "ml"
     },
     {
       "ingredient": "triple-sec",
-      "amount": 7.5,
-      "unit": "ml",
+      "amount": 1,
+      "unit": "tsp",
       "as": "Orange curaçao"
     },
     {
       "ingredient": "grenadine",
-      "amount": 1,
+      "amount": 0.5,
       "unit": "tsp"
     }
+  ],
+  "corrections": [
+    "The dataset used dry vermouth at 2:1. The original calls for blanc (Chambéry) vermouth in equal parts with the rum, 1 tsp curaçao and ½ tsp grenadine; it is often mis-made with dry vermouth."
   ]
 }

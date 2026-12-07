@@ -13,6 +13,8 @@ import { join } from 'node:path';
 import { hasIngredient, INGREDIENTS, isStockable } from '../src/domain/ingredients.ts';
 import { cocktailSchema, editorialSchema, sourceRecipeSchema, type Cocktail, type Editorial, type SourceRecipe } from '../src/domain/schema.ts';
 import { estimateStrength } from '../src/domain/strength.ts';
+import { SUBSTITUTIONS } from '../src/domain/substitutions.ts';
+import { usesOf } from '../src/domain/unlocks.ts';
 
 const root = join(import.meta.dirname, '..');
 const args = process.argv.slice(2);
@@ -114,8 +116,11 @@ console.log(`${library.length} cocktails valid (${imported.size} imported, ${man
 if (library.length) {
   console.log(`  strength: ${tally((c) => c.strength)}\n  era: ${tally((c) => c.era)}\n  base: ${tally((c) => c.base ?? 'none')}\n  history notes: ${library.filter((c) => c.history).length}`);
 }
-const idle = INGREDIENTS.filter((d) => isStockable(d) && !used.has(d.id)).map((d) => d.id);
-if (idle.length && !only.size) console.log(`  in the taxonomy but in no recipe line: ${idle.join(', ')}`);
+// Unused means no part anywhere: not in a line (as itself, a kind of it, or what it is made from), a garnish or a stand-in.
+const standIns = new Set(SUBSTITUTIONS.flatMap((s) => s.use));
+const garnished = new Set(library.flatMap((c) => c.garnish.flatMap((g) => (g.ingredient ? [g.ingredient] : []))));
+const idle = INGREDIENTS.filter((d) => isStockable(d) && !used.has(d.id) && !standIns.has(d.id) && !garnished.has(d.id) && usesOf(d.id, library).length === 0).map((d) => d.id);
+if (idle.length && !only.size) console.log(`  stockable but used by no recipe, garnish or stand-in: ${idle.join(', ')}`);
 
 if (!checkOnly) {
   mkdirSync(join(root, 'src/data'), { recursive: true });

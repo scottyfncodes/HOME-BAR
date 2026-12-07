@@ -2,8 +2,8 @@
   "id": "income-tax",
   "name": "Income Tax",
   "source": {
-    "name": "Tuxedo No. 2",
-    "url": "https://tuxedono2.com/bronx-cocktail-recipe"
+    "name": "Bar Assistant open recipe data",
+    "url": "https://github.com/bar-assistant/data"
   },
   "via": "bar-assistant",
   "lines": [
@@ -33,5 +33,8 @@
       "unit": "dash"
     }
   ],
-  "garnishText": "dashes angostura bitters\n\norange wedge for garnish"
+  "garnishText": "dashes angostura bitters\n\norange wedge for garnish",
+  "corrections": [
+    "The dataset linked the Bronx's page rather than one for this drink. No page for the Income Tax itself could be checked, so the recipe is credited to the data set it came from: a Bronx with two dashes of Angostura."
+  ]
 }
