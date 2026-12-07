@@ -78,8 +78,9 @@ export function Expand() {
 
       {added && (
         <section className="unlocked" data-unlocked="" aria-live="polite">
-          <p className="unlocked__line"><Icon name="check" size={20} /><span><b>{nameOf(added.id)}</b> is on your shelf.</span><button type="button" className="textbtn" onClick={undo}>Undo</button></p>
+          <p className="unlocked__line"><Icon name="check" size={20} /><span><b>{nameOf(added.id)}</b>, now on your shelf.</span><button type="button" className="textbtn" onClick={undo}>Undo</button></p>
           <h2>{added.unlocked.length === 0 ? 'Nothing new yet, but you are closer.' : `${plural(added.unlocked.length, 'more drink')} ready to pour`}</h2>
+          {added.unlocked.length > 0 && <p className="unlocked__sum">That makes {shelf.ready.length} in all, up from {shelf.ready.length - added.unlocked.length}.</p>}
           <Drinks ids={added.unlocked} />
         </section>
       )}
