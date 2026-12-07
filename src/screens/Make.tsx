@@ -16,7 +16,7 @@ let lastShown: number | null = null;
 
 const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/** The oxblood number: rolls once to a new value, then holds still. */
+/** The oxblood number and its headline: rolls once to a new value, then holds still. */
 function Count({ value }: { value: number }) {
   const [start] = useState(() => (firstCount.pending ? 0 : lastShown ?? value));
   const [shown, setShown] = useState(start);
@@ -34,7 +34,13 @@ function Count({ value }: { value: number }) {
     });
     return () => cancelAnimationFrame(frame);
   }, [value, start, rolling]);
-  return <span className="lede__num" data-count={value} data-settled={shown === value ? 'true' : 'false'} aria-hidden="true">{shown}</span>;
+  // The noun follows the number on screen, so the line never reads "1 drinks" mid-roll.
+  return (
+    <>
+      <span className="lede__num" data-count={value} data-settled={shown === value ? 'true' : 'false'} aria-hidden="true">{shown}</span>
+      <h1><span className="vh">{value} </span>{shown === 1 ? 'drink' : 'drinks'} <em>ready</em> to pour</h1>
+    </>
+  );
 }
 
 const ALMOST_SHOWN = 8;
@@ -59,7 +65,6 @@ export function Make() {
     <Screen name="make" title="Make">
       <section className="lede">
         <Count value={n} />
-        <h1><span className="vh">{n} </span>{n === 1 ? 'drink' : 'drinks'} <em>ready</em> to pour</h1>
         <p>{n > 0 ? 'Made entirely from what is on your shelf tonight.' : 'Nothing is complete yet, but you are close. See what is one bottle away below.'}</p>
       </section>
 

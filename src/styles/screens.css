@@ -104,7 +104,7 @@
 .bartender__stage { flex: 1; padding: var(--s6) 0; }
 .bartender__label { font-size: var(--t-m); font-weight: 600; color: var(--muted); margin-bottom: var(--s3); }
 .bartender__stage h1 { font-size: var(--t-3xl); line-height: 1.08; font-variation-settings: "opsz" 96, "SOFT" 50; }
-.bartender__step { font-size: clamp(28px, 7.6vw, 38px) !important; line-height: 1.16 !important; font-weight: 500; text-wrap: balance; }
+.bartender__step { font-size: clamp(32px, 9.4vw, 46px) !important; line-height: 1.12 !important; font-weight: 500; text-wrap: balance; }
 .gather { margin-top: var(--s4); display: grid; grid-template-columns: 24px minmax(3.4em, max-content) minmax(0, 1fr); column-gap: var(--s3); }
 .gather li, .gather label { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; }
 .gather label { align-items: center; min-height: 60px; border-bottom: 1px solid var(--rule); cursor: pointer; }

@@ -75,4 +75,4 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 }
 
 /* An animation that overshoots (the stamp) must never widen the page. */
-body { overflow-x: clip; }
+html, body, .app { overflow-x: clip; }

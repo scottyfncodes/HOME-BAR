@@ -58,7 +58,7 @@ function RecipePage({ c }: { c: Cocktail }) {
   const stamp = useRef<HTMLSpanElement>(null);
   // The stamp lands on the plate at the top of the page; bring it into view so the press is seen.
   useEffect(() => {
-    if (pressed) stamp.current?.scrollIntoView({ block: 'center' });
+    if (pressed) stamp.current?.parentElement?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
   }, [pressed]);
   const logMade = () => {
     dispatch(actions.logMade(c.id, new Date().toISOString()));
