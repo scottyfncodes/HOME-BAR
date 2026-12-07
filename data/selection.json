@@ -1,7 +1,19 @@
 {
   "_about": "Which Bar Assistant recipes Home Bar imports, with any rename, alias or correction. Keys are folder names in bar-assistant/data. See scripts/ingest-bar-assistant.ts.",
   "recipes": {
-    "20th-century": {},
+    "20th-century": {
+      "patch": {
+        "creme-de-cacao-white": {
+          "amount": 15
+        },
+        "lemon-juice": {
+          "amount": 22.5
+        }
+      },
+      "corrections": [
+        "The dataset had the crème de cacao and lemon juice amounts transposed; set to the cited source's 15 ml cacao and 22.5 ml lemon."
+      ]
+    },
     "absinthe-frappe": {},
     "adonis": {},
     "affinity": {},
@@ -1141,7 +1153,12 @@
     "pina-colada": {
       "name": "Piña Colada"
     },
-    "pinch-hitter": {},
+    "pinch-hitter": {
+      "source": {
+        "name": "Imbibe",
+        "url": "https://imbibemagazine.com/recipe/derek-brown-pinch-hitter-recipe/"
+      }
+    },
     "pink-lady": {
       "lines": [
         {

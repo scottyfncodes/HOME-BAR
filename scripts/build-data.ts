@@ -40,6 +40,13 @@ function readAll<T>(dir: string, parse: (raw: unknown) => T): Map<string, T> {
   return out;
 }
 
+/** A source link without the newsletter and campaign tracking the dataset carried along. */
+function plainLink(link: string): string {
+  const url = new URL(link);
+  for (const key of [...url.searchParams.keys()]) if (/^(utm_|mc_|lr_|_|hid$|did$|lctg$)/.test(key)) url.searchParams.delete(key);
+  return url.toString();
+}
+
 const imported = readAll('data/recipes', (r) => sourceRecipeSchema.parse(r));
 const manual = readAll('data/manual', (r) => sourceRecipeSchema.parse(r));
 const editorial = readAll('data/editorial', (r) => editorialSchema.parse(r));
@@ -87,7 +94,7 @@ for (const r of recipes.values()) {
   if (e.look.accentAt && !e.look.accent) errors.push(`${r.id}: look.accentAt needs look.accent`);
   if (e.look.citrus && !e.look.garnish.startsWith('citrus')) errors.push(`${r.id}: look.citrus only applies to a citrus garnish`);
   if (e.look.garnish.startsWith('citrus') && !e.look.citrus) errors.push(`${r.id}: a citrus garnish needs look.citrus`);
-  const { garnishText: _source, ...facts } = r;
+  const { garnishText: _source, ...facts } = { ...r, source: { ...r.source, url: r.source.url && plainLink(r.source.url) } };
   const { id: _id, ...words } = e;
   const parsed = cocktailSchema.safeParse({ ...facts, ...words, ...estimateStrength(r.lines, e.method, e.ice) });
   if (!parsed.success) errors.push(`${r.id}: ${parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ')}`);

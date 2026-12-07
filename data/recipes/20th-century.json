@@ -14,7 +14,7 @@
     },
     {
       "ingredient": "creme-de-cacao-white",
-      "amount": 22.5,
+      "amount": 15,
       "unit": "ml"
     },
     {
@@ -24,9 +24,12 @@
     },
     {
       "ingredient": "lemon-juice",
-      "amount": 15,
+      "amount": 22.5,
       "unit": "ml"
     }
   ],
-  "garnishText": "Lemon twist"
+  "garnishText": "Lemon twist",
+  "corrections": [
+    "The dataset had the crème de cacao and lemon juice amounts transposed; set to the cited source's 15 ml cacao and 22.5 ml lemon."
+  ]
 }
