@@ -1,15 +1,15 @@
 {
   "id": "cantaritos",
-  "description": "Tequila with four kinds of citrus and a pinch of salt. Juicy, tart and very easy to drink in quantity, so make it for a crowd on a hot afternoon.",
+  "description": "Tequila with three kinds of citrus juice, a pinch of salt and a top of grapefruit soda. Juicy, tart and very easy to drink in quantity, so make it for a crowd on a hot afternoon.",
   "steps": [
     "Fill a highball glass with ice, or a clay cantarito cup if you have one.",
-    "Add the tequila, orange juice, lime juice, lemon juice and grapefruit juice, with a pinch of salt if you like.",
-    "Stir for about 10 seconds to chill and combine.",
+    "Shake the tequila, orange juice, grapefruit juice, lime juice and salt with ice for 8 to 10 seconds.",
+    "Strain into the glass and top with grapefruit soda.",
     "Garnish with lime and grapefruit wedges."
   ],
   "glass": "highball",
   "ice": "cubes",
-  "method": "built",
+  "method": "shaken",
   "family": "punch",
   "flavors": ["fruity", "bright", "refreshing"],
   "era": "modern-classic",

@@ -72,6 +72,8 @@
 .filters { display: flex; align-items: stretch; margin: 0 calc(var(--gutter) * -1); border-bottom: 1px solid var(--rule); }
 .filters__tabs { display: flex; gap: 22px; overflow-x: auto; padding: 0 var(--gutter); flex: 1; min-width: 0; scrollbar-width: none; }
 .filters__tabs::-webkit-scrollbar { display: none; }
+/* Tabs that run past the Filters button fade out instead of being sliced, which also says there is more to scroll. */
+.filters__tabs { mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); padding-right: 44px; }
 .filters__tabs button { flex: none; min-height: 48px; font-size: var(--t-m); font-weight: 500; color: var(--muted); border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
 /* The words stay tight; the tap area reaches halfway to each neighbour. */
 .filters__tabs button { position: relative; }
@@ -97,9 +99,12 @@
 .slip .btn { margin-top: var(--s4); }
 .slip .have { margin-top: var(--s3); }
 
-.searchbox { display: flex; align-items: center; gap: var(--s2); height: 52px; padding: 0 var(--s4); margin: var(--s4) 0; background: var(--card); border: 1.5px solid var(--rule-strong); border-radius: var(--radius); color: var(--muted); }
-.searchbox:focus-within { border-color: var(--ink); outline: 2px solid var(--ox); outline-offset: 2px; }
-.searchbox input { flex: 1; min-width: 0; height: 100%; border: 0; background: none; outline: none; font-size: var(--t-base); color: var(--ink); -webkit-appearance: none; appearance: none; }
+/* The input is the box, so the element that takes focus is the one that shows it. */
+.searchbox { position: relative; display: block; margin: var(--s4) 0; color: var(--muted); }
+.searchbox .icon { position: absolute; left: var(--s4); top: 50%; transform: translateY(-50%); pointer-events: none; }
+.searchbox input { display: block; width: 100%; height: 52px; padding: 0 var(--s4) 0 calc(var(--s4) + 28px); background: var(--card); border: 1.5px solid var(--rule-strong); border-radius: var(--radius); font-size: var(--t-base); color: var(--ink); -webkit-appearance: none; appearance: none; }
+.searchbox input:focus { outline: none; }
+.searchbox input:focus-visible, .searchbox input:focus { border-color: var(--ink); outline: 2px solid var(--ox); outline-offset: 2px; }
 .searchbox input::placeholder { color: var(--muted); opacity: 1; }
 .searchbox input::-webkit-search-cancel-button { -webkit-appearance: none; }
 
@@ -176,6 +181,6 @@ h1.empty__title { font-size: var(--t-3xl); }
 }
 @media (min-width: 1000px) {
   .filters { margin: 0; }
-  .filters__tabs { padding: 0; }
+  .filters__tabs { padding: 0 44px 0 0; }
   .filters__more { padding-right: 0; }
 }

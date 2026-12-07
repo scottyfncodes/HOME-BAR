@@ -9,24 +9,22 @@
   "lines": [
     {
       "ingredient": "white-rum",
-      "amount": 60,
+      "amount": 45,
       "unit": "ml"
     },
     {
       "ingredient": "lime-juice",
-      "amount": 15,
+      "amount": 20,
       "unit": "ml"
     },
     {
       "ingredient": "grenadine",
-      "amount": 7.5,
+      "amount": 10,
       "unit": "ml"
-    },
-    {
-      "ingredient": "simple-syrup",
-      "amount": 1,
-      "unit": "barspoon"
     }
   ],
-  "garnishText": "Lime"
+  "garnishText": "Lime",
+  "corrections": [
+    "Set to the cited source's 45 ml rum, 20 ml lime and 10 ml grenadine; the dataset's extra simple syrup is not in it."
+  ]
 }

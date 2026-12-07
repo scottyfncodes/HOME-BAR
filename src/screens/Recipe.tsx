@@ -171,7 +171,7 @@ function RecipePage({ c }: { c: Cocktail }) {
               ))}</dd></div>
               <div><dt>Flavor</dt><dd>{c.flavors.map(flavorName).join(', ')}</dd></div>
               <div><dt>Style</dt><dd><Link to={`/explore?family=${c.family}`}>{FAMILY_NAMES[c.family]}</Link> · {ERA_NAMES[c.era]}</dd></div>
-              <div><dt>Strength</dt><dd>{STRENGTH_NAMES[c.strength]}{c.abv > 0 && <>, about {c.abv < 1.5 ? 'a trace of alcohol from the bitters' : `${Math.round(c.abv)}% ABV as served`}</>}</dd></div>
+              <div><dt>Strength</dt><dd>{STRENGTH_NAMES[c.strength]}{c.abv > 0 && (c.abv < 1.5 ? ': a trace, from the bitters' : `, about ${Math.round(c.abv)}% ABV as served`)}</dd></div>
             </dl>
           </section>
 

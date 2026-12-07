@@ -9,12 +9,12 @@
   "lines": [
     {
       "ingredient": "fino-sherry",
-      "amount": 60,
+      "amount": 45,
       "unit": "ml"
     },
     {
       "ingredient": "sweet-vermouth",
-      "amount": 30,
+      "amount": 45,
       "unit": "ml"
     },
     {
@@ -23,5 +23,8 @@
       "unit": "dash"
     }
   ],
-  "garnishText": "Orange zest and peel"
+  "garnishText": "Orange zest and peel",
+  "corrections": [
+    "The dataset had sherry and vermouth at 2:1; the cited source gives equal parts, 45 ml each."
+  ]
 }

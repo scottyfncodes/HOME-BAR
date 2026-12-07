@@ -121,3 +121,21 @@ and stays quiet.
 See `NOTICE.md`. In short: recipe facts come from the Bar Assistant open data set (MIT) and name the
 publisher each recipe cites; descriptions and steps are written for Home Bar; history notes summarise
 and link the page they rely on; fonts are under the SIL Open Font License.
+
+## Releases
+
+Production: https://home-bar-theta.vercel.app (Vercel project `home-bar`, HaveAnApp team). Pushes to
+`main` deploy automatically.
+
+Deployment approval history, as it actually happened:
+
+- 2026-12-07, PR #1 and PR #2: the owner authorized the production deployment in the Claude Code chat.
+  No `gitcraft-approval.yml` run was started or approved, so GITCRAFT's `release.deploy` step still
+  reads "needs approval"; its event log records the chat authorization. To use the GitHub gate for
+  later releases, create a `production` environment with a required reviewer in the repository settings.
+
+## Recipe verification
+
+Recipes changed against a source are listed with a `corrections` note on their page. Sources that could
+not be opened during the last check (the build environment blocked the publishers' sites) are listed in
+the release notes of the PR that made the check; treat those recipes as dataset values, not re-verified.

@@ -85,3 +85,10 @@ a:active, summary:active { opacity: .62; }
   .tabs a.is-current:hover { background: var(--tint); color: var(--ox-deep); }
   .haveanapp-byline a:hover { color: var(--ink); }
 }
+
+/* Phone held sideways: a slimmer tab bar, so it covers less of a short screen, and room left for it when scrolling to a control. */
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 999px) {
+  html { scroll-padding-bottom: 56px; }
+  .tabs { padding-top: 2px; padding-bottom: calc(2px + env(safe-area-inset-bottom)); }
+  .tabs a { grid-auto-flow: column; gap: 8px; min-height: 44px; font-size: var(--t-s); }
+}

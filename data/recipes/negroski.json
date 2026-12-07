@@ -2,8 +2,8 @@
   "id": "negroski",
   "name": "Negroski",
   "source": {
-    "name": "Difford's Guide",
-    "url": "https://www.diffordsguide.com/cocktails/recipe/1325/milano"
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Negroni"
   },
   "via": "bar-assistant",
   "lines": [
@@ -23,5 +23,8 @@
       "unit": "ml"
     }
   ],
-  "garnishText": "Orange slice"
+  "garnishText": "Orange slice",
+  "corrections": [
+    "The dataset linked a page for a different drink (the Milano). Now credited to the Negroni article, which lists the Negroski as the Negroni with vodka in place of gin, in the same equal parts."
+  ]
 }
