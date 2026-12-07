@@ -10,6 +10,8 @@ import { BackBar, Empty, Screen } from '../ui/Screen.tsx';
 import { plural } from '../ui/words.ts';
 import { NotFound } from './NotFound.tsx';
 
+const COUNT_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'];
+
 const KEYS: FilterKey[] = ['flavor', 'method', 'difficulty', 'family', 'strength', 'glass', 'era'];
 
 export function Explore() {
@@ -38,7 +40,7 @@ export function Explore() {
       {browsing ? (
         <>
           <section data-collections="">
-            <div className="sec"><h2>Collections</h2><span>nine ways in</span></div>
+            <div className="sec"><h2>Collections</h2><span>{COUNT_WORDS[COLLECTIONS.length] ?? COLLECTIONS.length} ways in</span></div>
             <ul className="toc">
               {COLLECTIONS.map((col) => {
                 const n = LIBRARY.filter(col.has).length;
@@ -88,8 +90,19 @@ export function Collection() {
         <h1>{col.name}</h1>
         <p className="pagehead__sub">{col.blurb}</p>
       </header>
+      {col.about && <p className="collection__about">{col.about}</p>}
       <p className="tally">{plural(drinks.length, 'drink')}{shelf.owned.length > 0 && `, ${ready} ready to pour`}</p>
-      <ul className="rows rows--two">{drinks.map((c) => <DrinkRow key={c.id} c={c} match={shelf.match(c)} variant="library" />)}</ul>
+      {col.sections ? col.sections.map((sec) => {
+        const group = drinks.filter(sec.has);
+        return group.length === 0 ? null : (
+          <section key={sec.title} data-section="">
+            <div className="sec"><h2>{sec.title}</h2><span>{plural(group.length, 'drink')}</span></div>
+            <ul className="rows rows--two">{group.map((c) => <DrinkRow key={c.id} c={c} match={shelf.match(c)} variant="library" />)}</ul>
+          </section>
+        );
+      }) : (
+        <ul className="rows rows--two">{drinks.map((c) => <DrinkRow key={c.id} c={c} match={shelf.match(c)} variant="library" />)}</ul>
+      )}
     </Screen>
   );
 }

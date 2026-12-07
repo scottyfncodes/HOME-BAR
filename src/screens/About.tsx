@@ -15,6 +15,7 @@ export function About() {
   const [confirming, setConfirming] = useState(false);
   const [setAside, setSetAside] = useState(() => store.rejected());
   const iba = LIBRARY.filter((c) => c.iba).length;
+  const originals = LIBRARY.filter((c) => c.via === 'original').length;
 
   const say = (ok: boolean, text: string) => { setMessage({ ok, text }); announce(text); };
   const exportData = () => {
@@ -120,7 +121,7 @@ export function About() {
         <div className="prose">
           <p>{LIBRARY.length} cocktails, {iba} of them official International Bartenders Association recipes, drawn from {STOCKABLE.length} ingredients and {SUBSTITUTIONS.length} stand-in rules.</p>
           <p>Recipe facts (ingredients and measures) come from the open <a href="https://github.com/bar-assistant/data" rel="noopener" target="_blank">Bar Assistant data set</a> (MIT licence) and from recipes entered by hand; each recipe page names its publisher. IBA recipes were checked against the published IBA specification, and every correction is listed on its page.</p>
-          <p>Descriptions, methods and classifications are written by Home Bar. History notes are summarised from the linked Wikipedia articles and appear only where the record is solid.</p>
+          <p>{originals > 0 && <>{originals} drinks are <b>Home Bar Originals</b>: created for this handbook where no reliable published recipe was available. They are marked as originals everywhere they appear, carry no history and never borrow a published drink's name. </>}Descriptions, methods and classifications are written by Home Bar. History notes are summarised from the linked Wikipedia articles and old bar books, and appear only where the record is solid.</p>
           <p>The pictures are drawn by the app from each recipe's own glass, ice, color and garnish. There are no photographs, so no picture can show something the recipe does not say.</p>
           <p>Type: Fraunces and Instrument Sans, both under the SIL Open Font License.</p>
         </div>

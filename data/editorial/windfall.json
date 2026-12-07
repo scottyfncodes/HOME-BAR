@@ -1,0 +1,34 @@
+{
+  "id": "windfall",
+  "description": "Cloudy apple, lemon and maple shaken with aquafaba into a silky sour with a soft white head. Autumn in a coupe, with grated cinnamon on top.",
+  "steps": [
+    "Add the apple cider, lemon juice, maple syrup and aquafaba to a shaker without ice.",
+    "Shake hard for fifteen seconds to build the foam.",
+    "Add ice and shake again until cold.",
+    "Strain into a chilled coupe and grate a little cinnamon over the foam."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "fruity",
+    "bright",
+    "spiced"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Grated cinnamon",
+      "ingredient": "cinnamon"
+    }
+  ],
+  "look": {
+    "color": "#d9a85a",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "nutmeg"
+  }
+}

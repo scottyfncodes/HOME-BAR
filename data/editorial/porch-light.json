@@ -1,0 +1,36 @@
+{
+  "id": "porch-light",
+  "description": "Cold black tea shaken with ripe peach purée, lemon and a little honey. A peach iced tea built properly, fresh and tannic rather than syrupy.",
+  "steps": [
+    "Brew the black tea strong and let it cool completely.",
+    "Add the tea, peach purée, lemon juice and honey syrup to a shaker with ice.",
+    "Shake well and strain into a highball glass over fresh ice.",
+    "Garnish with a mint sprig."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "refreshing",
+    "sweet"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "brunch"
+  ],
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#d98a4a",
+    "body": "cloudy",
+    "garnish": "mint"
+  }
+}

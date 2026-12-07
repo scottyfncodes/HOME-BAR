@@ -3,7 +3,7 @@
 Your ingredients determine your possibilities. A personal cocktail handbook: say what is on your
 shelf, and see what you can pour tonight, what you nearly can, and which one bottle would open up the most.
 
-- 517 drinks with sources, in ounces or millilitres, with batching and a step-by-step Bartender Mode
+- 532 drinks, each with its source or marked as a Home Bar original, in ounces or millilitres, with batching and a step-by-step Bartender Mode
 - deterministic, explained matching: exact, a kind of, a stand-in, or missing
 - no account, no server, no AI; everything stays on your device and works offline
 

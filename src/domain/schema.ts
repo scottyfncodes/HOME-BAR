@@ -31,6 +31,9 @@ export const lineSchema = z
   .strict();
 export type Line = z.infer<typeof lineSchema>;
 
+/** The source every Home Bar original names: created for this handbook, not taken from anyone. */
+export const ORIGINAL_SOURCE = 'Home Bar Original';
+
 /** The factual layer: what goes in the glass, and where that came from. */
 export const sourceRecipeSchema = z
   .object({
@@ -38,8 +41,11 @@ export const sourceRecipeSchema = z
     name: z.string().min(1),
     aka: z.array(z.string().min(1)).optional(),
     source: z.object({ name: z.string().min(1), url: z.string().url().nullable() }).strict(),
-    /** How the recipe reached this repository. */
-    via: z.enum(['bar-assistant', 'manual']),
+    /**
+     * How the recipe reached this repository: imported from Bar Assistant, entered by hand
+     * from a published source, or created for Home Bar (an original, with no outside source).
+     */
+    via: z.enum(['bar-assistant', 'manual', 'original']),
     iba: z.enum(['unforgettables', 'contemporary', 'new-era']).optional(),
     lines: z.array(lineSchema).min(1),
     /** The source's own garnish wording, kept as a reference for the editorial layer. */

@@ -1,0 +1,36 @@
+{
+  "id": "low-fire",
+  "description": "Hot black tea and apple cider warmed with ginger and a cinnamon stick, finished with honey and lemon. A toddy with nothing to take the edge off but the heat.",
+  "steps": [
+    "Warm the apple cider in a small pan with the ginger slices and cinnamon stick until it steams.",
+    "Pour into a warmed mug with the hot black tea.",
+    "Stir in the honey syrup and lemon juice.",
+    "Leave the cinnamon stick in the mug to serve."
+  ],
+  "glass": "mug",
+  "ice": "none",
+  "method": "built",
+  "family": "toddy",
+  "flavors": [
+    "spiced",
+    "fruity",
+    "rich"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "winter-warmer"
+  ],
+  "difficulty": 1,
+  "minutes": 6,
+  "garnish": [
+    {
+      "text": "Cinnamon stick",
+      "ingredient": "cinnamon"
+    }
+  ],
+  "look": {
+    "color": "#9a5a22",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

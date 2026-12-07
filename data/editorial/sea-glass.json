@@ -1,0 +1,33 @@
+{
+  "id": "sea-glass",
+  "description": "Cucumber muddled with lime and elderflower cordial, a few drops of saline, and soda to lengthen it. Pale green, cool and faintly salty, like a walk along a cold beach.",
+  "steps": [
+    "Muddle the cucumber slices in a shaker.",
+    "Add the lime juice, elderflower cordial and saline with ice and shake briefly.",
+    "Double strain into a highball glass over fresh ice.",
+    "Top with the soda water and garnish with a cucumber ribbon."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "refreshing",
+    "floral",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Cucumber ribbon",
+      "ingredient": "cucumber"
+    }
+  ],
+  "look": {
+    "color": "#cfdcae",
+    "body": "translucent",
+    "garnish": "cucumber"
+  }
+}

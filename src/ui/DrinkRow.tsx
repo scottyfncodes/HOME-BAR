@@ -26,7 +26,7 @@ export function DrinkRow({ c, match, variant }: Props) {
       <Link to={`/drinks/${c.id}`} state={{ from: from === '/drinks' ? undefined : from }}>
         <span className="thumb"><Plate c={c} /></span>
         <span className="row__what">
-          <span className="row__name">{c.name}{favorite && <span className="row__fav" title="Favorite"><Icon name="favorites" size={14} filled /><span className="vh">, a favorite</span></span>}</span>
+          <span className="row__name">{c.name}{c.via === 'original' && <span className="row__mark" title="Home Bar Original"><span className="vh">, a </span>Original</span>}{favorite && <span className="row__fav" title="Favorite"><Icon name="favorites" size={14} filled /><span className="vh">, a favorite</span></span>}</span>
           {reason}
         </span>
         <span className="row__meta">

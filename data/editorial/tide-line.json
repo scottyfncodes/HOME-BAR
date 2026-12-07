@@ -1,0 +1,33 @@
+{
+  "id": "tide-line",
+  "description": "Coconut water, pineapple, lime and almondy orgeat shaken with mint and poured over crushed ice. Light for a tiki drink, nutty and green, with no rum to miss.",
+  "steps": [
+    "Add the coconut water, pineapple juice, lime juice, orgeat and mint leaves to a shaker with ice.",
+    "Shake briefly to bruise the mint.",
+    "Strain into a tiki mug or tall glass packed with crushed ice.",
+    "Garnish with a mint sprig, slapped to wake it up."
+  ],
+  "glass": "tiki",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "tiki",
+  "flavors": [
+    "tropical",
+    "nutty",
+    "minty"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Mint sprig",
+      "ingredient": "mint"
+    }
+  ],
+  "look": {
+    "color": "#e9dcb0",
+    "body": "cloudy",
+    "garnish": "mint"
+  }
+}

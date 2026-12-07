@@ -1,0 +1,43 @@
+{
+  "id": "first-picking",
+  "name": "First Picking",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "strawberry",
+      "amount": 3,
+      "unit": "count",
+      "label": "whole"
+    },
+    {
+      "ingredient": "basil",
+      "amount": 4,
+      "unit": "count",
+      "label": "leaves"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "black-pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ]
+}

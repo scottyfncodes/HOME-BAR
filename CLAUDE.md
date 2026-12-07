@@ -54,6 +54,10 @@ art-direction/        the approved look ("The Handbook") and the shot scripts us
 public/assets/        brand and icon files (generated; wired in from icons.snippet.json)
 ```
 
+Collections are rules over the library in `src/domain/collections.ts`, never hand-picked lists. Low & No
+(alcohol-free, or at most half a measure of spirit and one standard drink) replaces the old Alcohol-Free
+collection, whose address still resolves; Forgotten Classics and From the Old Books never share a drink.
+
 Navigation has four destinations and no more: My Bar, Make, Explore, Favorites. Recipe, Bartender
 Mode, Ingredient, Expand Your Bar, Shopping and About hang off those.
 
@@ -67,6 +71,11 @@ Mode, Ingredient, Expand Your Bar, Shopping and About hang off those.
 - `data/recipes/<id>.json` are imported **facts**: name, measured lines, the garnish wording and the
   publisher the dataset cites. Written only by `scripts/ingest-bar-assistant.ts`.
 - `data/manual/<id>.json` are recipes entered by hand in the same shape, each with its source.
+- `data/originals/<id>.json` are **Home Bar Originals**: drinks created for this handbook, `via: 'original'`,
+  source `{ name: 'Home Bar Original', url: null }`. The build refuses an original with a history note,
+  an IBA tag, corrections or an alias. Give each a name of its own, never an established drink's, and
+  keep the mark ("Original" on rows, "Home Bar Original" on the recipe) wherever it appears. Make one
+  only where no reliable published recipe exists; never attribute one to a published source.
 - `data/editorial/<id>.json` are **our words and calls**: description, steps, glass, ice, method,
   family, flavours, era, difficulty, garnish, the plate's `look`, and an optional `history` note that
   must cite the page it came from. A drink with no reliable account has no history note; do not write one.

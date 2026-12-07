@@ -1,0 +1,45 @@
+{
+  "id": "low-fire",
+  "name": "Low Fire",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "tea",
+      "amount": 150,
+      "unit": "ml",
+      "as": "Black tea, hot"
+    },
+    {
+      "ingredient": "apple-cider",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Cloudy apple juice (soft cider)"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger",
+      "amount": 2,
+      "unit": "count",
+      "label": "slices"
+    },
+    {
+      "ingredient": "cinnamon",
+      "amount": 1,
+      "unit": "count",
+      "label": "stick"
+    }
+  ]
+}

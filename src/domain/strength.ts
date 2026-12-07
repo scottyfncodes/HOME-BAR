@@ -25,6 +25,11 @@ export function lineVolume(line: Line): number {
   }
 }
 
+/** Millilitres of pure alcohol in the required lines. */
+export function alcoholMl(lines: Line[]): number {
+  return lines.filter((l) => !l.optional).reduce((sum, l) => sum + (lineVolume(l) * abvOf(l.ingredient)) / 100, 0);
+}
+
 /** Water added by the ice, as a share of what went in before any carbonated top-up. */
 const DILUTION: Record<Method, number> = { shaken: 0.25, stirred: 0.2, built: 0.1, swizzled: 0.25, blended: 0.6, layered: 0 };
 

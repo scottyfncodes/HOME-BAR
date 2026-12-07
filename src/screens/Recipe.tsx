@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { cocktail, LIBRARY } from '../data/library.ts';
 import { batchPlan, servesOf, servingScale } from '../domain/batching.ts';
+import { collectionsOf } from '../domain/collections.ts';
 import type { LineMatch } from '../domain/matching.ts';
 import { relatedTo } from '../domain/related.ts';
 import type { Cocktail, Line } from '../domain/schema.ts';
@@ -19,6 +20,12 @@ import { Sheet } from '../ui/Sheet.tsx';
 import { toBuy } from '../ui/shopping.ts';
 import { dayOf, DIFFICULTY_NAMES, ERA_NAMES, flavorName, ICE_NAMES, listOf, lower, METHOD_LONG, nameOf, plural, STRENGTH_NAMES } from '../ui/words.ts';
 import { NotFound } from './NotFound.tsx';
+
+/** The site a history note cites, by name. */
+function sourceSite(url: string): string {
+  const host = new URL(url).hostname;
+  return host.endsWith('archive.org') ? 'Internet Archive' : host.endsWith('wikipedia.org') ? 'Wikipedia' : host.replace(/^www\./, '');
+}
 
 const IBA_LISTS = { unforgettables: 'The Unforgettables', contemporary: 'Contemporary Classics', 'new-era': 'New Era Drinks' } as const;
 
@@ -52,6 +59,7 @@ function RecipePage({ c }: { c: Cocktail }) {
   const note = state.notes[c.id];
   const plan = batchPlan({ ...c, lines }, servings);
   const related = relatedTo(c, LIBRARY);
+  const inCollections = collectionsOf(c);
   const missingToBuy = [...new Set(match.missing.flatMap(toBuy))];
   const allListed = missingToBuy.length > 0 && missingToBuy.every((id) => state.shopping.includes(id));
 
@@ -90,6 +98,7 @@ function RecipePage({ c }: { c: Cocktail }) {
           <div>
             <h1>{c.name}</h1>
             {c.aka && c.aka.length > 0 && <p className="recipe__aka">Also called {listOf(c.aka)}</p>}
+            {c.via === 'original' && <p className="recipe__mark" data-original="">Home Bar Original</p>}
             <p className="lead">{c.description}</p>
             <p className="recipe__facts">
               {[METHOD_LONG[c.method], GLASS_NAMES[c.glass], `${c.minutes} min`, DIFFICULTY_NAMES[c.difficulty]].join(' · ')}
@@ -171,6 +180,9 @@ function RecipePage({ c }: { c: Cocktail }) {
               ))}</dd></div>
               <div><dt>Flavor</dt><dd>{c.flavors.map(flavorName).join(', ')}</dd></div>
               <div><dt>Style</dt><dd><Link to={`/explore?family=${c.family}`}>{FAMILY_NAMES[c.family]}</Link> · {ERA_NAMES[c.era]}</dd></div>
+              {inCollections.length > 0 && (
+                <div><dt>Collections</dt><dd>{inCollections.map((col, i) => <span key={col.id}>{i > 0 && ' · '}<Link to={`/explore/collection/${col.id}`}>{col.name}</Link></span>)}</dd></div>
+              )}
               <div><dt>Strength</dt><dd>{STRENGTH_NAMES[c.strength]}{c.abv > 0 && (c.abv < 1.5 ? ': a trace, from the bitters' : `, about ${Math.round(c.abv)}% ABV as served`)}</dd></div>
             </dl>
           </section>
@@ -179,7 +191,7 @@ function RecipePage({ c }: { c: Cocktail }) {
             <section aria-labelledby="history">
               <div className="sec"><h2 id="history">History</h2></div>
               <p className="history">{c.history.text}</p>
-              <p className="source">Source: <a href={c.history.source} rel="noopener" target="_blank">Wikipedia</a></p>
+              <p className="source">Source: <a href={c.history.source} rel="noopener" target="_blank">{sourceSite(c.history.source)}</a></p>
             </section>
           )}
 
@@ -219,9 +231,15 @@ function RecipePage({ c }: { c: Cocktail }) {
 
           <footer className="provenance recipe__wide">
             <p>
-              Recipe: {c.source.url ? <a href={c.source.url} rel="noopener" target="_blank">{c.source.name}</a> : c.source.name}
-              {c.iba && <>. An official IBA cocktail ({IBA_LISTS[c.iba]})</>}
-              {c.via === 'bar-assistant' && <>. Data via Bar Assistant (MIT)</>}. Description and method written by Home Bar.
+              {c.via === 'original' ? (
+                <>Recipe: a Home Bar original, created for this handbook and not taken from any published source. Measures, description and method by Home Bar.</>
+              ) : (
+                <>
+                  Recipe: {c.source.url ? <a href={c.source.url} rel="noopener" target="_blank">{c.source.name}</a> : c.source.name}
+                  {c.iba && <>. An official IBA cocktail ({IBA_LISTS[c.iba]})</>}
+                  {c.via === 'bar-assistant' && <>. Data via Bar Assistant (MIT)</>}. Description and method written by Home Bar.
+                </>
+              )}
             </p>
             {c.corrections && c.corrections.length > 0 && (
               <details>

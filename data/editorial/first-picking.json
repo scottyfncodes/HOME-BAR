@@ -1,0 +1,37 @@
+{
+  "id": "first-picking",
+  "description": "Strawberries and basil muddled with lemon and a grind of black pepper, shaken and lengthened with soda. Sweet, green and peppery, the taste of the first warm week of summer.",
+  "steps": [
+    "Muddle the strawberries and basil leaves in a shaker with the simple syrup.",
+    "Add the lemon juice, black pepper and ice and shake hard.",
+    "Double strain into a highball glass over fresh ice.",
+    "Top with the soda water and garnish with half a strawberry and a basil leaf."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": [
+    "fruity",
+    "herbal",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Half a strawberry",
+      "ingredient": "strawberry"
+    },
+    {
+      "text": "Basil leaf",
+      "ingredient": "basil"
+    }
+  ],
+  "look": {
+    "color": "#d65a5e",
+    "body": "translucent",
+    "garnish": "berries"
+  }
+}
