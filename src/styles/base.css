@@ -73,3 +73,6 @@ h3 { font-size: var(--t-l); font-variation-settings: "opsz" 30, "SOFT" 50; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 1ms !important; animation-iteration-count: 1 !important; transition-duration: 1ms !important; scroll-behavior: auto !important; }
 }
+
+/* An animation that overshoots (the stamp) must never widen the page. */
+body { overflow-x: clip; }
