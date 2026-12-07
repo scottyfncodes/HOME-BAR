@@ -205,6 +205,8 @@ const defs: IngredientDef[] = [
   { id: 'coffee', name: 'Coffee', category: 'mixers', hint: 'Freshly brewed, hot', staple: true },
   { id: 'espresso', name: 'Espresso', category: 'mixers', hint: 'Or very strong fresh coffee' },
   { id: 'tea', name: 'Black tea', category: 'mixers', staple: true },
+  { id: 'hibiscus-tea', name: 'Hibiscus tea', category: 'mixers', aliases: ['hibiscus', 'sorrel tea'], hint: 'Dried hibiscus flowers steeped in hot water, then chilled' },
+  { id: 'instant-coffee', name: 'Instant coffee', category: 'mixers', hint: 'Granules or powder' },
 
   // ─────────────────────── Syrups and sweeteners ───────────────────────
   { id: 'sugar', name: 'Sugar', category: 'syrups', aliases: ['white sugar', 'caster sugar', 'sugar cubes'], staple: true },
@@ -262,6 +264,7 @@ const defs: IngredientDef[] = [
   // ───────────────────────── Herbs and spices ─────────────────────────
   { id: 'mint', name: 'Fresh mint', category: 'herbs', aliases: ['mint'], starter: true },
   { id: 'basil', name: 'Fresh basil', category: 'herbs', aliases: ['basil'] },
+  { id: 'rosemary', name: 'Fresh rosemary', category: 'herbs', aliases: ['rosemary'] },
   { id: 'cilantro', name: 'Fresh cilantro', category: 'herbs', aliases: ['cilantro', 'coriander'] },
   { id: 'ginger', name: 'Fresh ginger', category: 'herbs', aliases: ['ginger root'] },
   { id: 'chilli', name: 'Fresh chili', category: 'herbs', aliases: ['chili pepper', 'chilli', 'chile', 'jalapeño'] },

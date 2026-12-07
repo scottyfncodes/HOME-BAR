@@ -1,0 +1,38 @@
+{
+  "id": "dalgona-coffee",
+  "name": "Dalgona Coffee",
+  "aka": [
+    "Hand Beaten Coffee"
+  ],
+  "source": {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Dalgona_coffee"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "instant-coffee",
+      "amount": 3,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 3,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "water",
+      "amount": 3,
+      "unit": "tsp",
+      "note": "hot"
+    },
+    {
+      "ingredient": "milk",
+      "unit": "top",
+      "note": "cold or hot"
+    }
+  ],
+  "corrections": [
+    "Wikipedia gives equal parts of instant coffee, sugar and hot water, and no amount of milk; entered here at one tablespoon (three teaspoons) each, over a glass of milk."
+  ]
+}

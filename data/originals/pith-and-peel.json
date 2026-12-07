@@ -1,0 +1,36 @@
+{
+  "id": "pith-and-peel",
+  "name": "Pith & Peel",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "black-pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 90,
+      "unit": "ml"
+    }
+  ]
+}

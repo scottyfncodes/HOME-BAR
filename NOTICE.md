@@ -7,13 +7,17 @@
   garnish wording and the publisher each recipe cites. Its descriptions, instructions, photographs and
   crowd-sourced substitutes are not copied. The import is repeatable: `scripts/ingest-bar-assistant.ts`
   with `data/selection.json`.
-- **Hand-entered recipes** (`data/manual/`, 93 recipes), each naming and linking its source: 52 follow
+- **Hand-entered recipes** (`data/manual/`, 94 recipes), each naming and linking its source: 53 follow
   the specification printed in the Wikipedia article they link, and 41 come from public-domain bar
   books read on the Internet Archive: Jerry Thomas, *How to Mix Drinks, or The Bon-Vivant's Companion*
   (1862); Hugo Ensslin, *Recipes for Mixed Drinks* (1917); Harry MacElhone, *Harry's ABC of Mixing
   Cocktails* (1923); and Harry Craddock, *The Savoy Cocktail Book* (1930). Fractions of a glass are
   read as parts of a 90 ml drink; where a book's measure is ambiguous (a "glass", a wineglass, a
   recipe for six), the reading taken is noted on the recipe page.
+- **Home Bar Originals** (`data/originals/`, 14 recipes) are alcohol-free drinks created for this
+  handbook where no reliable published recipe was available. They are marked "Home Bar Original"
+  wherever they appear, credit no publisher, carry no history note and use names of their own, never
+  the name of an established drink. Any resemblance to a drink served elsewhere is unintended.
 - Every recipe page names the publisher its recipe cites (the International Bartenders Association,
   Punch, Imbibe, Liquor.com and others) and links it. Ingredient lists and measures are facts and are
   not copied expression; no publisher's prose is reproduced. Home Bar is not affiliated with or

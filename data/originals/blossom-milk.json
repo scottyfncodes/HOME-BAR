@@ -1,0 +1,31 @@
+{
+  "id": "blossom-milk",
+  "name": "Blossom Milk",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "milk",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-flower-water",
+      "amount": 3,
+      "unit": "drop"
+    },
+    {
+      "ingredient": "vanilla-extract",
+      "amount": 2,
+      "unit": "drop"
+    }
+  ]
+}

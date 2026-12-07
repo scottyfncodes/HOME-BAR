@@ -1,0 +1,34 @@
+{
+  "id": "paper-lantern",
+  "description": "Cold black tea shaken hard with lemon and honey, scented with a couple of dashes of orange flower water. Tannic and bright, with a perfume that lifts it well clear of iced tea.",
+  "steps": [
+    "Brew the black tea strong and let it cool completely.",
+    "Add the tea, lemon juice, honey syrup and orange flower water to a shaker with ice.",
+    "Shake hard for ten seconds.",
+    "Strain over fresh ice in a rocks glass and garnish with a lemon wheel."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "bright",
+    "floral",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 1,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Lemon wheel",
+      "ingredient": "lemon"
+    }
+  ],
+  "look": {
+    "color": "#b0642a",
+    "body": "translucent",
+    "garnish": "citrus-wheel",
+    "citrus": "lemon"
+  }
+}

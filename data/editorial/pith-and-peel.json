@@ -1,0 +1,37 @@
+{
+  "id": "pith-and-peel",
+  "description": "Pink grapefruit and lemon with honey and a pinch of black pepper, topped with tonic in a big wine glass. Bitter, bright and dry enough to stand in for an aperitivo.",
+  "steps": [
+    "Fill a wine glass with ice.",
+    "Add the grapefruit juice, lemon juice, honey syrup and black pepper and stir to dissolve.",
+    "Top with the tonic water and stir once.",
+    "Express a grapefruit twist over the glass and drop it in."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "bright",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Grapefruit twist",
+      "ingredient": "grapefruit"
+    }
+  ],
+  "look": {
+    "color": "#f0a98a",
+    "body": "cloudy",
+    "garnish": "citrus-twist",
+    "citrus": "grapefruit"
+  }
+}

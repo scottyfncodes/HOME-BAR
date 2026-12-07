@@ -1,0 +1,32 @@
+{
+  "id": "paper-lantern",
+  "name": "Paper Lantern",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "tea",
+      "amount": 90,
+      "unit": "ml",
+      "as": "Black tea, cold"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-flower-water",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ]
+}

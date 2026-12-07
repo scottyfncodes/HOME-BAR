@@ -1,5 +1,5 @@
 /**
- * Build: data/recipes + data/manual (facts) + data/editorial (our words) -> src/data/cocktails.json
+ * Build: data/recipes + data/manual + data/originals (facts) + data/editorial (our words) -> src/data/cocktails.json
  *
  *   node scripts/build-data.ts            validate everything and write the library
  *   node scripts/build-data.ts --check    validate only; missing editorial is a warning
@@ -11,7 +11,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { hasIngredient, INGREDIENTS, isStockable } from '../src/domain/ingredients.ts';
-import { cocktailSchema, editorialSchema, sourceRecipeSchema, type Cocktail, type Editorial, type SourceRecipe } from '../src/domain/schema.ts';
+import { cocktailSchema, editorialSchema, ORIGINAL_SOURCE, sourceRecipeSchema, type Cocktail, type Editorial, type SourceRecipe } from '../src/domain/schema.ts';
 import { estimateStrength } from '../src/domain/strength.ts';
 import { SUBSTITUTIONS } from '../src/domain/substitutions.ts';
 import { usesOf } from '../src/domain/unlocks.ts';
@@ -51,12 +51,25 @@ function plainLink(link: string): string {
 
 const imported = readAll('data/recipes', (r) => sourceRecipeSchema.parse(r));
 const manual = readAll('data/manual', (r) => sourceRecipeSchema.parse(r));
+const originals = readAll('data/originals', (r) => sourceRecipeSchema.parse(r));
 const editorial = readAll('data/editorial', (r) => editorialSchema.parse(r));
 
 const recipes = new Map<string, SourceRecipe>(imported);
 for (const [id, r] of manual) {
   if (recipes.has(id)) errors.push(`data/manual/${id}.json duplicates an imported recipe`);
   recipes.set(id, r);
+}
+for (const [id, r] of originals) {
+  if (recipes.has(id)) errors.push(`data/originals/${id}.json duplicates a sourced recipe`);
+  recipes.set(id, r);
+}
+// Each directory says where its recipes came from, and an original never borrows a source.
+for (const [dir, map, via] of [['data/recipes', imported, 'bar-assistant'], ['data/manual', manual, 'manual'], ['data/originals', originals, 'original']] as const) {
+  for (const [id, r] of map) if (r.via !== via) errors.push(`${dir}/${id}.json: via must be "${via}"`);
+}
+for (const [id, r] of originals) {
+  if (r.source.name !== ORIGINAL_SOURCE || r.source.url !== null) errors.push(`data/originals/${id}.json: an original's source is "${ORIGINAL_SOURCE}" with no link`);
+  if (r.iba || r.corrections || r.aka) errors.push(`data/originals/${id}.json: an original has no IBA listing, corrections or other names`);
 }
 
 // Names and aliases must be unique across the library.
@@ -93,6 +106,7 @@ for (const r of recipes.values()) {
   for (const g of e.garnish) if (g.ingredient && !hasIngredient(g.ingredient)) errors.push(`${r.id}: garnish ingredient "${g.ingredient}" is not in the taxonomy`);
   if (e.riffOn && !recipes.has(e.riffOn)) errors.push(`${r.id}: riffOn "${e.riffOn}" is not in the library`);
   if (e.riffOn === r.id) errors.push(`${r.id}: cannot be a riff on itself`);
+  if (r.via === 'original' && e.history) errors.push(`${r.id}: an original has no history to tell`);
   if (e.look.accentAt && !e.look.accent) errors.push(`${r.id}: look.accentAt needs look.accent`);
   if (e.look.citrus && !e.look.garnish.startsWith('citrus')) errors.push(`${r.id}: look.citrus only applies to a citrus garnish`);
   if (e.look.garnish.startsWith('citrus') && !e.look.citrus) errors.push(`${r.id}: a citrus garnish needs look.citrus`);
@@ -112,7 +126,7 @@ if (errors.length) {
 
 library.sort((a, b) => a.name.localeCompare(b.name, 'en'));
 const tally = (key: (c: Cocktail) => string) => Object.entries(library.reduce<Record<string, number>>((t, c) => ((t[key(c)] = (t[key(c)] ?? 0) + 1), t), {})).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${k} ${n}`).join(', ');
-console.log(`${library.length} cocktails valid (${imported.size} imported, ${manual.size} hand-entered, ${library.filter((c) => c.iba).length} IBA).`);
+console.log(`${library.length} cocktails valid (${imported.size} imported, ${manual.size} hand-entered, ${originals.size} Home Bar originals, ${library.filter((c) => c.iba).length} IBA).`);
 if (library.length) {
   console.log(`  strength: ${tally((c) => c.strength)}\n  era: ${tally((c) => c.era)}\n  base: ${tally((c) => c.base ?? 'none')}\n  history notes: ${library.filter((c) => c.history).length}`);
 }

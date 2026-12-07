@@ -6,6 +6,7 @@
  * only have to turn a sentence into a `Query` (and a bar into `owned`), and everything
  * it answered would come from this function over the same validated library.
  */
+import { fromOldBooks } from './collections.ts';
 import { BASES, ingredient, type BaseId } from './ingredients.ts';
 import type { Cocktail, Era, Family, Flavor, Glass, Method, Strength } from './schema.ts';
 
@@ -73,7 +74,12 @@ function docFor(c: Cocktail): Doc {
       nameWords: words([c.name]),
       aka: words(c.aka ?? []),
       ingredients: words(c.lines.flatMap((l) => { const d = ingredient(l.ingredient); return [d.name, l.as, ...(d.aliases ?? [])]; })),
-      tags: words([base, ...c.flavors, FAMILY_NAMES[c.family], c.family, GLASS_NAMES[c.glass], c.method, c.era, STRENGTH_WORDS[c.strength], ...(c.occasions ?? [])]),
+      tags: words([
+        base, ...c.flavors, FAMILY_NAMES[c.family], c.family, GLASS_NAMES[c.glass], c.method, c.era, STRENGTH_WORDS[c.strength], ...(c.occasions ?? []),
+        // Where the recipe comes from, when that is something people look for.
+        c.via === 'original' ? 'home bar original house' : undefined,
+        fromOldBooks(c) ? `old books ${c.source.name}` : undefined,
+      ]),
     };
     docs.set(c, doc);
   }

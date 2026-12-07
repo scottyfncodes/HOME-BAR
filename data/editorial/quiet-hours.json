@@ -1,0 +1,29 @@
+{
+  "id": "quiet-hours",
+  "description": "Apple, chamomile and lemon shaken with egg white into a soft, honeyed sour. Gentle and floral, meant for late evening when the bar is closing and nobody is.",
+  "steps": [
+    "Add the apple juice, chamomile cordial, lemon juice and egg white to a shaker without ice.",
+    "Shake hard to build the foam.",
+    "Add ice and shake again until well chilled.",
+    "Strain into a chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": [
+    "floral",
+    "fruity",
+    "bright"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#e6cf8a",
+    "body": "cloudy",
+    "head": true,
+    "garnish": "none"
+  }
+}

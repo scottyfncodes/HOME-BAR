@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { COLLECTIONS, collection } from '../src/domain/collections.ts';
+import { COLLECTIONS, collection, collectionsOf, isLight } from '../src/domain/collections.ts';
 import { relatedTo } from '../src/domain/related.ts';
 import { search } from '../src/domain/search.ts';
-import { LIBRARY, arnoldPalmer, boulevardier, negroni } from './fixtures.ts';
+import { LIBRARY, arnoldPalmer, boulevardier, drink, ml, negroni } from './fixtures.ts';
 
 const ids = (list: { id: string }[]) => list.map((c) => c.id);
 
@@ -45,19 +45,53 @@ describe('search', () => {
 });
 
 describe('collections', () => {
-  it('has the nine the handbook promises', () => {
+  it('has the ten the handbook promises', () => {
     expect(COLLECTIONS.map((c) => c.name)).toEqual([
       'The Classics', 'Refreshing', 'Spirit Forward', 'Bitter & Bold', 'Tropical', 'After Dinner',
-      'Easy Three-Ingredient Cocktails', 'Alcohol-Free', 'Forgotten Classics',
+      'Easy Three-Ingredient Cocktails', 'Low & No', 'Forgotten Classics', 'From the Old Books',
     ]);
   });
 
   it('sorts drinks by rule', () => {
-    expect(collection('alcohol-free')!.has(arnoldPalmer)).toBe(true);
-    expect(collection('alcohol-free')!.has(negroni)).toBe(false);
+    expect(collection('low-and-no')!.has(arnoldPalmer)).toBe(true);
+    expect(collection('low-and-no')!.has(negroni)).toBe(false);
     expect(collection('bitter-and-bold')!.has(negroni)).toBe(true);
     expect(collection('three-ingredients')!.has(negroni)).toBe(true);
     expect(collection('three-ingredients')!.has(arnoldPalmer)).toBe(false);
+  });
+
+  it('keeps the old Alcohol-Free address working', () => {
+    expect(collection('alcohol-free')!.id).toBe('low-and-no');
+  });
+
+  it('lists the collections a drink belongs to', () => {
+    expect(collectionsOf(arnoldPalmer).map((c) => c.id)).toContain('low-and-no');
+    expect(collectionsOf(negroni).map((c) => c.id)).not.toContain('low-and-no');
+  });
+});
+
+describe('Low & No', () => {
+  const spritz = drink('aperol-spritz', [ml('aperol', 60), ml('sparkling-wine', 90), ml('soda-water', 30)], { family: 'spritz' });
+  const halfMeasure = drink('half', [ml('gin', 15), ml('dry-vermouth', 45), ml('tonic-water', 90)]);
+  const fullMeasure = drink('full', [ml('gin', 45), ml('tonic-water', 120)]);
+  const twoHalves = drink('halves', [ml('gin', 15), ml('white-rum', 15), ml('lime-juice', 20)]);
+
+  it('takes wine and aperitif drinks of about one standard drink', () => {
+    expect(isLight(spritz)).toBe(true);
+    expect(isLight(halfMeasure)).toBe(true);
+  });
+
+  it('turns away a full measure of spirit, even split between two bottles', () => {
+    expect(isLight(fullMeasure)).toBe(false);
+    expect(isLight(twoHalves)).toBe(false);
+  });
+
+  it('turns away a shot however small', () => {
+    expect(isLight(drink('shot', [ml('peach-liqueur', 15), ml('cream', 15)], { family: 'shot' }))).toBe(false);
+  });
+
+  it('turns away more than one standard drink of wine', () => {
+    expect(isLight(drink('big', [ml('sparkling-wine', 150), ml('aperol', 60)]))).toBe(false);
   });
 });
 

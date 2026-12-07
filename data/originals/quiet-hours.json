@@ -1,0 +1,32 @@
+{
+  "id": "quiet-hours",
+  "name": "Quiet Hours",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "apple-juice",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chamomile-cordial",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 1,
+      "unit": "count",
+      "label": "whole"
+    }
+  ]
+}

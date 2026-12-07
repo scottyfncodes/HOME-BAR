@@ -1,0 +1,38 @@
+{
+  "id": "hedgerow-highball",
+  "name": "Hedgerow Highball",
+  "source": {
+    "name": "Home Bar Original",
+    "url": null
+  },
+  "via": "original",
+  "lines": [
+    {
+      "ingredient": "blackberry",
+      "amount": 6,
+      "unit": "count",
+      "label": "blackberries"
+    },
+    {
+      "ingredient": "cider-vinegar",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "honey-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-cider",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Cloudy apple juice (soft cider)"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ]
+}

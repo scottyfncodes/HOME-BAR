@@ -1,0 +1,36 @@
+{
+  "id": "long-lunch",
+  "description": "A spoon of bitter orange marmalade stirred with lemon and a bruised rosemary sprig, then topped with tonic. Bittersweet and resinous: the drink for a table outside that nobody wants to leave.",
+  "steps": [
+    "Stir the marmalade and lemon juice together in a wine glass until the marmalade loosens.",
+    "Bruise the rosemary sprig between your palms and add it.",
+    "Fill the glass with ice and top with the tonic water.",
+    "Stir once and serve with the rosemary left in."
+  ],
+  "glass": "wine",
+  "ice": "cubes",
+  "method": "built",
+  "family": "spritz",
+  "flavors": [
+    "bitter",
+    "herbal",
+    "fruity"
+  ],
+  "era": "contemporary",
+  "occasions": [
+    "aperitivo"
+  ],
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [
+    {
+      "text": "Rosemary sprig",
+      "ingredient": "rosemary"
+    }
+  ],
+  "look": {
+    "color": "#e8b65e",
+    "body": "cloudy",
+    "garnish": "herb"
+  }
+}

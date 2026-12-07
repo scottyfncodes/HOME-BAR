@@ -1,0 +1,33 @@
+{
+  "id": "hedgerow-highball",
+  "description": "Muddled blackberries sharpened with a little cider vinegar, sweetened with honey and lengthened with cloudy apple and soda. Tart, jammy and dry at the finish, like a shrub made on the spot.",
+  "steps": [
+    "Muddle the blackberries in a shaker with the honey syrup.",
+    "Add the cider vinegar, the apple cider and ice, and shake briefly.",
+    "Double strain into a highball glass over fresh ice.",
+    "Top with the soda water and garnish with a blackberry."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "bright",
+    "refreshing"
+  ],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [
+    {
+      "text": "Blackberry",
+      "ingredient": "blackberry"
+    }
+  ],
+  "look": {
+    "color": "#7a2a46",
+    "body": "translucent",
+    "garnish": "berries"
+  }
+}
