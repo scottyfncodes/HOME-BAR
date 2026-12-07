@@ -1,0 +1,37 @@
+{
+  "id": "padua-paloma",
+  "name": "Padua Paloma",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/padua-paloma/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "soda-water",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "dehydrated grapefruit wheel, pinch of black salt"
+}

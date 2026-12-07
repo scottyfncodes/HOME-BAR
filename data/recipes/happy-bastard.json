@@ -1,0 +1,42 @@
+{
+  "id": "happy-bastard",
+  "name": "Happy Bastard",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/happy-bastard/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "ginger-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 45,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with lemon wheel."
+}

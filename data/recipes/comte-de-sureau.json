@@ -1,0 +1,27 @@
+{
+  "id": "comte-de-sureau",
+  "name": "Comte de Sureau",
+  "source": {
+    "name": "Difford's Guide",
+    "url": "https://www.diffordsguide.com/cocktails/recipe/7257/comte-de-sureau"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 25,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with orange and lemon twists."
+}

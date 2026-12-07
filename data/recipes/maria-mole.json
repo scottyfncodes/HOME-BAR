@@ -1,0 +1,22 @@
+{
+  "id": "maria-mole",
+  "name": "Maria Mole",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/maria-mole/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "cognac",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 37.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange twist"
+}

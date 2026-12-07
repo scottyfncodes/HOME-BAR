@@ -1,0 +1,27 @@
+{
+  "id": "rusty-ringo",
+  "name": "Rusty Ringo",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/rusty-ringo/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "apple-brandy",
+      "amount": 52.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "scotch",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "drambuie",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "gold leaf"
+}

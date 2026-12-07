@@ -1,0 +1,37 @@
+{
+  "id": "scorpion-bowl",
+  "name": "Scorpion Bowl",
+  "source": {
+    "name": "Trader Vic (cited by Bar Assistant)",
+    "url": "https://github.com/bar-assistant/data"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "orange-juice",
+      "amount": 180,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "white-rum",
+      "amount": 180,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "brandy",
+      "amount": 30,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Garnish with a gardenia."
+}

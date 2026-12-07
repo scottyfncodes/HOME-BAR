@@ -1,0 +1,37 @@
+{
+  "id": "prince-charles-dont-surf",
+  "name": "Prince Charles Don’t Surf",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/beer-cocktail-prince-charles-dont-surf/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "angostura-bitters",
+      "amount": 1,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "beer",
+      "amount": 120,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Lemon wheel"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "strukani-pelin",
+  "name": "Štrukani Pelin",
+  "source": {
+    "name": "journal.hr",
+    "url": "https://www.journal.hr/lifestyle/gastro/antique-pelinkovac-strukani-pelin-jesenski-koktel-cool-pice/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "pelinkovac",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 50,
+      "unit": "ml",
+      "optional": true
+    }
+  ],
+  "garnishText": "Lemon wedge"
+}

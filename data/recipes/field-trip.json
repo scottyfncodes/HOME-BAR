@@ -1,0 +1,42 @@
+{
+  "id": "field-trip",
+  "name": "Field Trip",
+  "source": {
+    "name": "cocktailvirgin.blogspot.com",
+    "url": "https://cocktailvirgin.blogspot.com/2026/09/field-trip.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-reposado",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "mezcal",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "blanc-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "suze",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "agave-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Salted lime wedge (or unsalted lime wheel)"
+}

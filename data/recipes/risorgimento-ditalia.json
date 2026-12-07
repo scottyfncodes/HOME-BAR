@@ -1,0 +1,37 @@
+{
+  "id": "risorgimento-ditalia",
+  "name": "Risorgimento d’Italia",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/risorgimento-ditalia/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 90,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "orange slice sprinkled with salt"
+}

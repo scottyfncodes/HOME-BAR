@@ -1,0 +1,37 @@
+{
+  "id": "green-eyes",
+  "name": "Green Eyes",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/green-eyes-gin-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "green-chartreuse",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "egg-white",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Cherry and slice of lime"
+}

@@ -63,7 +63,7 @@
     "id": "triple-sec",
     "as": "Grand Marnier"
   },
-  "pelinkovac": null,
+  "pelinkovac": "pelinkovac",
   "peach-syrup": null,
   "fino": {
     "id": "fino-sherry",

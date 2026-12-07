@@ -163,6 +163,7 @@ const defs: IngredientDef[] = [
   { id: 'amaro-montenegro', name: 'Amaro Montenegro', category: 'liqueurs', aliases: ['montenegro'], hint: 'Light, floral, orange-peel amaro', abv: 23 },
   { id: 'jagermeister', name: 'Jägermeister', category: 'liqueurs', aliases: ['jagermeister', 'jäger'], hint: 'German herbal liqueur', abv: 35 },
   { id: 'becherovka', name: 'Becherovka', category: 'liqueurs', hint: 'Czech herbal bitter with cinnamon and clove', abv: 38 },
+  { id: 'pelinkovac', name: 'Pelinkovac', category: 'liqueurs', hint: 'Croatian wormwood liqueur, bitter and herbal', abv: 28 },
   { id: 'sloe-gin', name: 'Sloe gin', category: 'liqueurs', hint: 'Gin steeped with sloe berries: red, tart and sweet', abv: 26 },
   { id: 'swedish-punsch', name: 'Swedish punsch', category: 'liqueurs', aliases: ['punsch', 'arrack punsch'], hint: 'Arrack liqueur with tea and spice', abv: 26 },
   { id: 'creme-de-banane', name: 'Crème de banane', category: 'liqueurs', aliases: ['banana liqueur', 'creme de banane'], abv: 20 },

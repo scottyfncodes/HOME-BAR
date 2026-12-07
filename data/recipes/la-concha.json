@@ -1,0 +1,42 @@
+{
+  "id": "la-concha",
+  "name": "La Concha",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/la-concha-tropical-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "white-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pineapple-juice",
+      "amount": 37.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "coconut-water",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "fino-sherry",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lime-juice",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 7.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "2 pineapple leaves"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "e-tonico",
+  "name": "E Tonico",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/e-tonico/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "navy-strength-gin",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "unit": "top"
+    },
+    {
+      "ingredient": "saline",
+      "amount": 1,
+      "unit": "drop"
+    }
+  ],
+  "garnishText": "bay leaf"
+}

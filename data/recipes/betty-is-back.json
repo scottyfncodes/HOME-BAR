@@ -1,0 +1,33 @@
+{
+  "id": "betty-is-back",
+  "name": "Betty Is Back",
+  "source": {
+    "name": "Imbibe",
+    "url": "https://imbibemagazine.com/recipe/the-connaught-bar-betty-is-back/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "aperol",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "elderflower-liqueur",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 1,
+      "unit": "barspoon"
+    },
+    {
+      "ingredient": "sparkling-wine",
+      "amount": 105,
+      "unit": "ml",
+      "as": "Champagne"
+    }
+  ],
+  "garnishText": "Cocktail cherry"
+}

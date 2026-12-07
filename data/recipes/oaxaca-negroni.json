@@ -1,0 +1,37 @@
+{
+  "id": "oaxaca-negroni",
+  "name": "Oaxaca Negroni",
+  "source": {
+    "name": "cocktailvirgin.blogspot.com",
+    "url": "https://cocktailvirgin.blogspot.com/2026/10/oaxaca-negroni.html"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "mezcal",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cynar",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "aperol",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "chocolate-bitters",
+      "amount": 1,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Grapefruit twist"
+}

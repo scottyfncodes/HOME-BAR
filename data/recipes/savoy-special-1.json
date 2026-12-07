@@ -1,0 +1,32 @@
+{
+  "id": "savoy-special-1",
+  "name": "Savoy Special #1",
+  "source": {
+    "name": "Liber & Co.",
+    "url": "https://www.liberandcompany.com/collections/recipes/products/savoy-special-1"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dry-vermouth",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grenadine",
+      "amount": 7.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "absinthe",
+      "amount": 1,
+      "unit": "barspoon"
+    }
+  ],
+  "garnishText": "orange twist"
+}

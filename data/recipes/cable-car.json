@@ -1,0 +1,33 @@
+{
+  "id": "cable-car",
+  "name": "Cable Car",
+  "source": {
+    "name": "drinkexistence.com",
+    "url": "https://www.drinkexistence.com/cable-car-cocktail/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 22.5,
+      "unit": "ml",
+      "as": "Cointreau"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "Cinnamon and sugar rim"
+}

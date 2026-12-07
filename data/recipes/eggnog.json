@@ -1,0 +1,55 @@
+{
+  "id": "eggnog",
+  "name": "Eggnog",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/max-overstrom-colemans-eggnog/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "egg",
+      "amount": 1,
+      "unit": "count"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 9,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "bourbon",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cognac",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "dark-rum",
+      "amount": 20,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "milk",
+      "amount": 85,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 85,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    }
+  ],
+  "garnishText": "freshly grated nutmeg",
+  "corrections": [
+    "Max Overstrom-Coleman's recipe is a twelve-egg batch; entered here at one twelfth so it scales like every other recipe. 450 g of sugar becomes 9 teaspoons (about 37 g), 1 litre each of milk and cream becomes 85 ml, and half a barspoon of salt becomes a pinch."
+  ]
+}

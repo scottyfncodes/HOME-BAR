@@ -1,0 +1,32 @@
+{
+  "id": "telekinesis",
+  "name": "Telekinesis",
+  "source": {
+    "name": "Tuxedo No. 2",
+    "url": "https://tuxedono2.com/telekinesis-cocktail-recipe"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "tequila-blanco",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "yellow-chartreuse",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "basil leaf or orange peel for garnish"
+}

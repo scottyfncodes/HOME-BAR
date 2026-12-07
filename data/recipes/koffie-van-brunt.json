@@ -1,0 +1,42 @@
+{
+  "id": "koffie-van-brunt",
+  "name": "Koffie Van Brunt",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/koffie-van-brunt/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "dark-rum",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cherry-liqueur",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "simple-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "espresso",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "cream",
+      "amount": 60,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "orange zest, cinnamon"
+}

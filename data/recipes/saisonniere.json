@@ -1,0 +1,32 @@
+{
+  "id": "saisonniere",
+  "name": "Saisonnière",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/saisonniere/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "vodka",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "pear-brandy",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 22.5,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "demerara-syrup",
+      "amount": 22.5,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "sage leaf and a lemon twist"
+}

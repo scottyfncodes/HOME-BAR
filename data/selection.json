@@ -2141,6 +2141,158 @@
     "lena": {},
     "island-time": {},
     "ghost-coast": {},
-    "tobacco-road": {}
+    "tobacco-road": {},
+    "enzo": {},
+    "j-tonys-kold-brew-americano": {},
+    "padua-paloma": {},
+    "salmoncito": {},
+    "maria-mole": {},
+    "the-quill": {},
+    "comte-de-sureau": {},
+    "e-tonico": {},
+    "strukani-pelin": {},
+    "sin-cyn": {},
+    "valkyrie": {},
+    "stones-throw": {},
+    "roman-holiday": {},
+    "betty-is-back": {},
+    "risorgimento-ditalia": {},
+    "endless-summer": {},
+    "lodge-negroni": {},
+    "telekinesis": {},
+    "oaxaca-negroni": {},
+    "mexican-razor-blade": {},
+    "old-salt": {},
+    "rabbit-szn": {},
+    "prado": {},
+    "puebla-york": {},
+    "field-trip": {},
+    "ultima-palabra": {},
+    "snake-eyes": {},
+    "barbacoa": {},
+    "kentucky-flyer": {},
+    "ken-burns-effect": {},
+    "the-mahatma": {},
+    "mr-brown": {},
+    "the-perfect-bqe": {},
+    "whiskey-smash": {},
+    "society-street": {},
+    "ol-poets-smoke": {},
+    "scotch-sling": {},
+    "rusty-ringo": {},
+    "the-cutter": {},
+    "hell-or-high-water": {},
+    "highland-diver": {},
+    "pineapple-daiquiri": {},
+    "old-haitian": {},
+    "spindrift": {
+      "source": {
+        "name": "Jeff Berry, Beachbum Berry (cited by Bar Assistant)",
+        "url": "https://github.com/bar-assistant/data"
+      }
+    },
+    "scorpion-bowl": {
+      "source": {
+        "name": "Trader Vic (cited by Bar Assistant)",
+        "url": "https://github.com/bar-assistant/data"
+      }
+    },
+    "the-old-man-and-the-sea": {},
+    "ti-punch-highball": {
+      "lines": [
+        {
+          "ingredient": "rhum-agricole",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "demerara-syrup",
+          "amount": 0.75,
+          "unit": "barspoon"
+        },
+        {
+          "ingredient": "coconut-water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "tonic-water",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "lime",
+          "amount": 1,
+          "unit": "count",
+          "label": "coin of peel with a little flesh"
+        }
+      ],
+      "corrections": [
+        "The lime is a half-dollar-sized coin of peel with some flesh on it, entered as one piece."
+      ]
+    },
+    "la-concha": {},
+    "koffie-van-brunt": {},
+    "palmetto-no-2": {},
+    "marseilles-rhum": {},
+    "cable-car": {},
+    "thunderbird": {},
+    "green-eyes": {},
+    "mickey-finn": {},
+    "savoy-special-1": {},
+    "prince-charles-dont-surf": {},
+    "monks-respite": {},
+    "saisonniere": {},
+    "pear-martini": {},
+    "ric-pear-blanc": {},
+    "eggnog": {
+      "lines": [
+        {
+          "ingredient": "egg",
+          "amount": 1,
+          "unit": "count"
+        },
+        {
+          "ingredient": "sugar",
+          "amount": 9,
+          "unit": "tsp"
+        },
+        {
+          "ingredient": "bourbon",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cognac",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "dark-rum",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "milk",
+          "amount": 85,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "cream",
+          "amount": 85,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "salt",
+          "amount": 1,
+          "unit": "pinch"
+        }
+      ],
+      "corrections": [
+        "Max Overstrom-Coleman's recipe is a twelve-egg batch; entered here at one twelfth so it scales like every other recipe. 450 g of sugar becomes 9 teaspoons (about 37 g), 1 litre each of milk and cream becomes 85 ml, and half a barspoon of salt becomes a pinch."
+      ]
+    },
+    "snake-bit-sprout": {},
+    "happy-bastard": {}
   }
 }

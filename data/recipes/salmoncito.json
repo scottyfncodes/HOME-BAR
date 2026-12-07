@@ -1,0 +1,33 @@
+{
+  "id": "salmoncito",
+  "name": "Salmoncito",
+  "source": {
+    "name": "Punch",
+    "url": "https://punchdrink.com/recipes/salmoncito/"
+  },
+  "via": "bar-assistant",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 45,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "campari",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "grapefruit-juice",
+      "amount": 10,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "tonic-water",
+      "amount": 120,
+      "max": 150,
+      "unit": "ml"
+    }
+  ],
+  "garnishText": "A supremed grapefruit wedge and a discarded grapefruit twist"
+}
