@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { cocktail, LIBRARY } from '../data/library.ts';
-import { batchPlan, servesOf, servingScale } from '../domain/batching.ts';
+import { batchPlan, servesOf, servingScale, withAdjustments } from '../domain/batching.ts';
 import { collectionsOf } from '../domain/collections.ts';
 import type { LineMatch } from '../domain/matching.ts';
 import { relatedTo } from '../domain/related.ts';
@@ -29,12 +29,6 @@ function sourceSite(url: string): string {
 
 const IBA_LISTS = { unforgettables: 'The Unforgettables', contemporary: 'Contemporary Classics', 'new-era': 'New Era Drinks' } as const;
 
-/** A person's own measures laid over the recipe's; the recipe itself is never changed. */
-export function withAdjustments(c: Cocktail, mine: Record<string, number> | undefined): Line[] {
-  if (!mine) return c.lines;
-  return c.lines.map((l, i) => (mine[i] === undefined ? l : { ...l, amount: mine[i], max: undefined }));
-}
-
 export function Recipe() {
   const c = cocktail(useParams().id);
   return c ? <RecipePage key={c.id} c={c} /> : <NotFound what="That recipe" />;
@@ -60,6 +54,7 @@ function RecipePage({ c }: { c: Cocktail }) {
   const plan = batchPlan({ ...c, lines }, servings);
   const related = relatedTo(c, LIBRARY);
   const inCollections = collectionsOf(c);
+  const variations = state.recipes.filter((r) => r.basedOn?.id === c.id);
   const missingToBuy = [...new Set(match.missing.flatMap(toBuy))];
   const allListed = missingToBuy.length > 0 && missingToBuy.every((id) => state.shopping.includes(id));
 
@@ -143,6 +138,7 @@ function RecipePage({ c }: { c: Cocktail }) {
             <p className="measures__foot">
               {mine ? <>These are your measures. <button type="button" className="textbtn" onClick={() => dispatch(actions.clearAdjustments(c.id))}>Back to the recipe</button> · </> : null}
               <button type="button" className="textbtn" onClick={() => setAdjusting(true)}>{mine ? 'Adjust again' : 'Adjust to your taste'}</button>
+              <Link className="textbtn" to={`/bar/recipes/new?from=${c.id}`} data-action="variation">Save as my variation</Link>
             </p>
             {plan && (
               <div className="batch">
@@ -211,6 +207,9 @@ function RecipePage({ c }: { c: Cocktail }) {
               <span>Tasting notes</span>
               <textarea rows={3} maxLength={2000} value={note?.text ?? ''} placeholder="What you thought, what you would change" onChange={(e) => dispatch(actions.setNote(c.id, e.target.value))} />
             </label>
+            {variations.length > 0 && (
+              <p className="variations" data-variations="">Your {variations.length === 1 ? 'variation' : 'variations'}: {variations.map((v, i) => <span key={v.id}>{i > 0 && ', '}<Link to={`/bar/recipes/${v.id}`}>{v.name}</Link></span>)}</p>
+            )}
             {made.length > 0 && (
               <ul className="log">
                 {made.map((m) => (

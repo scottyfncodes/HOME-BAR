@@ -16,19 +16,36 @@ function keysOf(line: Line): { strong: string[]; weak: string } {
   return { strong, weak: normalize(def.name).split(' ').pop()! };
 }
 
+interface Keys { strong: string[]; weak: string[]; optional: boolean }
+
 /** For each step, the indexes of the lines it uses. */
 export function linesByStep(steps: readonly string[], lines: readonly Line[]): number[][] {
-  const keys = lines.map(keysOf);
+  return byKeys(steps, lines.map((l) => { const k = keysOf(l); return { strong: k.strong, weak: [k.weak], optional: Boolean(l.optional) }; }));
+}
+
+/** The same, for lines known only by the name a person wrote ("House plum shrub"). */
+export function linesByStepNamed(steps: readonly string[], lines: readonly { name: string; optional?: boolean }[]): number[][] {
+  return byKeys(steps, lines.map((l) => {
+    const strong = normalize(l.name);
+    // Any telling word of the name can stand for it: "rye" for "Rye whiskey", "shrub" for "Grandma's plum shrub".
+    return { strong: strong ? [strong] : [], weak: strong.split(' ').filter((w) => w.length > 2 && !FILLER.has(w)), optional: Boolean(l.optional) };
+  }));
+}
+
+const FILLER = new Set(['and', 'the', 'fresh', 'freshly', 'squeezed', 'with', 'for', 'homemade', 'house', 'good', 'cold', 'hot', 'chilled', 'juice', 'syrup']);
+
+function byKeys(steps: readonly string[], keys: readonly Keys[]): number[][] {
+  // A word is only a clue when exactly one line could mean it.
   const weakCount = new Map<string, number>();
-  for (const k of keys) weakCount.set(k.weak, (weakCount.get(k.weak) ?? 0) + 1);
+  for (const k of keys) for (const w of new Set(k.weak)) weakCount.set(w, (weakCount.get(w) ?? 0) + 1);
 
   const texts = steps.map(normalize);
   const out = texts.map((text) =>
-    keys.flatMap((k, i) => (k.strong.some((s) => mentions(text, s)) || (weakCount.get(k.weak) === 1 && mentions(text, k.weak)) ? [i] : [])),
+    keys.flatMap((k, i) => (k.strong.some((s) => mentions(text, s)) || k.weak.some((w) => w && weakCount.get(w) === 1 && mentions(text, w)) ? [i] : [])),
   );
   // "Add the remaining ingredients": whatever no step has named.
   const named = new Set(out.flat());
-  const rest = lines.map((_, i) => i).filter((i) => !named.has(i) && !lines[i]!.optional);
+  const rest = keys.map((_, i) => i).filter((i) => !named.has(i) && !keys[i]!.optional);
   texts.forEach((text, s) => {
     if (out[s]!.length === 0 && rest.length > 0 && /(^| )(everything|all the ingredients|all ingredients|remaining ingredients|the rest)( |$)/.test(text)) out[s] = rest;
   });

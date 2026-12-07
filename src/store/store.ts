@@ -5,6 +5,7 @@
  * giving `createStore` a different `StorageLike` (or mirroring `subscribe`); nothing in
  * the UI or the domain would change.
  */
+import type { MyRecipe } from '../domain/myRecipes.ts';
 import { initialState, parseState, type AppState, type CustomIngredient } from './state.ts';
 
 export const STORAGE_KEY = 'home-bar/v1';
@@ -119,6 +120,12 @@ export const actions = {
     delete adjustments[id];
     return { ...s, adjustments };
   },
+  /** Adds a recipe, or replaces the saved one with the same id where it stands. */
+  saveRecipe: (recipe: MyRecipe) => (s: AppState): AppState => ({
+    ...s,
+    recipes: s.recipes.some((r) => r.id === recipe.id) ? s.recipes.map((r) => (r.id === recipe.id ? recipe : r)) : [...s.recipes, recipe],
+  }),
+  deleteRecipe: (id: string) => (s: AppState): AppState => (s.recipes.some((r) => r.id === id) ? { ...s, recipes: s.recipes.filter((r) => r.id !== id) } : s),
   replaceAll: (next: AppState) => (): AppState => next,
 };
 

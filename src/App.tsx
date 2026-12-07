@@ -7,8 +7,10 @@ import { Collection, Explore } from './screens/Explore.tsx';
 import { Favorites } from './screens/Favorites.tsx';
 import { Ingredient } from './screens/Ingredient.tsx';
 import { Make } from './screens/Make.tsx';
+import { MyBartender, MyRecipePage } from './screens/MyRecipe.tsx';
 import { NotFound } from './screens/NotFound.tsx';
 import { Recipe } from './screens/Recipe.tsx';
+import { RecipeEditor } from './screens/RecipeEditor.tsx';
 import { Shopping } from './screens/Shopping.tsx';
 import { Welcome } from './screens/Welcome.tsx';
 import { useAppState } from './store/app.ts';
@@ -19,6 +21,9 @@ export function App() {
   return (
     <Routes>
       <Route path="/drinks/:id/make" element={<Bartender />} />
+      <Route path="/bar/recipes/new" element={<RecipeEditor />} />
+      <Route path="/bar/recipes/:id/edit" element={<RecipeEditor />} />
+      <Route path="/bar/recipes/:id/make" element={<MyBartender />} />
       <Route element={<Layout />}>
         <Route index element={onboarded ? <Make /> : <Welcome />} />
         <Route path="/index.html" element={<Navigate to="/" replace />} />
@@ -26,6 +31,7 @@ export function App() {
         <Route path="/bar/expand" element={<Expand />} />
         <Route path="/bar/shopping" element={<Shopping />} />
         <Route path="/bar/ingredient/:id" element={<Ingredient />} />
+        <Route path="/bar/recipes/:id" element={<MyRecipePage />} />
         <Route path="/explore" element={<Explore />} />
         <Route path="/explore/collection/:id" element={<Collection />} />
         <Route path="/drinks/:id" element={<Recipe />} />

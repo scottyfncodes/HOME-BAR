@@ -95,3 +95,9 @@ export function batchPlan(recipe: Cocktail, servings: number): BatchPlan | null 
     notes,
   };
 }
+
+/** A person's own measures laid over the recipe's; the recipe itself is never changed. */
+export function withAdjustments(c: Cocktail, mine: Record<string, number> | undefined): Line[] {
+  if (!mine) return c.lines;
+  return c.lines.map((l, i) => (mine[i] === undefined ? l : { ...l, amount: mine[i], max: undefined }));
+}

@@ -25,7 +25,18 @@ Node 22.18+ (scripts and tests run TypeScript directly; imports carry their `.ts
   security headers (CSP `default-src 'self'`; nothing is loaded from another origin).
 - **Local-first.** All personal data lives in `localStorage` under `home-bar/v1`, parsed through a zod
   schema on load (`src/store/state.ts`); a value that fails to parse is set aside under
-  `home-bar/v1.rejected` rather than overwritten. About has backup, restore and erase.
+  `home-bar/v1.rejected` rather than overwritten. About has backup, restore and erase. The document is
+  versioned (`version: 2` added My Recipes); `migrate()` in `state.ts` brings older saves up without
+  dropping anything, and unrecognised fields are kept rather than stripped.
+- **My Recipes are the person's, not the library's.** Three kinds of recipe exist: the library
+  (published and historical), Home Bar Originals (ours, in `data/originals`) and My Recipes (the
+  person's, in their saved state, `src/domain/myRecipes.ts`). My Recipes never enter `data/`,
+  `cocktails.json`, the taxonomy, search, collections, strength or any count on screen. Their
+  ingredients are free text; volumes are kept in the unit typed (oz or ml). Ids (`mine-…`) are minted
+  once and never change. A variation records `basedOn: { id, name }` and never alters its source.
+  Routes: `/bar/recipes/:id`, `/bar/recipes/new` (`?from=<library id>` for a variation),
+  `/bar/recipes/:id/edit` and `/bar/recipes/:id/make`. The editor uses the data router's `useBlocker`
+  (`main.tsx`) to ask before unsaved changes are lost.
 - **No AI.** Matching, substitution and unlock counts are deterministic and explainable. Nothing is
   hardcoded: every count on screen is computed from the library and the shelf.
 - **No UI or CSS framework.** Plain CSS with tokens in `src/styles/tokens.css`; `tests/palette.test.ts`

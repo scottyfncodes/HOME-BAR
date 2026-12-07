@@ -25,7 +25,7 @@ export function About() {
     link.download = `home-bar-${new Date().toISOString().slice(0, 10)}.json`;
     link.click();
     URL.revokeObjectURL(url);
-    say(true, 'Saved a copy of your shelf, lists and notes.');
+    say(true, 'Saved a copy of your shelf, lists, notes and recipes.');
   };
   const saveSetAside = () => {
     if (setAside === null) return;
@@ -48,7 +48,7 @@ export function About() {
       if (picked.size > 2_000_000) throw new Error('too large');
       const next = parseState(JSON.parse(await picked.text()));
       dispatch(actions.replaceAll({ ...next, onboarded: true }));
-      say(true, `Restored: ${next.bar.length} on the shelf, ${next.favorites.length} favorites, ${next.made.length} in the log.`);
+      say(true, `Restored: ${next.bar.length} on the shelf, ${next.favorites.length} favorites, ${next.made.length} in the log, ${next.recipes.length} of your own recipes.`);
     } catch {
       say(false, 'That file is not a Home Bar backup, so nothing was changed.');
     } finally {
@@ -84,7 +84,7 @@ export function About() {
       <section>
         <div className="sec"><h2>Your data</h2></div>
         <div className="prose">
-          <p>Your shelf, lists, log and notes are kept on this device only. There is no account, nothing is sent anywhere, and Home Bar works without a connection once it has loaded.</p>
+          <p>Your shelf, lists, log, notes and own recipes are kept on this device only. There is no account, nothing is sent anywhere, and Home Bar works without a connection once it has loaded.</p>
           {!store.persisted() && <p className="note note--warn">This browser is not letting Home Bar save, so changes will be lost when the tab closes.</p>}
         </div>
         {setAside !== null && (
@@ -119,7 +119,7 @@ export function About() {
       <section>
         <div className="sec"><h2>The library</h2></div>
         <div className="prose">
-          <p>{LIBRARY.length} cocktails, {iba} of them official International Bartenders Association recipes, drawn from {STOCKABLE.length} ingredients and {SUBSTITUTIONS.length} stand-in rules.</p>
+          <p>{LIBRARY.length} cocktails (your own recipes are not counted here), {iba} of them official International Bartenders Association recipes, drawn from {STOCKABLE.length} ingredients and {SUBSTITUTIONS.length} stand-in rules.</p>
           <p>Recipe facts (ingredients and measures) come from the open <a href="https://github.com/bar-assistant/data" rel="noopener" target="_blank">Bar Assistant data set</a> (MIT licence) and from recipes entered by hand; each recipe page names its publisher. IBA recipes were checked against the published IBA specification, and every correction is listed on its page.</p>
           <p>{originals > 0 && <>{originals} drinks are <b>Home Bar Originals</b>: created for this handbook where no reliable published recipe was available. They are marked as originals everywhere they appear, carry no history and never borrow a published drink's name. </>}Descriptions, methods and classifications are written by Home Bar. History notes are summarised from the linked Wikipedia articles and old bar books, and appear only where the record is solid.</p>
           <p>The pictures are drawn by the app from each recipe's own glass, ice, color and garnish. There are no photographs, so no picture can show something the recipe does not say.</p>
