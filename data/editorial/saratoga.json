@@ -1,0 +1,28 @@
+{
+  "id": "saratoga",
+  "description": "Brandy shaken with a bruised scrap of pineapple, maraschino and bitters, then lifted with a splash of soda. Dry and aromatic, with only a hint of fruit.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the quarter slice of pineapple in the bottom of a shaker.",
+    "Add the brandy, maraschino and Angostura bitters and shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe and add a splash of soda water."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "old-fashioned",
+  "flavors": [
+    "boozy",
+    "dry",
+    "fruity"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#c9873c",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

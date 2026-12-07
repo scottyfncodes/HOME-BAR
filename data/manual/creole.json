@@ -1,0 +1,34 @@
+{
+  "id": "creole",
+  "name": "Creole",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "rye-whiskey",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Rye or Canadian Club whisky"
+    },
+    {
+      "ingredient": "sweet-vermouth",
+      "amount": 45,
+      "unit": "ml",
+      "as": "Italian vermouth"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 2,
+      "unit": "dash"
+    },
+    {
+      "ingredient": "amer-picon",
+      "amount": 2,
+      "unit": "dash"
+    }
+  ],
+  "garnishText": "Twist lemon peel on top."
+}

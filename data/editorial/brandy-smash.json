@@ -1,0 +1,33 @@
+{
+  "id": "brandy-smash",
+  "description": "A smaller, quicker cousin of the Mint Julep: brandy, sugar and the scent of fresh mint, served short over crushed ice with fruit on top. Cool and mellow on a warm afternoon.",
+  "steps": [
+    "In a shaker, stir the sugar with a splash of water until it dissolves.",
+    "Add the mint sprigs and press them lightly, then lift them out.",
+    "Add the brandy and ice and shake for 10 to 12 seconds.",
+    "Strain into a wine glass half full of crushed ice.",
+    "Decorate with whatever fruit is in season."
+  ],
+  "glass": "wine",
+  "ice": "crushed",
+  "method": "shaken",
+  "family": "smash",
+  "flavors": [
+    "minty",
+    "refreshing",
+    "fruity"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [
+    {
+      "text": "Fruit in season"
+    }
+  ],
+  "look": {
+    "color": "#c98d3f",
+    "body": "translucent",
+    "garnish": "berries"
+  }
+}

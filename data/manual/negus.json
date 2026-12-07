@@ -1,0 +1,31 @@
+{
+  "id": "negus",
+  "name": "Negus",
+  "source": {
+    "name": "Jerry Thomas, The Bar-Tender's Guide (1862)",
+    "url": "https://archive.org/details/corrected-ocr-1862-thomas-bar-tenders-guide"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "port",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Port wine"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "water",
+      "unit": "top",
+      "as": "Hot water",
+      "note": "Enough to fill the glass one-third full"
+    }
+  ],
+  "corrections": [
+    "This is Thomas's single-glass negus. His '1 wine-glass' of port is taken as 60 ml, the customary wineglass of 2 fl oz."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "hop-toad",
+  "description": "Apricot and lemon and nothing else, a short sweet-tart sour that tastes of the fruit itself. With only two ingredients, the apricot brandy has nowhere to hide, so use a good one.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the apricot brandy and lemon juice hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "fruity",
+    "sweet",
+    "bright"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 2,
+  "garnish": [],
+  "look": {
+    "color": "#eea24c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "east-india",
+  "description": "Brandy stirred with a little orange curaçao, a splash of pineapple juice and a dash of bitters. Mellow and faintly tropical, like a softer brandy Old Fashioned served up.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the brandy, pineapple juice, orange curaçao and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "old-fashioned",
+  "flavors": [
+    "boozy",
+    "fruity",
+    "spiced"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#c58a3e",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

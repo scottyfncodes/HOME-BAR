@@ -1,0 +1,27 @@
+{
+  "id": "champs-elysees",
+  "description": "Cognac sharpened with lemon and threaded with Chartreuse, so the brandy stays soft while the herbs linger after every sip. A good choice for anyone who finds a Sidecar a little plain.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the cognac, Chartreuse, lemon juice, a little simple syrup to sweeten the lemon and the Angostura bitters hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "herbal",
+    "bright",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#cdb55c",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

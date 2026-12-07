@@ -1,0 +1,30 @@
+{
+  "id": "widows-kiss",
+  "description": "Apple brandy wrapped in two monastery liqueurs, Chartreuse and Bénédictine, with a dash of bitters to keep it in line. Sweet, herbal and warming, for the end of a cold evening.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the apple brandy, Chartreuse, Bénédictine and Angostura bitters with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "duo",
+  "flavors": [
+    "herbal",
+    "sweet",
+    "fruity"
+  ],
+  "era": "forgotten-classic",
+  "occasions": [
+    "after-dinner"
+  ],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": {
+    "color": "#c98a36",
+    "body": "translucent",
+    "garnish": "none"
+  }
+}

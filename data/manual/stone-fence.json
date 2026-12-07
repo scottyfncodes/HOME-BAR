@@ -1,0 +1,25 @@
+{
+  "id": "stone-fence",
+  "name": "Stone Fence",
+  "source": {
+    "name": "Jerry Thomas, The Bar-Tender's Guide (1862)",
+    "url": "https://archive.org/details/corrected-ocr-1862-thomas-bar-tenders-guide"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "bourbon",
+      "amount": 60,
+      "unit": "ml",
+      "as": "Whiskey (Bourbon)"
+    },
+    {
+      "ingredient": "apple-cider",
+      "unit": "top",
+      "as": "Sweet cider"
+    }
+  ],
+  "corrections": [
+    "Thomas gives '1 wine-glass' of whiskey; taken as 60 ml, the customary wineglass of 2 fl oz."
+  ]
+}

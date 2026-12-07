@@ -1,0 +1,38 @@
+{
+  "id": "mules-hind-leg",
+  "name": "Mule's Hind Leg",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "gin",
+      "amount": 18,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "benedictine",
+      "amount": 18,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apple-brandy",
+      "amount": 18,
+      "unit": "ml",
+      "as": "Applejack"
+    },
+    {
+      "ingredient": "maple-syrup",
+      "amount": 18,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "apricot-liqueur",
+      "amount": 18,
+      "unit": "ml",
+      "as": "Apricot brandy"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "stone-fence",
+  "description": "Bourbon over a few lumps of ice, filled up with fresh apple cider. About as plain as a mixed drink gets, and best in autumn when the cider is new.",
+  "steps": [
+    "Put two or three ice cubes in a highball glass.",
+    "Pour in the bourbon.",
+    "Fill the glass with the sweet cider and stir once."
+  ],
+  "glass": "highball",
+  "ice": "cubes",
+  "method": "built",
+  "family": "highball",
+  "flavors": [
+    "fruity",
+    "refreshing",
+    "boozy"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 1,
+  "minutes": 1,
+  "garnish": [],
+  "look": {
+    "color": "#d6a552",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

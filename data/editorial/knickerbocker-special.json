@@ -1,0 +1,28 @@
+{
+  "id": "knickerbocker-special",
+  "description": "Rum with a spoon each of raspberry syrup, lemon and orange, a little curaçao and a crushed piece of pineapple. Mostly rum, lightly fruity and only just sweet.",
+  "steps": [
+    "Chill a coupe.",
+    "Muddle the pineapple chunk in the bottom of a shaker.",
+    "Add the rum, raspberry syrup, lemon juice, orange juice and curaçao and shake hard with ice for 10 to 12 seconds.",
+    "Fine-strain into the chilled coupe."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "daisy",
+  "flavors": [
+    "fruity",
+    "boozy",
+    "tropical"
+  ],
+  "era": "forgotten-classic",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [],
+  "look": {
+    "color": "#e3a46e",
+    "body": "cloudy",
+    "garnish": "none"
+  }
+}

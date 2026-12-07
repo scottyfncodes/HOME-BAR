@@ -1,0 +1,32 @@
+{
+  "id": "camerons-kick",
+  "name": "Cameron's Kick",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "scotch",
+      "amount": 30,
+      "unit": "ml",
+      "as": "Scotch whisky"
+    },
+    {
+      "ingredient": "irish-whiskey",
+      "amount": 30,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 15,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "orgeat",
+      "amount": 15,
+      "unit": "ml"
+    }
+  ]
+}

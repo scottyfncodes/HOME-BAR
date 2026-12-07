@@ -1,0 +1,43 @@
+{
+  "id": "knickerbocker-special",
+  "name": "Knickerbocker Special",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "rum",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "ingredient": "raspberry-syrup",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "lemon-juice",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "orange-juice",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "ingredient": "pineapple",
+      "amount": 1,
+      "unit": "count",
+      "label": "chunk"
+    },
+    {
+      "ingredient": "triple-sec",
+      "amount": 2,
+      "unit": "dash",
+      "as": "Curaçao"
+    }
+  ]
+}

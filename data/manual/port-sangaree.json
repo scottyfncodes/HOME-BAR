@@ -1,0 +1,26 @@
+{
+  "id": "port-sangaree",
+  "name": "Port Sangaree",
+  "source": {
+    "name": "Harry Craddock, The Savoy Cocktail Book (1930)",
+    "url": "https://archive.org/details/corrected-ocr-1930-craddock-savoy-cocktail-book"
+  },
+  "via": "manual",
+  "lines": [
+    {
+      "ingredient": "port",
+      "amount": 80,
+      "unit": "ml",
+      "as": "Port wine"
+    },
+    {
+      "ingredient": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "garnishText": "Grate nutmeg on top.",
+  "corrections": [
+    "Craddock gives 1⅓ wineglasses of port; taken as 80 ml, reading a wineglass as 60 ml, the customary wineglass of 2 fl oz."
+  ]
+}
