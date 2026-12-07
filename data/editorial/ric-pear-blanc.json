@@ -1,0 +1,22 @@
+{
+  "id": "ric-pear-blanc",
+  "description": "Blanc vermouth leads, with lime, a little pear brandy and ginger syrup, and a small measure of egg white for a soft foam. Lower in alcohol than most sours, gently spiced and fresh.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the blanc vermouth, lime juice, pear brandy, ginger syrup and egg white without ice first (a dry shake) for about 15 seconds.",
+    "Add ice and shake again, hard, for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a sprig of fresh rosemary."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["bright", "spiced", "fruity"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [{ "text": "Rosemary sprig" }],
+  "look": { "color": "#efe7c6", "body": "cloudy", "head": true, "garnish": "herb" }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "snake-bit-sprout",
+  "description": "Gin and lime softened with pineapple and fresh apple cider: an orchard-fruit sour that stays tart rather than sweet. A good drink for an early autumn afternoon.",
+  "steps": [
+    "Fill a rocks glass with ice.",
+    "Shake the gin, lime juice, pineapple juice, simple syrup and apple cider hard with ice for 10 to 12 seconds.",
+    "Strain into the glass over the fresh ice.",
+    "Scatter a few dried chamomile flowers on top, if you like."
+  ],
+  "glass": "rocks",
+  "ice": "cubes",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["fruity", "bright", "refreshing"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Dried chamomile flowers, if you like" }],
+  "look": { "color": "#e8d39a", "body": "cloudy", "garnish": "herb" }
+}

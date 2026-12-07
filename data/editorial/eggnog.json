@@ -1,0 +1,27 @@
+{
+  "id": "eggnog",
+  "description": "Bourbon, cognac and dark rum stirred into sweetened milk, cream and egg yolk, with the beaten white folded through to keep it light. Rich and cold, the holiday cup made one glass at a time.",
+  "steps": [
+    "Separate the egg, putting the yolk and the white in two mixing bowls. Use the freshest egg you can find, pasteurized if possible.",
+    "Whisk the yolk with the sugar until it turns pale and thick and the sugar has mostly dissolved.",
+    "Whisk in the bourbon, cognac and dark rum, then the milk and cream.",
+    "Add the pinch of salt to the egg white and beat it to soft peaks.",
+    "Fold the beaten white gently into the yolk mixture until no streaks remain.",
+    "Chill well, then pour into a chilled glass and grate fresh nutmeg over the top."
+  ],
+  "glass": "rocks",
+  "ice": "none",
+  "method": "built",
+  "family": "flip",
+  "flavors": ["creamy", "rich", "spiced", "sweet"],
+  "era": "classic",
+  "occasions": ["after-dinner", "party"],
+  "difficulty": 3,
+  "minutes": 10,
+  "garnish": [{ "text": "Freshly grated nutmeg", "ingredient": "nutmeg" }],
+  "look": { "color": "#f3e4bf", "body": "opaque", "head": true, "garnish": "nutmeg" },
+  "history": {
+    "text": "The word is first recorded in 1775, in a poem by the American clergyman Jonathan Boucher, and first in print in 1788. Its origins are debated; it may descend from posset, a medieval hot milk drink. In the American colonies cheap rum stood in for heavily taxed brandy, and when the Revolutionary War cut the rum supply, Americans turned to whiskey and in time to bourbon.",
+    "source": "https://en.wikipedia.org/wiki/Eggnog"
+  }
+}

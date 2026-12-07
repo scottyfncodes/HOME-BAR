@@ -5,19 +5,34 @@
     "This makes over half a litre before ice, enough for about four. Fill a large serving bowl about two thirds with crushed ice.",
     "Pour in the white rum, brandy, orange juice, lemon juice and orgeat.",
     "Stir well until the outside of the bowl is cold.",
-    "Garnish with a gardenia if you have one, and serve with a long straw for each of the four or so people sharing it."
+    "Serve it from the bowl with a long straw for each person, or ladle it into tiki mugs filled with crushed ice.",
+    "Garnish with a gardenia if you have one."
   ],
   "glass": "tiki",
   "ice": "crushed",
   "method": "built",
   "family": "punch",
-  "flavors": ["fruity", "nutty", "refreshing"],
+  "flavors": [
+    "fruity",
+    "nutty",
+    "refreshing"
+  ],
   "era": "classic",
-  "occasions": ["party"],
+  "occasions": [
+    "party"
+  ],
   "difficulty": 1,
   "minutes": 5,
-  "garnish": [{"text": "Gardenia flower"}],
-  "look": {"color": "#f0b058", "body": "cloudy", "garnish": "none"},
+  "garnish": [
+    {
+      "text": "Gardenia flower"
+    }
+  ],
+  "look": {
+    "color": "#f0b058",
+    "body": "cloudy",
+    "garnish": "none"
+  },
   "history": {
     "text": "It began as a single drink called the Scorpion. Its fame as a bowl shared around a table, drunk through long straws from a ceramic bowl usually painted with island scenes, is credited to Trader Vic. Some bars later set a small volcano-shaped dish in the middle, and tiki bars such as the Kahiki and the Mai Kai sold that version as the Mystery Drink.",
     "source": "https://en.wikipedia.org/wiki/Scorpion_bowl"

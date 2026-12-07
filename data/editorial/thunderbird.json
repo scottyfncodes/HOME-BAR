@@ -1,0 +1,21 @@
+{
+  "id": "thunderbird",
+  "description": "Gin, orange and lemon with maraschino, smoothed by a splash of cream. Bright at the start and soft at the finish, a little like an orange cream soda with a gin backbone.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the sugar into the simple syrup and lemon juice in a shaker until it dissolves.",
+    "Add the gin, maraschino, orange juice and cream, then shake hard with ice for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with an orange wheel on the rim."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["creamy", "fruity", "bright"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 4,
+  "garnish": [{ "text": "Orange wheel", "ingredient": "orange" }],
+  "look": { "color": "#f2d6a4", "body": "cloudy", "garnish": "citrus-wheel", "citrus": "orange" }
+}

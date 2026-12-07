@@ -2293,6 +2293,41 @@
       ]
     },
     "snake-bit-sprout": {},
-    "happy-bastard": {}
+    "happy-bastard": {},
+    "reading-nook": {
+      "lines": [
+        {
+          "ingredient": "cherry-juice",
+          "amount": 45,
+          "unit": "ml",
+          "as": "Tart cherry juice"
+        },
+        {
+          "ingredient": "espresso",
+          "amount": 1,
+          "unit": "count",
+          "label": "double shot"
+        },
+        {
+          "ingredient": "orgeat",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "ingredient": "saline",
+          "amount": 5,
+          "unit": "drop"
+        },
+        {
+          "ingredient": "egg-white",
+          "amount": 1,
+          "unit": "count",
+          "label": "whole"
+        }
+      ],
+      "corrections": [
+        "The dataset lists one shot of espresso with the note \"double espresso\"; entered as one double shot."
+      ]
+    }
   }
 }

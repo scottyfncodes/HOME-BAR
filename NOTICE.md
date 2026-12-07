@@ -3,7 +3,7 @@
 ## Recipes
 
 - **Bar Assistant open data** (https://github.com/bar-assistant/data, MIT licence, © Bar Assistant
-  contributors). Home Bar imports 423 recipes' facts from it: the name, the measured ingredients, the
+  contributors). Home Bar imports 424 recipes' facts from it: the name, the measured ingredients, the
   garnish wording and the publisher each recipe cites. Its descriptions, instructions, photographs and
   crowd-sourced substitutes are not copied. The import is repeatable: `scripts/ingest-bar-assistant.ts`
   with `data/selection.json`.

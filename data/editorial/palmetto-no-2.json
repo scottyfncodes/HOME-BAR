@@ -1,0 +1,22 @@
+{
+  "id": "palmetto-no-2",
+  "description": "Aged rum and sweet vermouth in equal measure, with a dash each of orange and Angostura bitters. Rounder and gentler than the original Palmetto, with the vermouth sharing the lead.",
+  "steps": [
+    "Chill a Nick and Nora glass.",
+    "Stir the aged rum, sweet vermouth, orange bitters and Angostura bitters with ice for 20 to 30 seconds.",
+    "Strain into the chilled glass.",
+    "Express an orange twist over the drink and drop it in."
+  ],
+  "glass": "nick-and-nora",
+  "ice": "none",
+  "method": "stirred",
+  "family": "manhattan",
+  "flavors": ["rich", "herbal", "sweet"],
+  "era": "contemporary",
+  "occasions": ["aperitivo"],
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [{ "text": "Orange twist", "ingredient": "orange" }],
+  "look": { "color": "#7a3a1e", "body": "translucent", "garnish": "citrus-twist", "citrus": "orange" },
+  "riffOn": "palmetto"
+}

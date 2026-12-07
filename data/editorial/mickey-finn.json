@@ -1,0 +1,19 @@
+{
+  "id": "mickey-finn",
+  "description": "Navy-strength gin and dry vermouth stirred with absinthe and crème de menthe: strong, cool and sharp with anise, with mint lingering after. Sip it slowly; the name is a fair warning.",
+  "steps": [
+    "Chill a coupe.",
+    "Stir the navy-strength gin, dry vermouth, absinthe and crème de menthe with ice for 20 to 30 seconds.",
+    "Strain into the chilled coupe and serve without a garnish."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "stirred",
+  "family": "martini",
+  "flavors": ["herbal", "minty", "boozy"],
+  "era": "contemporary",
+  "difficulty": 2,
+  "minutes": 3,
+  "garnish": [],
+  "look": { "color": "#d6e2b8", "body": "translucent", "garnish": "none" }
+}

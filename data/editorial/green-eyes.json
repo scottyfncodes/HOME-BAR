@@ -1,0 +1,24 @@
+{
+  "id": "green-eyes",
+  "description": "A gin sour with green Chartreuse poured in generously, so the herbs and lime arrive together. Egg white gives it a soft, pale foam that tames some of the liqueur's heat.",
+  "steps": [
+    "Chill a coupe.",
+    "Shake the gin, lime juice, green Chartreuse, simple syrup and egg white without ice first (a dry shake) for about 15 seconds.",
+    "Add ice and shake again, hard, for 10 to 12 seconds.",
+    "Strain into the chilled coupe.",
+    "Garnish with a cherry and a slice of lime."
+  ],
+  "glass": "coupe",
+  "ice": "none",
+  "method": "shaken",
+  "family": "sour",
+  "flavors": ["herbal", "bright", "sweet"],
+  "era": "contemporary",
+  "difficulty": 3,
+  "minutes": 5,
+  "garnish": [
+    { "text": "Cocktail cherry", "ingredient": "cocktail-cherry" },
+    { "text": "Lime slice", "ingredient": "lime" }
+  ],
+  "look": { "color": "#d9dca2", "body": "cloudy", "head": true, "garnish": "cherry" }
+}
